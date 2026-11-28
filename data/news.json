@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-29T01:18:29.367253+08:00",
-    "record_count": 1519,
+    "generated_at": "2026-11-29T05:13:34.049760+08:00",
+    "record_count": 1520,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -1193,6 +1193,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1847",
+      "media": "自由財經／自由時報 (stock.ltn.com.tw, 即時新聞／綜合報導)",
+      "title": "美光勞資爭議難解！他曝恐雙輸：1.6兆投資喊停、桃園廠關廠",
+      "url": "https://stock.ltn.com.tw/article/chlwqbkv7urw",
+      "published_date": "2026-11-26",
+      "published_at": null,
+      "display_at": "2026-11-26T12:00:00+08:00",
+      "listed_at": "2026-11-29T05:26:00+08:00",
+      "last_checked_at": "2026-11-29T05:26:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1825",
