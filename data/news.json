@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-29T05:13:34.049760+08:00",
-    "record_count": 1520,
+    "generated_at": "2026-11-29T07:20:45.356773+08:00",
+    "record_count": 1522,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -472,6 +472,24 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-1848",
+      "media": "中國時報（中時即時）",
+      "title": "黃世杰稱美光關廠消息製造恐慌 市府批綠營造謠：做賊喊捉賊",
+      "url": "https://www.chinatimes.com/realtimenews/20261127002961-260407",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T15:02:00+08:00",
+      "display_at": "2026-11-27T15:02:00+08:00",
+      "listed_at": "2026-11-29T07:25:00+08:00",
+      "last_checked_at": "2026-11-29T07:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "original_source",
       "duplicate_of": null
     },
     {
@@ -3163,6 +3181,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1849",
+      "media": "taiwan-inoue.com（日文獨立整理部落格，引用 Newtalk/CNA/公視）",
+      "title": "台湾マイクロン、桃園労組と団体協約案で合意できず 26日に再調停",
+      "url": "https://taiwan-inoue.com/%E7%B5%8C%E6%B8%8E/%E5%8F%B0%E6%B9%BE%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%AD%E3%83%B3%E3%80%81%E6%A1%83%E5%9C%92%E5%8A%B4%E7%B5%84%E3%81%A8%E5%9B%A3%E4%BD%93%E5%8D%94%E7%B4%84%E6%A1%88%E3%81%A7%E5%90%88%E6%84%8F%E3%81%A7",
+      "published_date": "2026-11-18",
+      "published_at": null,
+      "display_at": "2026-11-18T12:00:00+08:00",
+      "listed_at": "2026-11-29T07:25:00+08:00",
+      "last_checked_at": "2026-11-29T07:25:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "independent_analysis",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1543",
