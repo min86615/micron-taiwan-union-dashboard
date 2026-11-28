@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-28T21:35:28.235574+08:00",
-    "record_count": 1518,
+    "generated_at": "2026-11-29T01:18:29.367253+08:00",
+    "record_count": 1519,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -6198,6 +6198,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1846",
+      "media": "CLB.org.hk (AFP syndication)",
+      "title": "Taiwan union ends bonus talks with Micron after defeat",
+      "url": "https://clb.org.hk/en/business/Taiwan-union-ends-bonus-talks-with-Micron-after-defeat-a861fd",
+      "published_date": "2026-11-12",
+      "published_at": null,
+      "display_at": "2026-11-12T12:00:00+08:00",
+      "listed_at": "2026-11-29T01:35:00+08:00",
+      "last_checked_at": "2026-11-29T01:35:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.france24.com/en/live-news/20261112-taiwan-union-ends-bonus-talks-with-Micron-after-defeat",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1677",
       "media": "工商時報 CTEE（同稿副本，中國時報系統）",
       "title": "拋震撼彈！美光桃園工會認爭分潤失利 曝未來3動向",
@@ -6910,6 +6930,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261111002070-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-0729",
+      "media": "CLB.org.hk",
+      "title": "Micron workers in Taiwan reject profit-sharing proposal",
+      "url": "https://clb.org.hk/en/business/Micron-workers-in-Taiwan-reject-profit-sharing-proposal-85d1f6",
+      "published_date": "2026-11-12",
+      "published_at": null,
+      "display_at": "2026-11-12T12:00:00+08:00",
+      "listed_at": "2026-10-29T21:26:00+08:00",
+      "last_checked_at": "2026-10-29T21:26:00+08:00",
+      "language": "EN",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated_wire",
+      "duplicate_of": "https://www.straitstimes.com/asia/east-asia/taiwan-union-says-micron-workers-reject-bonus-proposal",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
@@ -13451,25 +13490,6 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://ctee.com.tw/news/20261023700592-430503",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-0729",
-      "media": "CLB.org.hk",
-      "title": "Micron workers in Taiwan reject profit-sharing proposal",
-      "url": "https://clb.org.hk/en/business/Micron-workers-in-Taiwan-reject-profit-sharing-proposal-85d1f6",
-      "published_date": "2026-10-23",
-      "published_at": null,
-      "display_at": "2026-10-23T12:00:00+08:00",
-      "listed_at": "2026-10-29T21:26:00+08:00",
-      "last_checked_at": "2026-10-29T21:26:00+08:00",
-      "language": "EN",
-      "topics": [
-        "獎金／分紅"
-      ],
-      "status": "syndicated",
-      "source_type": "syndicated_wire",
-      "duplicate_of": "https://www.straitstimes.com/asia/east-asia/taiwan-union-says-micron-workers-reject-bonus-proposal",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
