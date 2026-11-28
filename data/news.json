@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-28T19:25:34.771728+08:00",
-    "record_count": 1516,
+    "generated_at": "2026-11-28T21:31:36.572094+08:00",
+    "record_count": 1517,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -698,6 +698,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1844",
+      "media": "永豐金證券 豐雲學堂 (SinoPac Securities 豐雲學堂) - mirror of China Times wire",
+      "title": "《社會》美光工會願提對案給資方 12/4再調解",
+      "url": "https://www.sinotrade.com.tw/richclub/news/6b08d06a71992d5745492e1f",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T08:21:00+08:00",
+      "display_at": "2026-11-27T08:21:00+08:00",
+      "listed_at": "2026-11-28T21:25:00+08:00",
+      "last_checked_at": "2026-11-28T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261126005082-260405"
     },
     {
       "id": "news-1829",
