@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-28T21:31:36.572094+08:00",
-    "record_count": 1517,
+    "generated_at": "2026-11-28T21:35:28.235574+08:00",
+    "record_count": 1518,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -829,6 +829,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1845",
+      "media": "經濟日報 (money.udn.com, United Daily News group)",
+      "title": "美光桃園廠勞資爭議持續延燒 12月4日再開協調會",
+      "url": "https://money.udn.com/money/story/5612/9904382",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T20:40:44+08:00",
+      "display_at": "2026-11-26T20:40:44+08:00",
+      "listed_at": "2026-11-28T21:35:00+08:00",
+      "last_checked_at": "2026-11-28T21:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9904382"
     },
     {
       "id": "news-1752",
