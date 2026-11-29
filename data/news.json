@@ -1,10 +1,69 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T06:57:50.528516+08:00",
-    "record_count": 1529,
+    "generated_at": "2026-11-30T07:51:48.867488+08:00",
+    "record_count": 1532,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-1859",
+      "media": "Right Media _right media.news (reprint of More News)",
+      "title": "美光要工會簽約不罷工！桃園工會8成反對 律師：團體協約最長只能綁3年",
+      "url": "https://www.right-media.news/archives/247823",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-29T05:57:13+08:00",
+      "listed_at": "2026-11-30T07:35:00+08:00",
+      "last_checked_at": "2026-11-30T07:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://more-news.tw/780684/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1857",
+      "media": "More News (more-news.tw, TW)",
+      "title": "美光要工會簽約不罷工！桃園工會8成反對 律師：團體協約最長只能綁3年",
+      "url": "https://more-news.tw/780684/",
+      "published_date": "2026-11-29",
+      "published_at": "2026-11-29T05:57:13+08:00",
+      "display_at": "2026-11-29T05:57:13+08:00",
+      "listed_at": "2026-11-30T07:35:00+08:00",
+      "last_checked_at": "2026-11-30T07:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-1858",
+      "media": "ATA News 亞太新聞網 (atanews.net, reprint of More News)",
+      "title": "[外稿新聞]-美光要工會簽約不罷工！桃園工會8成反對律師：團體協約最長只能綁3年",
+      "url": "https://atanews.net/?Wirenews=H20261128215713",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-29T05:57:13+08:00",
+      "listed_at": "2026-11-30T07:35:00+08:00",
+      "last_checked_at": "2026-11-30T07:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://more-news.tw/780684/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
     {
       "id": "news-1855",
       "media": "RootData (mirror of Nikkei interview)",
