@@ -1,10 +1,30 @@
 {
   "summary": {
-    "generated_at": "2026-11-29T07:20:45.356773+08:00",
-    "record_count": 1522,
+    "generated_at": "2026-11-29T09:15:14.553460+08:00",
+    "record_count": 1523,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-1850",
+      "media": "Asia Daily (Japanese edition, jp.asiadaily.org)",
+      "title": "営業利益15％の配分求める マイクロン台湾の労組、10月22日にスト計画",
+      "url": "https://jp.asiadaily.org/news/15910/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-29T12:00:00+08:00",
+      "listed_at": "2026-11-29T09:20:00+08:00",
+      "last_checked_at": "2026-11-29T09:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "independent_analysis",
+      "duplicate_of": null,
+      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-29 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
+    },
     {
       "id": "news-1840",
       "media": "AI Industry Today",
