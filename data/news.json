@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T00:43:05.692564+08:00",
-    "record_count": 1527,
+    "generated_at": "2026-11-30T03:18:43.021822+08:00",
+    "record_count": 1528,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -26949,6 +26949,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1854",
+      "media": "Tech Frontier (techfrontier.jp, JP industry analysis)",
+      "title": "Micron台湾でのスト投票、AIブーム下のメモリ供給を試す",
+      "url": "https://techfrontier.jp/jp/a/micron-taiwan-strike-vote-tests-memory-supply-ai-boom-2608.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-30T03:25:00+08:00",
+      "last_checked_at": "2026-11-30T03:25:00+08:00",
+      "language": "JP",
+      "topics": [
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-1850",
