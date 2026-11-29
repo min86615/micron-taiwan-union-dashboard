@@ -1,49 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-11-29T21:19:34.460994+08:00",
-    "record_count": 1525,
+    "generated_at": "2026-11-30T00:43:05.692564+08:00",
+    "record_count": 1527,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
-    {
-      "id": "news-1851",
-      "media": "TVBS 財經",
-      "title": "美光開始裁員！員工「10分鐘就走人」 公司證實回應了",
-      "url": "https://news.tvbs.com.tw/money/2039013",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-29T12:00:00+08:00",
-      "listed_at": "2026-11-29T21:20:00+08:00",
-      "last_checked_at": "2026-11-29T21:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-29 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1850",
-      "media": "Asia Daily (Japanese edition, jp.asiadaily.org)",
-      "title": "営業利益15％の配分求める マイクロン台湾の労組、10月22日にスト計画",
-      "url": "https://jp.asiadaily.org/news/15910/",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-29T12:00:00+08:00",
-      "listed_at": "2026-11-29T09:20:00+08:00",
-      "last_checked_at": "2026-11-29T09:20:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "independent_analysis",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-29 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
     {
       "id": "news-1840",
       "media": "AI Industry Today",
@@ -80,25 +41,6 @@
       "status": "syndicated",
       "source_type": "aggregator",
       "duplicate_of": "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1839",
-      "media": "Ad-Hoc News / boerse-global.de (independent editorial)",
-      "title": "Micron's Japanese Arm Warns DRAM Squeeze Will Deepen Through 2028",
-      "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/micron-s-japanese-arm-warns-dram-squeeze-will-deepen-through-2028/70563968",
-      "published_date": "2026-11-28",
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T15:30:00+08:00",
-      "last_checked_at": "2026-11-28T15:30:00+08:00",
-      "language": "EN",
-      "topics": [
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
@@ -157,122 +99,6 @@
       "source_type": "aggregator",
       "duplicate_of": "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1823",
-      "media": "Futu牛牛 (news.futunn.com)",
-      "title": "成交额 TOP20｜闪迪暴涨16%、美光涨超7%；Anthropic大涨11%重回90美元；Palantir获波兰军方AI协议；OpenAI起诉苹果窃取商业秘密",
-      "url": "https://news.futunn.com/post/1005873900/top-20-by-trading-volume-sandisk-surges-16-micron-rises",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T05:40:00+08:00",
-      "last_checked_at": "2026-11-28T05:40:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-28 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1815",
-      "media": "焦點事件 / Events In Focus (eventsinfocus.org)",
-      "title": "美光罷工》桃園工會投票否決方案 十二月續調解",
-      "url": "https://eventsinfocus.org/news/7148581",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T03:40:00+08:00",
-      "last_checked_at": "2026-11-28T03:40:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工",
-        "勞資調解"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-28 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1818",
-      "media": "Liberty Times Finance (stock.ltn.com.tw)",
-      "title": "台灣美光關係企業工會申請登記 桃市府勞動局已啟動審查",
-      "url": "https://stock.ltn.com.tw/article/6ka1hfbbzlk2",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T03:40:00+08:00",
-      "last_checked_at": "2026-11-28T03:40:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-28 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1817",
-      "media": "Futu News (news.futunn.com)",
-      "title": "Market Strategist: Micron Is Now More Profitable Than Apple! Apple’s Urgent Chip Demand Grants Micron Pricing Power",
-      "url": "https://news.futunn.com/en/post/1000840201/micron-is-now-outearning-apple-with-apple-in-urgent-need",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T03:40:00+08:00",
-      "last_checked_at": "2026-11-28T03:40:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "aggregator",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-28 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1812",
-      "media": "NOWnews 今日新聞",
-      "title": "美光驚爆撤資關廠？張善政長文戰民進黨「這手法」再次重演",
-      "url": "https://nownews.com/news/6895963",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T01:40:00+08:00",
-      "last_checked_at": "2026-11-28T01:40:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-28 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1811",
-      "media": "Commonwealth Magazine (cw.com.tw)",
-      "title": "美光勞資爭議100天！問題為何未解？會加速外商撤資台灣嗎？",
-      "url": "https://www.cw.com.tw/article/5143923",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-28T12:00:00+08:00",
-      "listed_at": "2026-11-28T01:40:00+08:00",
-      "last_checked_at": "2026-11-28T01:40:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-28 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1828",
@@ -685,25 +511,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1807",
-      "media": "Yahoo新聞 (桃園電子報轉載)",
-      "title": "美光勞資協商最新進展曝光！張善政車掃秀「高層簡訊」破除關廠謠言",
-      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E6%9C%80%E6%96%B0%E9%80%B2%E5%B1%95%E6%9B%9D%E5%85%89-%E5%BC%B5%E5%96%84%E6%94%BF%E8%BB%8A%E6%8E%83%E7%A7%80-%E9%AB%98%E5%B1%A4%E7%B0%A1%E8%A8%8A-%E7%A0%B4%E9%99%A4%E9%97%9C%E5%BB%A0%E8%AC%A0%E8%A8%80-075554916.html",
-      "published_date": "2026-11-27",
-      "published_at": null,
-      "display_at": "2026-11-27T12:00:00+08:00",
-      "listed_at": "2026-11-27T21:25:00+08:00",
-      "last_checked_at": "2026-11-27T21:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator",
-      "duplicate_of": "https://tyenews.com/2026/11/1435000",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1799",
       "media": "遠見雜誌 (Gv Magazine)",
       "title": "罷工戰火跨越九合一選戰！美光桃園廠仍無共識，牽動半導體布局",
@@ -742,25 +549,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1778",
-      "media": "SW Architect",
-      "title": "Micron strike vote: Taiwan workers want 15% of profit",
-      "url": "https://www.swarchitect.net/en/micron-bonus-strike-2026-10/",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-27T12:00:00+08:00",
-      "listed_at": "2026-11-27T05:45:00+08:00",
-      "last_checked_at": "2026-11-27T05:45:00+08:00",
-      "language": "EN",
-      "topics": [
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-27 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1789",
       "media": "United Daily News (UDN)",
       "title": "【重磅快評】綠為勝選出險招 卻要賭上美光員工飯碗？",
@@ -796,25 +584,6 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261126005082-260405"
-    },
-    {
-      "id": "news-1829",
-      "media": "China Times",
-      "title": "美光工會願提對案給資方 12／4再調解",
-      "url": "https://www.chinatimes.com/newspapers/20261127000610-263301",
-      "published_date": "2026-11-27",
-      "published_at": "2026-11-27T04:10:00+08:00",
-      "display_at": "2026-11-27T04:10:00+08:00",
-      "listed_at": "2026-11-28T07:32:00+08:00",
-      "last_checked_at": "2026-11-28T07:32:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "勞資調解"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.chinatimes.com/newspapers/20261127000610-260114"
     },
     {
       "id": "news-1803",
@@ -1108,24 +877,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1775",
-      "media": "Yahoo TW News mirror (Storm Media credit)",
-      "title": "美光桃園廠最壞直接關廠？謝金河爆勞資糾紛「高層擬下2決定」：恐不只資遣3000人",
-      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%BB%A0%E6%9C%80%E5%A3%9E%E7%9B%B4%E6%8E%A5%E9%97%9C%E5%BB%A0-%E8%AC%9D%E9%87%91%E6%B2%B3%E7%88%86%E5%8B%9E%E8%B3%87%E7%B3%BE%E7%B4%9B-%E9%AB%98%E5%B1%A4%E6%93%AC%E4%B8%8B2%E6%B1%BA%E5%AE%9A-%E6%81%90%E4%B8%8D%E5%8F%AA%E8%B3%87%E9%8A%9A3000%E4%BA%BA-054838639.html",
-      "published_date": "2026-11-26",
-      "published_at": "2026-11-26T13:48:00+08:00",
-      "display_at": "2026-11-26T13:48:00+08:00",
-      "listed_at": "2026-11-27T05:45:00+08:00",
-      "last_checked_at": "2026-11-27T05:45:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.stormmediagroup.com/opinion/news-media/f19c49650c273c318f1d3609d3b601ae"
-    },
-    {
       "id": "news-1738",
       "media": "United Daily News / Economic Daily (money.udn.com, Taoyuan)",
       "title": "美光桃園廠爭議延燒 工會：不要每次協商前就放話施壓",
@@ -1222,6 +973,25 @@
       "media": "InvestorsHub via Yahoo Finance (mirror of Commercial Times report)",
       "title": "Micron's Taiwan Expansion Plans Face Uncertainty Amid Ongoing Labour Dispute",
       "url": "https://finance.yahoo.com/technology/articles/micron-taiwan-expansion-plans-face-105745272.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-26T12:17:00+08:00",
+      "listed_at": "2026-11-27T03:30:00+08:00",
+      "last_checked_at": "2026-11-27T03:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.ctee.com.tw/news/20261126701176-431401",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1773",
+      "media": "GuruFocus via Yahoo Finance (mirror)",
+      "title": "Micron's $50 Billion Taiwan Investment Faces Fresh Labor Risk",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microns-50-billion-taiwan-investment-113553440.html",
       "published_date": null,
       "published_at": null,
       "display_at": "2026-11-26T12:17:00+08:00",
@@ -1429,63 +1199,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1771",
-      "media": "Taoyuan Electron News (tyenews.com)",
-      "title": "美光恐關桃園廠？工會痛批資方協商前放話施壓 反對不合理「和平協議」",
-      "url": "https://tyenews.com/2026-11-1434673/",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-27",
-      "last_checked_at": "2026-11-27",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-26 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1766",
-      "media": "The Inference (theinference.org)",
-      "title": "Micron's board may reassess NT$1.6 trillion of Taiwan investment, Commercial Times reports",
-      "url": "https://theinference.org/article/micron-s-board-may-reassess-nt-1-6-trillion-of-taiwan-investment-commercial-times-reports",
-      "published_date": "2026-11-26",
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T23:14:00+08:00",
-      "last_checked_at": "2026-11-26T23:14:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1767",
-      "media": "Futu News (news.futunn.com)",
-      "title": "成交额TOP20 | Palantir股价创新高，获高盛、巴克莱看多；Lumentum涨超5%，公司光学器件售罄至2029年；Moderna大涨14%，正式纳入纳指100指数",
-      "url": "https://news.futunn.com/post/1000816222/top-20-by-trading-volume-palantir-s-stock-hits-a",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T23:14:00+08:00",
-      "last_checked_at": "2026-11-26T23:14:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-26 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1763",
       "media": "Newtalk News (newtalk.tw)",
       "title": "美光桃園12／4再啟調解看工會方案 市府駁關廠資遣說",
@@ -1641,25 +1354,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1741",
-      "media": "Wealth Magazine 財訊 (wealth.com.tw; Shie Jone-hwa original post text)",
-      "title": "謝金河：美光在台灣可能做出最壞的決定！",
-      "url": "https://www.wealth.com.tw/articles/aff3b77b-f6a5-49ae-a35f-53fa9d09a532",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T13:45:00+08:00",
-      "last_checked_at": "2026-11-26T13:45:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-26 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1740",
       "media": "Wealth Magazine 財訊 (wealth.com.tw)",
       "title": "美國301調查報告出爐、台灣關稅建議稅率為「15％不疊加」 半導體列入擬議豁免商品",
@@ -1697,101 +1391,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1733",
-      "media": "Newtalk News (Xin Tou Bang, newtalk.tw)",
-      "title": "謝金河談美光桃園勞資爭議：可能暫停投資、關廠資遣",
-      "url": "https://newtalk.tw/news/view/2026-11-26/1073798",
-      "published_date": "2026-11-26",
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T11:20:00+08:00",
-      "last_checked_at": "2026-11-26T11:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1735",
-      "media": "Liberty Times LTN (ec.ltn.com.tw, Taoyuan)",
-      "title": "謝金河評論美光可能關廠？市府：不多做評論、全力協調勞資達成共識",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5653857",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T11:20:00+08:00",
-      "last_checked_at": "2026-11-26T11:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-26 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1734",
-      "media": "ETtoday Finance (finance.ettoday.net)",
-      "title": "美光評估暫停在台投資、關閉桃園廠 謝金河：可能走向雙輸",
-      "url": "https://finance.ettoday.net/news/3278726",
-      "published_date": "2026-11-26",
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T11:20:00+08:00",
-      "last_checked_at": "2026-11-26T11:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1728",
-      "media": "Yahoo Finance (article states it first appeared on GuruFocus, sourced to Seeking Alpha news item)",
-      "title": "Micron Rolls Out Quarterly Profit-Linked Bonuses",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-rolls-quarterly-profit-linked-162125635.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T07:12:00+08:00",
-      "last_checked_at": "2026-11-26T07:12:00+08:00",
-      "language": "EN",
-      "topics": [
-        "獎金／分紅"
-      ],
-      "status": "reported",
-      "source_type": "market_analysis",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-26 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1724",
-      "media": "DataCenterDynamics (citing Nikkei Asia)",
-      "title": "Micron plans $9.6bn HBM fab at Hiroshima site - report",
-      "url": "https://datacenterdynamics.com/en/news/micron-planning-96bn-hbm-fab-at-hiroshima-site-report",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-26T12:00:00+08:00",
-      "listed_at": "2026-11-26T01:20:00+08:00",
-      "last_checked_at": "2026-11-26T01:20:00+08:00",
-      "language": "EN",
-      "topics": [
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-26 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1756",
@@ -1960,25 +1559,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1730",
-      "media": "Liberty Times Finance / 自由財經 (ec.ltn.com.tw)",
-      "title": "美光勞資爭議難解 謝金河：罷工無限上綱恐雙輸",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5653645",
-      "published_date": "2026-11-26",
-      "published_at": "2026-11-26T08:22:00+08:00",
-      "display_at": "2026-11-26T08:22:00+08:00",
-      "listed_at": "2026-11-26T09:15:00+08:00",
-      "last_checked_at": "2026-11-26T09:15:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null
-    },
-    {
       "id": "news-1723",
       "media": "The Asahi Shimbun (朝日新聞)",
       "title": "金属労協、来春闘はベア1.5万円以上要求へ 今年より3千円増",
@@ -2093,25 +1673,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1722",
-      "media": "Futu News (富途资讯)",
-      "title": "美股前瞻 | 史上最大美股IPO今夜来袭！Anthropic每股定价83美元",
-      "url": "https://news.futunn.com/post/1005043742/us-stock-preview-the-largest-us-ipo-in-history-is",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-25T12:00:00+08:00",
-      "listed_at": "2026-11-25T23:18:00+08:00",
-      "last_checked_at": "2026-11-25T23:18:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-25 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1719",
       "media": "Liberty Times (自由時報) amp mirror",
       "title": "美光勞資爭議持續！美光桃園工會投票結果出爐 逾8成反對資方方案",
@@ -2169,24 +1730,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1721",
-      "media": "鉅亨網 Hao Market (Cnyes blog/commentary)",
-      "title": "黃仁勳行情只維持一天：費半重挫 7.88%、美光崩跌 11%，台指期夜盤大跌 1,842 點，帶動台股 4 萬點再度失守，呈現開低走勢",
-      "url": "https://hao.cnyes.com/post/280207",
-      "published_date": "2026-11-25",
-      "published_at": "2026-11-25T07:45:00+00:00",
-      "display_at": "2026-11-25T07:45:00+00:00",
-      "listed_at": "2026-11-25T23:17:00+08:00",
-      "last_checked_at": "2026-11-25T23:17:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null
-    },
-    {
       "id": "news-1726",
       "media": "Civilmedia MediaTW (公民媒體)",
       "title": "【新聞稿】投票超過八成反對！公司方案美光桃園工會展現民意拒絕台中黑箱協議，請公司提出合理方案對等協商",
@@ -2204,26 +1747,6 @@
       "source_type": "press_release",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1697",
-      "media": "三立iNEWS",
-      "title": "美光工會遭外部勢力「借殼」主導？桃產總把罷工當目的 恐嚇跑1.6兆外資",
-      "url": "https://inews.setn.com/news/1940483",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-24T12:00:00+08:00",
-      "listed_at": "2026-11-24T23:12:00+08:00",
-      "last_checked_at": "2026-11-24T23:12:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-24 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1707",
@@ -2261,83 +1784,6 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1661",
-      "media": "Joho Todai (independent analysis synthesizing Bloomberg/CNA/Taiwan News)",
-      "title": "Labor Dispute Nearly Halts Construction of Micron's Taiwan Fab 11E, Clouding 2028 HBM and DRAM Expansion Plans",
-      "url": "https://joho-todai.com/en/micron-taiwan-fab-11e-construction-halted-hbm-dram/",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-23T12:00:00+08:00",
-      "listed_at": "2026-11-23T11:30:00+08:00",
-      "last_checked_at": "2026-11-23T11:30:00+08:00",
-      "language": "EN",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "independent_analysis",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-23 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1653",
-      "media": "Liberty Times (自由時報)",
-      "title": "美光桃園工會退出勞資協商 桃市府籲透過務實、理性對話進行協商",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5638612",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-23T12:00:00+08:00",
-      "listed_at": "2026-11-23T05:55:00+08:00",
-      "last_checked_at": "2026-11-23T05:55:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-23 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1652",
-      "media": "財訊 (Wealth Magazine, TW)",
-      "title": "美光台中四廠今啟用！先進製程落地台灣",
-      "url": "https://wealth.com.tw/articles/690adfa2-6e8f-4008-848c-2a97a10c8b16",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-23T12:00:00+08:00",
-      "listed_at": "2026-11-23T05:30:00+08:00",
-      "last_checked_at": "2026-11-23T05:30:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-23 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1648",
-      "media": "Futu News (market roundup)",
-      "title": "成交额TOP20 | 甲骨文跳涨8.5%后转跌；美光将发史上最高员工奖金",
-      "url": "https://news.futunn.com/post/79171202/top-20-by-trading-volume-oracle-shares-reversed-gains-to",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-23T12:00:00+08:00",
-      "listed_at": "2026-11-23T03:12:00+08:00",
-      "last_checked_at": "2026-11-23T03:12:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-23 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1720",
@@ -2378,83 +1824,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1626",
-      "media": "Yahoo News TW (setn.com 三立新闻网 content feed)",
-      "title": "【美股盤前】美光蠟燭兩頭燒？台灣工會鬧罷工 美國官司又吞鉅額和解金",
-      "url": "https://news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-%E7%BE%8E%E5%85%89%E8%A0%9F%E7%87%AD%E5%85%A9%E9%A0%AD%E7%87%92-%E5%8F%B0%E7%81%A3%E5%B7%A5%E6%9C%83%E9%AC%A7%E7%BD%B7%E5%B7%A5-%E7%BE%8E%E5%9C%8B%E5%AE%98%E5%8F%B8%E5%8F%88%E5%90%9E%E9%89%85%E9%A1%8D%E5%92%8C%E8%A7%A3%E9%87%91-121500073.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-22T12:00:00+08:00",
-      "listed_at": "2026-11-22T15:25:00+08:00",
-      "last_checked_at": "2026-11-22T15:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-22 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1624",
-      "media": "SueNews (suenews.com)",
-      "title": "七成反對票否決利潤分享案：美光桃園廠這場勞資僵局，帳要從15%營業利益那一欄算起",
-      "url": "https://suenews.com/blog/micron-taoyuan-union-rejects-profit-sharing-deal",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-22T12:00:00+08:00",
-      "listed_at": "2026-11-22T15:25:00+08:00",
-      "last_checked_at": "2026-11-22T15:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-22 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1625",
-      "media": "PivotNews (AI-generated news page)",
-      "title": "Micron workers in Taiwan reject pay deal after chip industry's first strike",
-      "url": "https://pivotnews.ai/five/micron-workers-in-taiwan-reject-pay-deal-after-chip",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-22T12:00:00+08:00",
-      "listed_at": "2026-11-22T15:25:00+08:00",
-      "last_checked_at": "2026-11-22T15:25:00+08:00",
-      "language": "EN",
-      "topics": [
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "aggregator",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-22 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1595",
-      "media": "DNYUZ (aggregator copy of Futurism master)",
-      "title": "You Know These AI Chips That Are Making Billions of Dollars? The Workers Building Them Say They're Being Paid Peanuts, and Now They're Realizing They Have Leverage",
-      "url": "https://dnyuz.com/2026/11/21/you-know-these-ai-chips-that-are-making-billions-of-dollars-the-workers-building-them-say-theyre-being-paid-peanuts-and-now-theyre-realizing-they-have-leverage",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-22T12:00:00+08:00",
-      "listed_at": "2026-11-22T01:20:00+08:00",
-      "last_checked_at": "2026-11-22T01:20:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator_copy",
-      "duplicate_of": "https://futurism.com/future-society/workers-semiconductors-ai-chips-taiwan-strike-labor",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-22 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1643",
       "media": "tzp.news (English aggregator/summary page; no original reporting attribution shown)",
       "title": "Phison Scraps Taoyuan R&D Site Plan as Micron's Labor Dispute at Its Taoyuan Fab Drags On",
@@ -2491,82 +1860,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1589",
-      "media": "UDN 經濟日報",
-      "title": "台灣美光取得罷工權 資方持續溝通",
-      "url": "https://udn.com/news/story/7240/9801632",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-21T12:00:00+08:00",
-      "listed_at": "2026-11-21T23:30:00+08:00",
-      "last_checked_at": "2026-11-21T23:30:00+08:00",
-      "language": "TW",
-      "topics": [
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "news_article",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-21 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1592",
-      "media": "Futurism",
-      "title": "You Know These AI Chips That Are Making Billions of Dollars? The Workers Building Them Say They're Being Paid Peanuts, and Now They're Realizing They Have Leverage",
-      "url": "https://futurism.com/future-society/workers-semiconductors-ai-chips-taiwan-strike-labor",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-21T12:00:00+08:00",
-      "listed_at": "2026-11-21T23:30:00+08:00",
-      "last_checked_at": "2026-11-21T23:30:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "news_article",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-21 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1587",
-      "media": "Cleanroom Technology",
-      "title": "Micron breaks ground on $9.3bn Hiroshima fab expansion to boost AI memory production",
-      "url": "https://cleanroomtechnology.com/micron-breaks-ground-on-9-3bn-hiroshima-fab-expansion",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-21T12:00:00+08:00",
-      "listed_at": "2026-11-21T21:25:00+08:00",
-      "last_checked_at": "2026-11-21T21:25:00+08:00",
-      "language": "EN",
-      "topics": [
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-21 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1583",
-      "media": "note.com (tek_teck, independent JP analyst blog)",
-      "title": "【覚書】台湾マイクロン労組が\"敗北\"宣言 ― 営業利益\"15%\"の分配要求は通らず、工場\"最大45億ドル\"の建設は止まったまま、\"1.5兆円\"広島工場は他人事か",
-      "url": "https://note.com/tek_teck/n/n8e34e6a49d41",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-21T12:00:00+08:00",
-      "listed_at": "2026-11-21T17:00:00+08:00",
-      "last_checked_at": "2026-11-21T17:00:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "independent opinion/analysis piece, full body verified via direct extract this round",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-21 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1578",
@@ -2680,25 +1973,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1566",
-      "media": "The Motley Fool（經 Yahoo Finance 轉載頁）",
-      "title": "Prediction: Micron Stock Is Going to Soar After Its December Earnings Report",
-      "url": "https://finance.yahoo.com/news/prediction-micron-stock-going-soar-122002867.html",
-      "published_date": "2026-11-20",
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-21T01:20:00+08:00",
-      "last_checked_at": "2026-11-21T01:20:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1565",
       "media": "RTHK 中央廣播電臺（經 LINE TODAY 分發，原文作者楊文君）",
       "title": "美光桃園工會明起表決資方方案 籲資方勿施壓會員",
@@ -2716,122 +1990,6 @@
       "source_type": "LINE TODAY copy of RTHK master (canonical mapping resolved 2026-11-21 by full-body read: identical title + identical paragraphs + same reporter Yang Wen-jun; master stays reported)",
       "duplicate_of": "https://www.rti.org.tw/news?uid=3&pid=1052653",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1556",
-      "media": "新浪科技 / 快科技 (Kuai Technology content re-run)",
-      "title": "雪上加霜！劳资争议拖累美光扩产：内存涨价周期面临拉长",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-20/doc-inizkctp0411598.shtml",
-      "published_date": "2026-11-20",
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-20T17:20:00+08:00",
-      "last_checked_at": "2026-11-20T17:20:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1555",
-      "media": "TrendForce",
-      "title": "[News] Micron Singapore HBM Plant Receives First Equipment Ahead of 2027 Output as Taoyuan Labor Dispute Persists",
-      "url": "https://trendforce.com/news/2026-11-20/news-micron-singapore-hbm-plant-receives-first-equipment-ahead-of-2027-output-as-taoyuan-labor-dispute-persists",
-      "published_date": "2026-11-20",
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-20T17:20:00+08:00",
-      "last_checked_at": "2026-11-20T17:20:00+08:00",
-      "language": "EN",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1536",
-      "media": "Life.tw (Sunmedia, based on Radio Taiwan International report)",
-      "title": "Micron union petitions the Executive Yuan for profit sharing; Premier Cho Jung-tai expresses stance to coordinate the labor dispute",
-      "url": "https://life.tw/article/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E9%99%B3%E6%83%85%E7%88%AD%E5%8F%96%E5%88%86%E7%B4%85-%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A1%A8%E6%85%8B%E5%8D%94%E8%AA%BF%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0-3223460",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-20T03:25:00+08:00",
-      "last_checked_at": "2026-11-20T03:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "獎金／分紅"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-20 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1534",
-      "media": "Economic Daily / UDN (United Daily News)",
-      "title": "Micron labor dispute effect: Linkou cancels Taoyuan site",
-      "url": "https://udn.com/news/story/7240/9890199",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-20T03:25:00+08:00",
-      "last_checked_at": "2026-11-20T03:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-20 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1535",
-      "media": "Economic Daily / UDN (United Daily News)",
-      "title": "Micron Singapore HBM packaging plant: first equipment move-in",
-      "url": "https://udn.com/news/story/7240/9890200",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-20T03:25:00+08:00",
-      "last_checked_at": "2026-11-20T03:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-20 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1529",
-      "media": "公民行動影音紀錄資料庫 (Civilmedia)",
-      "title": "【採訪通知】請美光公司不要打臉自己的新聞稿，支配介入工會活動，施壓個別員工",
-      "url": "https://www.civilmedia.tw/event/【採訪通知】請美光公司不要打臉自己的新聞稿，支配介入工會活動，施壓個別員工",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-20T12:00:00+08:00",
-      "listed_at": "2026-11-20T01:12:00+08:00",
-      "last_checked_at": "2026-11-20T01:12:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "union_statement",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-20 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1560",
@@ -2867,25 +2025,6 @@
       ],
       "status": "reported",
       "source_type": "media",
-      "duplicate_of": null
-    },
-    {
-      "id": "news-1581",
-      "media": "BigGo Finance JP (finance.biggo.jp)",
-      "title": "MicronのシンガポールHBM工場に初の装置搬入、桃園の労使対立が増産の最大の変数に",
-      "url": "https://finance.biggo.jp/news/8d5cb685-fa77-4a92-b037-fb80c2513aba",
-      "published_date": "2026-11-20",
-      "published_at": "2026-11-20T07:25:47+00:00",
-      "display_at": "2026-11-20T07:25:47+00:00",
-      "listed_at": "2026-11-21T17:00:00+08:00",
-      "last_checked_at": "2026-11-21T17:00:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "independent new article, full body verified via direct extract this round",
       "duplicate_of": null
     },
     {
@@ -3110,140 +2249,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1522",
-      "media": "集微网 / 爱集微 JW Insights (SC)",
-      "title": "美光台湾工会不满奖金上限200%，计划效仿三星发起罢工",
-      "url": "https://www.laoyaoba.com/n/1074917",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-19T12:00:00+08:00",
-      "listed_at": "2026-11-19T23:45:00+08:00",
-      "last_checked_at": "2026-11-19T23:45:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-19 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1525",
-      "media": "Taiwan Political Economy Collaborative 共力研究社 (t-pec.org)",
-      "title": "Micron Strike Dispute Enters a Protracted Battle",
-      "url": "https://t-pec.org/micron-strike-dispute-enters-a-protracted-battle",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-19T12:00:00+08:00",
-      "listed_at": "2026-11-19T23:45:00+08:00",
-      "last_checked_at": "2026-11-19T23:45:00+08:00",
-      "language": "EN",
-      "topics": [
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-19 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1500",
-      "media": "Taiwan Inside",
-      "title": "美光發布史上最大獎酬，台灣工會訴求凸顯制度之爭！在台最大外商醞釀罷工，三大面向一次解讀",
-      "url": "https://www.taiwaninside.com/tw/143/micron-taiwan-union-record-bonus",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-19T12:00:00+08:00",
-      "listed_at": "2026-11-19T13:25:00+08:00",
-      "last_checked_at": "2026-11-19T13:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "analysis_blog",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-19 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1499",
-      "media": "Aheadmaster（永續/供應鏈風險分析，非新聞媒體）",
-      "title": "美光勞資爭議為何仍受關注？從「人力依賴」看半導體供應鏈風險",
-      "url": "https://aheadmaster.com/micron-technology-inc-labor-relations",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-19T12:00:00+08:00",
-      "listed_at": "2026-11-19T13:25:00+08:00",
-      "last_checked_at": "2026-11-19T13:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "analysis_blog",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-19 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1491",
-      "media": "Higashi Hiroshima Digital (東広島デジタル/プレスネット)",
-      "title": "東広島の未来が変わる 巨大半導体工場がもたらす「暮らしのこれから」 マイクロンフロンティア 第１弾",
-      "url": "https://www.higashihiroshima-digital.com/report/special-micron-2611",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-19T12:00:00+08:00",
-      "listed_at": "2026-11-19T05:20:00+08:00",
-      "last_checked_at": "2026-11-19T05:20:00+08:00",
-      "language": "JP",
-      "topics": [
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "local regional-background feature",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-19 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1489",
-      "media": "Effect Story (effectstory.com)",
-      "title": "Micron Taoyuan Union Goes to Executive Yuan Before Nov. 17 Mediation",
-      "url": "https://effectstory.com/en/articles/micron-taoyuan-union-executive-yuan-petition-mediation",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-19T12:00:00+08:00",
-      "listed_at": "2026-11-19T03:12:00+08:00",
-      "last_checked_at": "2026-11-19T03:12:00+08:00",
-      "language": "EN",
-      "topics": [
-        "工會／勞資",
-        "勞資調解"
-      ],
-      "status": "syndicated",
-      "source_type": "translation copy of already-recorded zh-Hant article",
-      "duplicate_of": "https://effectstory.com/zh-Hant/articles/micron-taoyuan-union-executive-yuan-petition-mediation-nov-17",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-19 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1532",
-      "media": "鉅亨網 (cnyes)",
-      "title": "美光跌逾20%後能反攻？分析師點名3大催化劑",
-      "url": "https://news.cnyes.com/news/id/6666682",
-      "published_date": "2026-11-19",
-      "published_at": "2026-11-19T02:00:00+08:00",
-      "display_at": "2026-11-19T02:00:00+08:00",
-      "listed_at": "2026-11-20T01:14:00+08:00",
-      "last_checked_at": "2026-11-20T01:14:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null
-    },
-    {
       "id": "news-1849",
       "media": "taiwan-inoue.com（日文獨立整理部落格，引用 Newtalk/CNA/公視）",
       "title": "台湾マイクロン、桃園労組と団体協約案で合意できず 26日に再調停",
@@ -3302,26 +2307,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1483",
-      "media": "Effect Story（effectstory.com，作者林紀旭）",
-      "title": "美光桃園工會赴政院陳情 勞資 11 月 17 日下午調解",
-      "url": "https://effectstory.com/zh-Hant/articles/micron-taoyuan-union-executive-yuan-petition-mediation-nov-17",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-18T12:00:00+08:00",
-      "listed_at": "2026-11-18T17:40:00+08:00",
-      "last_checked_at": "2026-11-18T17:40:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "勞資調解"
-      ],
-      "status": "reported",
-      "source_type": "media_site_summary_analysis",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-18 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1480",
       "media": "鏡週刊 via LINE TODAY",
       "title": "美光工運變調／美光桃園勞資調解沒共識！ 11月26日再開會",
@@ -3340,65 +2325,6 @@
       "source_type": "aggregator-mirror",
       "duplicate_of": "https://mnews.tw/story/mm-20261117edi092",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1474",
-      "media": "gBizINFO（経済産業省オープンデータ）",
-      "title": "マイクロンメモリジャパンＦａｂ１５労働組合（gBizINFO 事業所情報：被保険者数1人）",
-      "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9240005012925",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-18T12:00:00+08:00",
-      "listed_at": "2026-11-18T07:40:00+08:00",
-      "last_checked_at": "2026-11-18T07:40:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "government open-data record (registry listing)",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-18 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1473",
-      "media": "J-Net21（中小企業ビジネス支援サイト, SMRJ）",
-      "title": "マイクロンメモリジャパンと商談「チャレンジマーケット2026」開催",
-      "url": "https://j-net21.smrj.go.jp/news/bt5puv000000p22o.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-18T12:00:00+08:00",
-      "listed_at": "2026-11-18T07:40:00+08:00",
-      "last_checked_at": "2026-11-18T07:40:00+08:00",
-      "language": "JP",
-      "topics": [
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "government site news (Kyushu METI consortium business matching)",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-18 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1465",
-      "media": "Investing.com Japan (machine-translated market-analysis article citing Reuters and Focus Taiwan)",
-      "title": "マイクロンテクノロジー、台湾従業員に最大68カ月分のボーナスを提示――スト警告が高まる中で",
-      "url": "https://jp.investing.com/news/stock-market-news/article-1677637",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-18T12:00:00+08:00",
-      "listed_at": "2026-11-18T03:40:00+08:00",
-      "last_checked_at": "2026-11-18T03:40:00+08:00",
-      "language": "JP",
-      "topics": [
-        "獎金／分紅",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-18 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1479",
@@ -3565,42 +2491,6 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1476",
-      "media": "Yahoo!新聞 mirror of TYENews Taoyuan ePaper",
-      "title": "美光關係企業工會等嘸成立證書 桃園勞動局：依法審查中",
-      "url": "https://n.yam.com/Article/20261117943857",
-      "published_date": "2026-11-17",
-      "published_at": "2026-11-17T16:23:00+08:00",
-      "display_at": "2026-11-17T16:23:00+08:00",
-      "listed_at": "2026-11-18T09:30:00+08:00",
-      "last_checked_at": "2026-11-18T09:30:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator-mirror",
-      "duplicate_of": "https://tyenews.com/2026-11-14/1430968/"
-    },
-    {
-      "id": "news-1440",
-      "media": "mnews (official syndication mirror of Tyenews 桃園電子報 article 1430968)",
-      "title": "美光關係企業工會等嘸成立證書 桃園勞動局：依法審查中",
-      "url": "https://mnews.tw/external/tyenews_1430968",
-      "published_date": "2026-11-17",
-      "published_at": "2026-11-17T16:23:00+08:00",
-      "display_at": "2026-11-17T16:23:00+08:00",
-      "listed_at": "2026-11-17T19:12:00+08:00",
-      "last_checked_at": "2026-11-17T19:12:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "syndicated_mirror",
-      "duplicate_of": "https://tyenews.com/2026-11-14/1430968/"
     },
     {
       "id": "news-1443",
@@ -4316,25 +3206,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1429",
-      "media": "Civil Media / 公民行動影音紀錄資料庫 (union event notice, primary source: Micron Taoyuan Union + TPCPA)",
-      "title": "【採訪通知】美光勞工需要協助！請行政院長立刻支持",
-      "url": "https://www.civilmedia.tw/event/%E3%80%90%E6%8E%A1%E8%A8%AA%E9%80%9A%E7%9F%A5%E3%80%91%E7%BE%8E%E5%85%89%E5%8B%9E%E5%B7%A5%E9%9C%80%E8%A6%81%E5%8D%94%E5%8A%A9%EF%BC%81%E8%AB%8B%E8%A1%8C%E6%94%BF%E9%99%A2%E9%95%B7%E7%AB%8B%E5%88%BB",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-17T12:00:00+08:00",
-      "listed_at": "2026-11-17T13:35:00+08:00",
-      "last_checked_at": "2026-11-17T13:35:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "union_primary",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-17 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1437",
       "media": "LTN 財富自由 / 自由時報 (stock.ltn.com.tw section copy)",
       "title": "美光桃園勞資爭議今調解 張善政「謹慎樂觀」盼資方善意回應",
@@ -4842,45 +3713,6 @@
       "source_type": "media",
       "duplicate_of": "https://www.mirrormedia.mg/story/20261116inv007",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1409",
-      "media": "Livemint (Mint) / AFP",
-      "title": "Micron workers demand 15% of operating profit as AI boom lifts chip earnings, point to Samsung, SK Hynix",
-      "url": "https://www.livemint.com/companies/news/micron-workers-demand-15-of-operating-profit-as-ai-boom-lifts-chip-earnings-point-to-samsung-sk-hynix-11789897628988.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-16T12:00:00+08:00",
-      "listed_at": "2026-11-16T23:16:00+08:00",
-      "last_checked_at": "2026-11-16T23:16:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-16 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1402",
-      "media": "Taoyuan City Government Labor Bureau press release (tycg.gov.tw)",
-      "title": "美光勞資爭議重大進展 張市長多日協調 11/17重回談判桌進入調停程序",
-      "url": "https://www.tycg.gov.tw/NewsPage_Content.aspx?n=10&s=1980241",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-16T12:00:00+08:00",
-      "listed_at": "2026-11-16T21:05:00+08:00",
-      "last_checked_at": "2026-11-16T21:05:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "勞資調解"
-      ],
-      "status": "reported",
-      "source_type": "official_press_release",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-16 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1385",
@@ -5595,25 +4427,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1334",
-      "media": "LINE TODAY（鏡週刊 Mirror Media）",
-      "title": "桃園工會認爭取分潤未果將退出協商 美光回應了",
-      "url": "https://today.line.me/tw/v3/article/LXeVy8n",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-14T12:00:00+08:00",
-      "listed_at": "2026-11-14T07:20:00+08:00",
-      "last_checked_at": "2026-11-14T07:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-14 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1312",
       "media": "三立新聞網 SETN 財經",
       "title": "美光駁司法打壓：報案為護員工安全與保密 非針對工會",
@@ -5666,44 +4479,6 @@
       "status": "reported",
       "source_type": "original_reporter",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1322",
-      "media": "Yahoo新聞（鏡週刊 Mirror Media 轉載）",
-      "title": "桃園工會認爭取分潤未果將退出協商 美光回應了",
-      "url": "https://news.yahoo.com/%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E8%AA%8D%E7%88%AD%E5%8F%96%E5%88%86%E6%BD%A4%E6%9C%AA%E6%9E%9C%E5%B0%87%E9%80%80%E5%87%BA%E5%8D%94%E5%95%86-%E7%BE%8E%E5%85%89%E5%9B%9E%E6%87%89%E4%BA%86-101800676.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-13T12:00:00+08:00",
-      "listed_at": "2026-11-13T23:16:00+08:00",
-      "last_checked_at": "2026-11-13T23:16:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "syndicated_mirror",
-      "duplicate_of": "https://www.mirrordaily.news/story/97375",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-13 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1309",
-      "media": "Wikipedia (zh-hant variant)",
-      "title": "2026年臺灣美光勞資爭議",
-      "url": "https://zh.wikipedia.org/zh-hant/2026%E5%B9%B4%E8%87%BA%E7%81%A3%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-13T12:00:00+08:00",
-      "listed_at": "2026-11-13T19:08:00+08:00",
-      "last_checked_at": "2026-11-13T19:08:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "syndicated_copy",
-      "duplicate_of": "https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E8%87%BA%E7%81%A3%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-13 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1301",
@@ -6433,44 +5208,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1352",
-      "media": "華視新聞資訊 CTINews",
-      "title": "美光勞資爭議陷僵局！桃園工會：退出協商 17日赴民進黨中央抗議",
-      "url": "https://ctinews.com/news/items/4bnbkXV7WP",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-14T23:38:00+08:00",
-      "last_checked_at": "2026-11-14T23:38:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源提供時間但未標示時區；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1351",
-      "media": "經濟日報/UDN",
-      "title": "美光桃園廠勞資爭議 工會宣布不參加17日協商",
-      "url": "https://udn.com/news/amp/story/7240/9873823",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-14T23:35:00+08:00",
-      "last_checked_at": "2026-11-14T23:35:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源提供時間但未標示時區；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1343",
       "media": "鏡新聞（Mirror Media / mnews.tw）",
       "title": "桃園工會認爭取分潤未果將退出協商 美光回應了",
@@ -6502,27 +5239,6 @@
       "language": "TW",
       "topics": [
         "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1344",
-      "media": "永豐金證券 豐雲學堂（美股觀察）",
-      "title": "美光罷工最新進度：桃園工會宣布退出11月17日協商，DRAM、HBM供應鏈風險怎麼看？｜美股觀察",
-      "url": "https://www.sinotrade.com.tw/richclub/hotstock/%E7%BE%8E%E5%85%89%E7%BD%B7%E5%B7%A5%E6%9C%80%E6%96%B0%E9%80%B2%E5%BA%A6-%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E5%AE%A3%E5%B8%83%E9%80%80%E5%87%BA11%E6%9C%8817%E6%97%A5%E5%8D%94%E5%95%86-DRAM-HBM%E4%BE%9B%E6%87%88%E9%8F%88%E9%A2%A8%E9%9A%AA%E6%80%8E%E9%BA%BC%E7%9C%8B--%E7%BE%8E%E8%82%A1%E8%A7%80%E5%AF%9F-6a9a83090c88fd3593a00aae",
-      "published_date": "2026-11-12",
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-14T17:10:00+08:00",
-      "last_checked_at": "2026-11-14T17:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工",
-        "記憶體／HBM"
       ],
       "status": "reported",
       "source_type": "media",
@@ -6858,64 +5574,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1266",
-      "media": "鏡報 mirror path (mirrormedia.mg/external)",
-      "title": "「不簽就沒錢」？美光桃園工會控遭公司施壓 認分潤談判失利、宣布退出協商",
-      "url": "https://www.mirrormedia.mg/external/mirrordaily_97375",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-12T23:10:00+08:00",
-      "last_checked_at": "2026-11-12T23:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.mirrordaily.news/story/97375",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-12 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1263",
-      "media": "自由時報",
-      "title": "桃園工會退出第4次勞資協商 美光回應「持續尋求建設性對話」",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5638655",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-12T23:10:00+08:00",
-      "last_checked_at": "2026-11-12T23:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-12 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1265",
-      "media": "ETtoday新聞雲（財經雲）",
-      "title": "美光桃園工會退出協商！控領獎金恐須個別簽約 公司否認：未要求放棄權利",
-      "url": "https://finance.ettoday.net/news/3271126",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-12T23:10:00+08:00",
-      "last_checked_at": "2026-11-12T23:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "獎金／分紅"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-12 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1259",
       "media": "中國時報",
       "title": "網紅發文稱張善政「搞掉美光」！詹江村怒告違反選罷法",
@@ -6992,44 +5650,6 @@
       "source_type": "syndicated_wire_copy",
       "duplicate_of": "https://www.france24.com/en/live-news/20261112-taiwan-union-ends-bonus-talks-with-micron-after-defeat",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1242",
-      "media": "鏡報（Mirror Report，original outlet）",
-      "title": "「不簽就沒錢」？美光桃園工會控遭公司施壓 認分潤談判失利、宣布退出協商",
-      "url": "https://www.mirrordaily.news/story/97375",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-12T15:10:00+08:00",
-      "last_checked_at": "2026-11-12T15:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-12 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1243",
-      "media": "LINE TODAY (鏡報 mirror copy)",
-      "title": "「不簽就沒錢」？美光桃園工會控遭公司施壓 認分潤談判失利、宣布退出協商 | 鏡報 | LINE TODAY",
-      "url": "https://today.line.me/tw/v3/article/Vxp0JOR",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-12T12:00:00+08:00",
-      "listed_at": "2026-11-12T15:10:00+08:00",
-      "last_checked_at": "2026-11-12T15:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator_mirror",
-      "duplicate_of": "https://www.mirrordaily.news/story/97375",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-12 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1235",
@@ -7342,6 +5962,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1231",
+      "media": "桃園電子報 tyenews（原始迫，記者黃雅蘭）",
+      "title": "駁斥漫視勞資爭議 桃園市府：張善政親自與美光高層溝通",
+      "url": "https://tyenews.com/2026/11/1428696/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-11T14:38:00+08:00",
+      "listed_at": "2026-11-12T03:10:00+08:00",
+      "last_checked_at": "2026-11-12T03:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "original publisher (recovered)",
+      "duplicate_of": "https://n.yam.com/Article/20261111268739",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-1222",
       "media": "蕃新聞 mirror；原始來源 桃園電子報（tyenews.com/2026/11/1428696），記者黃雅蘭",
       "title": "駁斥漠視勞資爭議 桃園市府：張善政親自與美光高層溝通",
@@ -7505,81 +6144,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1223",
-      "media": "Yahoo Finance / TIKR (Rexielyn Diaz)",
-      "title": "Micron Lost 17% in a Day. Its $35 Billion Buyback Can Start December 9",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-lost-17-day-35-130635996.html",
-      "published_date": "2026-11-10",
-      "published_at": "2026-11-10T21:06:00+08:00",
-      "display_at": "2026-11-10T21:06:00+08:00",
-      "listed_at": "2026-11-11T21:35:00+08:00",
-      "last_checked_at": "2026-11-11T21:35:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "independent_analysis",
-      "duplicate_of": null
-    },
-    {
-      "id": "news-1182",
-      "media": "三立新聞網 SETN",
-      "title": "「先搞掉台積電、再搞美光」 胡采蘋酸張善政：天才科技市長！",
-      "url": "https://setn.com/news/1936518",
-      "published_date": "2026-11-10",
-      "published_at": "2026-11-10T14:15:00+08:00",
-      "display_at": "2026-11-10T14:15:00+08:00",
-      "listed_at": "2026-11-10T15:20:00+08:00",
-      "last_checked_at": "2026-11-10T15:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null
-    },
-    {
-      "id": "news-1180",
-      "media": "Startup Fortune",
-      "title": "Kioxia jumps 8.6% as Kospi trips a buy sidecar, with no change to its guidance",
-      "url": "https://startupfortune.com/kioxia-jumps-86-as-kospi-trips-a-buy-sidecar-with-no-change-to-its-guidance",
-      "published_date": "2026-11-10",
-      "published_at": null,
-      "display_at": "2026-11-10T12:00:00+08:00",
-      "listed_at": "2026-11-10T13:30:00+08:00",
-      "last_checked_at": "2026-11-10T13:30:00+08:00",
-      "language": "EN",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "analysis",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1176",
-      "media": "商傳媒 Sun Media (enn.tw), 何映辰／台北報導",
-      "title": "美光科技勞資糾紛未解 暫停桃園45億美元記憶體廠計畫",
-      "url": "https://www.enn.tw/805061",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-10T12:00:00+08:00",
-      "listed_at": "2026-11-10T11:35:00+08:00",
-      "last_checked_at": "2026-11-10T11:35:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-10 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1148",
       "media": "三立新聞網 SETN",
       "title": "桃產總主導罷工 美光工程師質疑：背後出發點不單純",
@@ -7706,25 +6270,6 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1104",
-      "media": "Yahoo News TW (UDN feed mirror)",
-      "title": "3度勞資爭議協商 美光獎酬系統下周上線",
-      "url": "https://news.yahoo.com/3%E5%BA%A6%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0%E5%8D%94%E5%95%86-%E7%BE%8E%E5%85%89%E7%8D%8E%E9%85%AC%E7%B3%BB%E7%B5%B1%E4%B8%8B%E5%91%A8%E4%B8%8A%E7%B7%9A-223248782.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-08T12:00:00+08:00",
-      "listed_at": "2026-11-08T11:20:00+08:00",
-      "last_checked_at": "2026-11-08T11:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://udn.com/news/story/7240/9862947",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-08 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-1189",
@@ -7987,6 +6532,25 @@
       "duplicate_of": "https://udn.com/news/story/7238/9862644"
     },
     {
+      "id": "news-1104",
+      "media": "Yahoo News TW (UDN feed mirror)",
+      "title": "3度勞資爭議協商 美光獎酬系統下周上線",
+      "url": "https://news.yahoo.com/3%E5%BA%A6%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0%E5%8D%94%E5%95%86-%E7%BE%8E%E5%85%89%E7%8D%8E%E9%85%AC%E7%B3%BB%E7%B5%B1%E4%B8%8B%E5%91%A8%E4%B8%8A%E7%B7%9A-223248782.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-06T19:48:00+08:00",
+      "listed_at": "2026-11-08T11:20:00+08:00",
+      "last_checked_at": "2026-11-08T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9862947",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-1062",
       "media": "World Journal 世界新聞網",
       "title": "台勞資三度協商仍無共識 美光獎酬系統下周上線",
@@ -8149,6 +6713,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1095",
+      "media": "Yahoo News TW (China Times feed mirror)",
+      "title": "美光奖酬系统下周上线 11／17再讨论",
+      "url": "https://news.yahoo.com/-201000258.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-06T17:32:00+08:00",
+      "listed_at": "2026-11-08T05:20:57.229742+00:00",
+      "last_checked_at": "2026-11-08T05:20:57.229742+00:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "news_site",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261106003875-260405",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-1014",
@@ -8638,25 +7221,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1081",
-      "media": "自由時報 LTN (amp copy)",
-      "title": "美光勞資第三次協商仍無共識 訂17日再協商",
-      "url": "https://news.ltn.com.tw/amp/news/Taoyuan/breakingnews/5631981",
-      "published_date": "2026-11-06",
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-07T21:25:00+08:00",
-      "last_checked_at": "2026-11-07T21:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://news.ltn.com.tw/news/life/breakingnews/5631981",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1069",
       "media": "Meridia News (translation of PTS News)",
       "title": "Micron Agrees to Develop Employee Bonus Calculation System; 4th Labor-Management Negotiation Tentatively Set for November 17",
@@ -8716,46 +7280,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1023",
-      "media": "joho-todai.com (JP)",
-      "title": "Micronの台湾新工場Fab 11E、労使対立で建設がほぼ停止。2028年のHBM・DRAM増産計画に不透明感",
-      "url": "https://joho-todai.com/micron-taiwan-fab-11e-construction-halted-hbm-dram",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T23:30:00+08:00",
-      "last_checked_at": "2026-11-06T23:30:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1022",
-      "media": "DataCenterDynamics",
-      "title": "Ongoing labor dispute sees Micron pause construction at its $4.5bn memory fab in Taoyuan, Taiwan - report",
-      "url": "https://datacenterdynamics.com/en/news/ongoing-labor-dispute-sees-micron-pause-construction-at-its-45bn-memory-fab-in-taoyuan-taiwan-report",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T23:30:00+08:00",
-      "last_checked_at": "2026-11-06T23:30:00+08:00",
-      "language": "EN",
-      "topics": [
-        "工會／勞資",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1018",
       "media": "經濟日報（UDN）",
       "title": "美光勞資協商新進展…獎酬計算系統下周上線 勞資協議17日再協商",
@@ -8794,44 +7318,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1012",
-      "media": "自由時報 LTN",
-      "title": "美光勞資第三次協商仍無共識 訂17日再協商",
-      "url": "https://news.ltn.com.tw/news/life/breakingnews/5631981",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T19:15:00+08:00",
-      "last_checked_at": "2026-11-06T19:15:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-1013",
-      "media": "聯合報（UDN）",
-      "title": "美光桃園廠勞資協商 張善政：盡力達成雙方滿意協議",
-      "url": "https://udn.com/news/story/6656/9862001",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T19:15:00+08:00",
-      "last_checked_at": "2026-11-06T19:15:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-0994",
       "media": "news.china.com (reprint of Kuaikexi via Sina roll)",
       "title": "美光300亿工厂被迫停摆：罢工潮恐让内存涨价更猛",
@@ -8868,44 +7354,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-0988",
-      "media": "Silicon Report",
-      "title": "Micron pauses Taoyuan Fab 11E construction over profit-sharing terms",
-      "url": "https://siliconreport.com/micron-pauses-taoyuan-fab-11e-construction-over-profit-sharing-terms",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T11:17:45+08:00",
-      "last_checked_at": "2026-11-06T11:17:45+08:00",
-      "language": "EN",
-      "topics": [
-        "獎金／分紅"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0984",
-      "media": "华尔街见闻（来源：半导体行业观察）",
-      "title": "美光300亿晶圆厂，停建！",
-      "url": "https://wallstreetcn.com/articles/3785284",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T11:16:00+08:00",
-      "last_checked_at": "2026-11-06T19:15:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://news.futunn.com/post/1003574380/micron-s-30-billion-fab-construction-halted",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-0983",
@@ -8966,46 +7414,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-0978",
-      "media": "Wealth / 財訊",
-      "title": "三星大罷工，是台灣的一面鏡子！記憶體獨強、手機家電成拖油瓶 謝金河：二次西進是自不量力",
-      "url": "https://www.wealth.com.tw/articles/2872537b-0681-44b0-8aff-60759ac00432",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T07:20:00+08:00",
-      "last_checked_at": "2026-11-06T07:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "罷工",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0977",
-      "media": "NOWnews",
-      "title": "快訊／三星全面罷工急轉彎！工會宣布暫緩 薪資案交會員投票",
-      "url": "https://www.nownews.com/news/6838373",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T07:20:00+08:00",
-      "last_checked_at": "2026-11-06T07:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-0971",
       "media": "經濟日報（聯合報系）",
       "title": "勞資紛擾 美光千億投資生變…經部：持續協調磋商",
@@ -9042,63 +7450,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-0955",
-      "media": "Phoenix / ifeng original (凤凰AI研究院)",
-      "title": "工程师年薪翻三倍还不够？美光在台遭遇逼宫",
-      "url": "https://original.ifeng.com/c/8xoGezoiCuP",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T01:12:00+08:00",
-      "last_checked_at": "2026-11-06T01:20:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0952",
-      "media": "Liberty Times Finance (自由時報)",
-      "title": "桃園擴廠沒了？傳美光因勞資糾紛喊停1480億投資計畫",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5630851",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T01:12:00+08:00",
-      "last_checked_at": "2026-11-06T01:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0954",
-      "media": "Futu News (富途牛牛)",
-      "title": "美光300亿晶圆厂，停建！",
-      "url": "https://news.futunn.com/post/1003574380/micron-s-30-billion-fab-construction-halted",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-06T12:00:00+08:00",
-      "listed_at": "2026-11-06T01:12:00+08:00",
-      "last_checked_at": "2026-11-06T19:15:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-06 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-0947",
@@ -9683,25 +8034,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1252",
-      "media": "都会证券 Doo Financial (market analysis)",
-      "title": "六成产能的两家厂：台中签了字，桃园照罢一天",
-      "url": "https://www.doofinancial.com.au/zh/media/micron-taiwan-taichung-taoyuan-union-strike-profit-sharing-ratio",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-05T12:00:00+08:00",
-      "listed_at": "2026-11-12T19:15:00+08:00",
-      "last_checked_at": "2026-11-12T19:15:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "independent_analysis",
-      "duplicate_of": null,
-      "display_time_note": "來源提供時間但未標示時區；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1192",
       "media": "Gate News",
       "title": "マイクロン、45億ドル規模の投資紛争を受け桃園工場の建設を停止",
@@ -9718,44 +8050,6 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://news.cnyes.com/news/id/6648995",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1186",
-      "media": "Gate News（聚合頁，明確標註來源為 BlockBeats/Bloomberg）",
-      "title": "美光因勞資爭議，於11月5日暫停在台灣桃園興建晶片廠的45億美元計畫",
-      "url": "https://gate.com/zh-tw/news/detail/micron-halts-45b-taiwan-taoyuan-chip-factory-plan-amid-labor-dispute-on-25426509",
-      "published_date": "2026-11-05",
-      "published_at": null,
-      "display_at": "2026-11-05T12:00:00+08:00",
-      "listed_at": "2026-11-10T17:30:00+08:00",
-      "last_checked_at": "2026-11-10T17:30:00+08:00",
-      "language": "SC",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator",
-      "duplicate_of": "https://sa.marketscreener.com/news/micron-pauses-work-on-4-5-billion-taiwan-plant-bloomberg-news-reports-ce785fdcdd88af021",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1185",
-      "media": "BlockBeats（聚合頁，明確轉載 Bloomberg）",
-      "title": "美光暂停桃园45亿美元建厂计划，劳资纠纷威胁AI存储芯片扩产",
-      "url": "https://www.theblockbeats.info/flash/375695",
-      "published_date": "2026-11-05",
-      "published_at": null,
-      "display_at": "2026-11-05T12:00:00+08:00",
-      "listed_at": "2026-11-10T17:30:00+08:00",
-      "last_checked_at": "2026-11-10T17:30:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator",
-      "duplicate_of": "https://sa.marketscreener.com/news/micron-pauses-work-on-4-5-billion-taiwan-plant-bloomberg-news-reports-ce785fdcdd88af021",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
@@ -10236,63 +8530,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-0924",
-      "media": "茉莉花新聞網 Molihua News",
-      "title": "台湾美光桃园工会22日罢工一天 声援台中工会第二次调解",
-      "url": "https://molihua.org/zonghe-1358/",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-05T12:00:00+08:00",
-      "listed_at": "2026-11-05T15:20:00+08:00",
-      "last_checked_at": "2026-11-05T15:20:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-05 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0922",
-      "media": "TradingKey（zh-hans 版）",
-      "title": "尽管美光与台中工会达成协议，桃园工会仍如期启动24小时罢工",
-      "url": "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/262231113-micron-taichung-plant-union-agreement-taoyuan-union-24-hour-strike-tradingkey",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-05T12:00:00+08:00",
-      "listed_at": "2026-11-05T13:20:00+08:00",
-      "last_checked_at": "2026-11-05T13:20:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262231170-micron-taichung-plant-union-agreement-taoyuan-union-24-hour-strike-tradingkey",
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-05 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0906",
-      "media": "NOWnews",
-      "title": "國科會看好科學園區全年營收上看7.56兆元 美光爭議全力協助",
-      "url": "https://nownews.com/news/6879068",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-05T12:00:00+08:00",
-      "listed_at": "2026-11-05T09:25:21.880786+08:00",
-      "last_checked_at": "2026-11-05T09:25:21.880786+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-05 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-1203",
       "media": "Rest of World",
       "title": "A rare strike in Taiwan exposes labor unrest beneath the global AI rush",
@@ -10553,45 +8790,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-0870",
-      "media": "聯合新聞網／經濟日報",
-      "title": "台灣美光罷工危機升高 業界：牽動記憶體供給…茲事體大",
-      "url": "https://udn.com/news/story/7240/9801569",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-04T12:00:00+08:00",
-      "listed_at": "2026-11-04T23:15:35.580438+08:00",
-      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
-      "language": "TW",
-      "topics": [
-        "罷工",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-04 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0866",
-      "media": "焦點事件 Events in Focus",
-      "title": "美光勞資爭議》工會批資方擅自放話 破壞協商信任",
-      "url": "https://eventsinfocus.org/news/7148444",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-11-04T12:00:00+08:00",
-      "listed_at": "2026-11-04T23:15:35.580438+08:00",
-      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-11-04 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-0864",
@@ -11248,24 +9446,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1541",
-      "media": "47news / Chugoku Shimbun digital (JP, Hiroshima local)",
-      "title": "東広島のマイクロン工事、大量バス送迎スタート ラッシュ避けて建設従業員を運ぶ 【広島シリコンヒルズ】",
-      "url": "https://www.47news.jp/15172804.html",
-      "published_date": "2026-11-02",
-      "published_at": "2026-11-02T12:31:00+09:00",
-      "display_at": "2026-11-02T12:31:00+09:00",
-      "listed_at": "2026-11-20T05:15:00+08:00",
-      "last_checked_at": "2026-11-20T05:15:00+08:00",
-      "language": "JP",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.chugoku-np.co.jp/articles/-/918516"
-    },
-    {
       "id": "news-1093",
       "media": "FTV / 民視新聞網",
       "title": "美光發獎金！員工一覺醒來136萬入袋 嗨喊「改去冰島過耶誕」",
@@ -11339,25 +9519,6 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1714",
-      "media": "TVBS 財經",
-      "title": "美光財報／Q4營收飆4倍！小摩反憂「股價恐暴跌」 最新目標價曝",
-      "url": "https://news.tvbs.com.tw/money/4029912",
-      "published_date": "2026-11-01",
-      "published_at": null,
-      "display_at": "2026-11-01T12:00:00+08:00",
-      "listed_at": "2026-11-25T21:20:00+08:00",
-      "last_checked_at": "2026-11-25T21:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1101",
@@ -11736,87 +9897,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-0789",
-      "media": "永豐金證券 豐雲學堂",
-      "title": "美光罷工最新進度：桃園工會取得罷工權，董事會10月8日表態成關鍵，DRAM、HBM供應鏈受衝擊？｜美股觀察",
-      "url": "https://www.sinotrade.com.tw/richclub/hotstock/%E7%BE%8E%E5%85%89%E7%BD%B7%E5%B7%A5%E6%9C%80%E6%96%B0%E9%80%B2%E5%BA%A6-%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E5%8F%96%E5%BE%97%E7%BD%B7%E5%B7%A5%E6%AC%8A-%E8%91%A3%E4%BA%8B%E6%9C%8310%E6%9C%888%E6%97%A5%E8%A1%A8%E6%85%8B%E6%88%90%E9%97%9C%E9%8D%B5-DRAM-HBM%E4%BE%9B%E6%87%89%E9%8F%88%E5%8F%97%E8%A1%9D%E6%93%8A--%E7%BE%8E%E8%82%A1%E8%A7%80%E5%AF%9F-6a9a83090c88fd3593a00aae",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-30T12:00:00+08:00",
-      "listed_at": "2026-10-30T17:10:00+08:00",
-      "last_checked_at": "2026-10-30T17:10:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-30 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0770",
-      "media": "自由時報（紙本）",
-      "title": "美光史上最高獎酬》工會不買單喊罷工 業界憂衝擊供應鏈缺口",
-      "url": "https://ec.ltn.com.tw/article/paper/1770300",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-30T12:00:00+08:00",
-      "listed_at": "2026-10-30T09:12:00+08:00",
-      "last_checked_at": "2026-10-30T09:12:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-30 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0753",
-      "media": "silicon.co.uk",
-      "title": "One Micron Taiwan Union To Stage Strike, As Another Signs Deal",
-      "url": "https://www.silicon.co.uk/cloud/ai/micron-union-631979",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-30T12:00:00+08:00",
-      "listed_at": "2026-10-30T03:40:00+08:00",
-      "last_checked_at": "2026-10-30T03:40:00+08:00",
-      "language": "EN",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-30 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0754",
-      "media": "TradingKey（日本語版）",
-      "title": "マイクロンが台中労組と合意も、桃園労組は予定通り24時間のストライキを実施",
-      "url": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262231170-micron-taichung-plant-union-agreement-taoyuan-union-24-hour-strike-tradingkey",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-30T12:00:00+08:00",
-      "listed_at": "2026-10-30T03:40:00+08:00",
-      "last_checked_at": "2026-10-30T03:40:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-30 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
       "id": "news-0808",
       "media": "Yahoo Finance / Tom's Hardware",
       "title": "5 years’ worth of salary in bonuses given to 700 eligible Micron workers as company continues to battle union",
@@ -11853,66 +9933,6 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
-    },
-    {
-      "id": "news-0708",
-      "media": "自由財經（Liberty Times Finance）",
-      "title": "200％獎金上限「相對剝奪感劇增」台灣美光工會醞釀罷工",
-      "url": "https://ec.ltn.com.tw/article/breakingnews/5525492",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-29T12:00:00+08:00",
-      "listed_at": "2026-10-29T19:01:00+08:00",
-      "last_checked_at": "2026-10-29T19:01:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "獎金／分紅",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-29 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0712",
-      "media": "finanztrends.de",
-      "title": "Micron Aktie: Neuer Bonusplan rechnet Investitionen raus",
-      "url": "https://finanztrends.de/news/micron-aktie-neuer-bonusplan-rechnet-investitionen-raus",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-29T12:00:00+08:00",
-      "listed_at": "2026-10-29T19:01:00+08:00",
-      "last_checked_at": "2026-10-29T19:01:00+08:00",
-      "language": "DE",
-      "topics": [
-        "獎金／分紅"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-29 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
-    },
-    {
-      "id": "news-0710",
-      "media": "ETtoday 財經雲",
-      "title": "台灣美光工會喊「不要一次性獎金、要15％營利分潤」 公司：持續傾聽",
-      "url": "https://finance.ettoday.net/news/3237805",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-29T12:00:00+08:00",
-      "listed_at": "2026-10-29T19:01:00+08:00",
-      "last_checked_at": "2026-10-29T19:01:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "獎金／分紅"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-29 作排序參考，12:00（台北時間）為估值，非來源發布時間。"
     },
     {
       "id": "news-0667",
@@ -14761,6 +12781,25 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-1094",
+      "media": "Yahoo News TW (PeopleNews feed mirror)",
+      "title": "台湾工会撼动美光全球奖酬制度 新增季分红、IPP最高500%",
+      "url": "https://news.yahoo.com/-095532318.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-11-08T05:20:57.229742+00:00",
+      "last_checked_at": "2026-11-08T05:20:57.229742+00:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "news_site",
+      "duplicate_of": "https://www.peoplenews.tw/articles/hot-news/63124",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-1070",
       "media": "Central Oregon Daily (Reuters wire copy)",
       "title": "Micron unveils global profit-linked bonus plan after Taiwan union pressure",
@@ -16158,6 +14197,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1134",
+      "media": "Cnyes (gfe-desktop variant)",
+      "title": "勞資爭議現曙光！台灣美光與台中工會簽署協議 撤回10/22調解程序",
+      "url": "https://gfe-desktop.cnyes.com/news/id/6634988",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-10-21T15:19:00+08:00",
+      "listed_at": "2026-11-09T13:36:00+08:00",
+      "last_checked_at": "2026-11-09T13:36:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6634988",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-0693",
       "media": "Cnyes",
       "title": "勞資爭議現曙光！台灣美光與台中工會簽署協議 撤回10/22調解程序",
@@ -17418,24 +15477,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1401",
-      "media": "鉅亨网 cnyes",
-      "title": "美光震荡收黑 AI投资疑虑升温、韩国新股惨跌与桃园罢工添压力",
-      "url": "https://news.cnyes.com/news/id/6634626",
-      "published_date": "2026-10-21",
-      "published_at": "2026-10-21T08:10:00+08:00",
-      "display_at": "2026-10-21T08:10:00+08:00",
-      "listed_at": "2026-11-16T19:25:00+08:00",
-      "last_checked_at": "2026-11-16T19:25:00+08:00",
-      "language": "TW",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null
-    },
-    {
       "id": "news-0783",
       "media": "财联社 Cailian Press",
       "title": "美光劳资纠纷峰回路转！称与台中工会已达成协议",
@@ -17605,25 +15646,6 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202610200191.aspx"
-    },
-    {
-      "id": "news-1486",
-      "media": "news.futunn.com watchlist (source: Zhitong Finance via Futu)",
-      "title": "美光股价反彙之际，桃园工会计划罗工! AI存储芯片交付迎来考验",
-      "url": "https://news.futunn.com/post/1001638264/as-micron-s-stock-rebounds-the-taoyuan-union-is-planning",
-      "published_date": "2026-10-20",
-      "published_at": null,
-      "display_at": "2026-10-20T12:00:00+08:00",
-      "listed_at": "2026-11-18T21:30:00+08:00",
-      "last_checked_at": "2026-11-18T21:30:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1348",
@@ -19071,46 +17093,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1611",
-      "media": "Asiadaily（Asia Daily 中文）",
-      "title": "美光桃园工会获准罢工，要求永久分享利润",
-      "url": "https://cn.asiadaily.org/news/14767",
-      "published_date": "2026-10-11",
-      "published_at": null,
-      "display_at": "2026-10-11T12:00:00+08:00",
-      "listed_at": "2026-11-22T13:20:00+08:00",
-      "last_checked_at": "2026-11-22T13:20:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://asiadaily.org/news/14767/",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1577",
-      "media": "asiadaily (Japanese mirror)",
-      "title": "マイクロン桃園工場の労組、ストライキを承認 恒久的な利益配分を要求",
-      "url": "https://jp.asiadaily.org/news/14767/",
-      "published_date": "2026-10-11",
-      "published_at": null,
-      "display_at": "2026-10-11T12:00:00+08:00",
-      "listed_at": "2026-11-21T13:25:00+08:00",
-      "last_checked_at": "2026-11-21T13:25:00+08:00",
-      "language": "JP",
-      "topics": [
-        "工會／勞資",
-        "獎金／分紅",
-        "罷工"
-      ],
-      "status": "syndicated",
-      "source_type": "Japanese translation copy of recorded asiadaily master (independent_analysis, background, no new facts)",
-      "duplicate_of": "https://asiadaily.org/news/14767/",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1635",
       "media": "Medium (Tai, Japanese semiconductor engineer)",
       "title": "Micron Taiwan Union Wins Strike Mandate, JNTC Bets on Glass Substrates - Semiconductor News, October 11, 2026",
@@ -19186,6 +17168,25 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-0898",
+      "media": "Futu News (富途牛牛)",
+      "title": "美光宣布推出与全球员工挂钩的公司利润新季度奖金计划，以回应台湾工会关于利润分享的要求",
+      "url": "https://news.futunn.com/flash/1001924290/micron-announces-new-quarterly-bonus-scheme-for-employees-worldwide-linked",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-10-09T12:00:00+08:00",
+      "listed_at": "2026-11-05T05:50:00+08:00",
+      "last_checked_at": "2026-11-05T05:50:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chosun.com/english/industry-en/2026-10-09/C3LBGVWWFVDIJCF7O45QVPBC4E/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-0862",
@@ -19498,44 +17499,6 @@
       "source_type": "independent",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1308",
-      "media": "TIKR.com (zh)",
-      "title": "美光台湾厂员工因奖金方案争议批准罢工行动",
-      "url": "https://www.tikr.com/zh/blog/micron-taiwan-workers-authorize-strike-bonus-dispute",
-      "published_date": "2026-10-08",
-      "published_at": null,
-      "display_at": "2026-10-08T12:00:00+08:00",
-      "listed_at": "2026-11-13T19:16:00+08:00",
-      "last_checked_at": "2026-11-13T19:16:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "syndicated_copy",
-      "duplicate_of": "https://www.tikr.com/blog/micron-workers-in-taiwan-authorize-a-strike-and-wants-15-of-operating-profit-heres-what-that-would-cost",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1250",
-      "media": "Commonwealth Magazine (English edition)",
-      "title": "A Strike Vote at Micron Taoyuan Could Be the First in Taiwan's Chip Industry",
-      "url": "https://english.cw.com.tw/article/article.action?id=5049",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-08T12:00:00+08:00",
-      "listed_at": "2026-11-12T19:15:00+08:00",
-      "last_checked_at": "2026-11-12T19:15:00+08:00",
-      "language": "EN",
-      "topics": [
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "original_analysis",
-      "duplicate_of": null,
-      "display_time_note": "來源提供時間但未標示時區；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-0986",
@@ -20812,26 +18775,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-1636",
-      "media": "Gate News (zh-tw); page disclaimer says content may come from third-party sources; body is a Reuters-sourced rewrite",
-      "title": "美光科技股價下跌，台灣工會因複製津貼爭議授權罷工",
-      "url": "https://www.gate.com/zh-tw/news/detail/MU/micron-stocks-fall-as-taiwan-union-authorizes-strike-over-bonus-dispute-24808134",
-      "published_date": "2026-10-07",
-      "published_at": null,
-      "display_at": "2026-10-07T12:00:00+08:00",
-      "listed_at": "2026-11-22T21:35:00+08:00",
-      "last_checked_at": "2026-11-22T21:35:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工"
-      ],
-      "status": "syndicated",
-      "source_type": "syndicated_rewrite",
-      "duplicate_of": "https://www.gate.com/news/detail/MU/micron-taiwan-union-wins-strike-vote-with-99-approval-demands-15-profit-24801006",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1632",
       "media": "焦點事件 EventsInFocus",
       "title": "美光罷工》同意88.3%　桃園廠通過罷工投票",
@@ -20987,46 +18930,6 @@
       "status": "syndicated",
       "source_type": "news_article",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202610070247.aspx",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1590",
-      "media": "UDN 經濟日報 (CNA wire copy)",
-      "title": "美光桃園廠工會取得罷工權 市調：晶圓廠良率下降影響DRAM產出",
-      "url": "https://udn.com/news/story/7240/9800971",
-      "published_date": "2026-10-07",
-      "published_at": null,
-      "display_at": "2026-10-07T12:00:00+08:00",
-      "listed_at": "2026-11-21T23:30:00+08:00",
-      "last_checked_at": "2026-11-21T23:30:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "罷工",
-        "記憶體／HBM"
-      ],
-      "status": "syndicated",
-      "source_type": "news_article",
-      "duplicate_of": "https://www.cna.com.tw/news/afe/202610070268.aspx",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1585",
-      "media": "TIKR zh-hans variant (tikr.com/zh, translation of recorded EN master)",
-      "title": "美光台湾员工授权罢工并要求15%营业利润分成。以下是其潜在成本",
-      "url": "https://www.tikr.com/zh/blog/micron-workers-in-taiwan-authorize-a-strike-and-wants-15-of-operating-profit-heres-what-that-would-cost",
-      "published_date": "2026-10-07",
-      "published_at": null,
-      "display_at": "2026-10-07T12:00:00+08:00",
-      "listed_at": "2026-11-21T19:40:00+08:00",
-      "last_checked_at": "2026-11-21T19:40:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "zh-hans translation copy of recorded EN master (syndicated, same author, same figures, paragraph-equivalent)",
-      "duplicate_of": "https://www.tikr.com/blog/micron-workers-in-taiwan-authorize-a-strike-and-wants-15-of-operating-profit-heres-what-that-would-cost",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
@@ -22125,25 +20028,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1779",
-      "media": "Investing.com (India mirror)",
-      "title": "With record earnings in the rearview, Micron faces Taiwan strike prospects",
-      "url": "https://in.investing.com/news/stock-market-news/with-record-earnings-in-the-rearview-micron-faces-taiwan-strike-prospects-5615182",
-      "published_date": "2026-10-01",
-      "published_at": null,
-      "display_at": "2026-10-01T12:00:00+08:00",
-      "listed_at": "2026-11-27T05:45:00+08:00",
-      "last_checked_at": "2026-11-27T05:45:00+08:00",
-      "language": "EN",
-      "topics": [
-        "罷工"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.investing.com/news/stock-market-news/with-record-earnings-in-the-rearview-micron-faces-taiwan-strike-prospects-4927735",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1061",
       "media": "財訊雙週刊 (Wealth Magazine)",
       "title": "美光財報亮眼、台灣投資衝上1.6兆元！4大廠區同步擴建 台灣供應鏈名單出列",
@@ -22161,28 +20045,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-0366",
-      "media": "Global Sources",
-      "title": "Micron Taiwan union votes on strike over profit-sharing demands",
-      "url": "https://www.globalsources.com/sourcing-digest/micron-taiwan-union-votes-on-strike-over-profit-sharing-demands/",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-10-01T12:00:00+08:00",
-      "listed_at": "2026-10-01T09:27:13+08:00",
-      "last_checked_at": "2026-10-01T09:27:13+08:00",
-      "language": "EN",
-      "topics": [
-        "工會／勞資",
-        "獎金／分紅",
-        "罷工"
-      ],
-      "status": "reported",
-      "source_type": "analysis",
-      "duplicate_of": null,
-      "display_time_note": "原始發布時間無法核實；以首次追蹤日 2026-10-01 作排序參考，12:00（台北時間）為估值，非來源發布時間。",
-      "updated_date_note": "來源更新時間（非發布日；時區未明）：2026-09-29 22:35／2026-09-30 10:35（不同呈現）"
     },
     {
       "id": "news-0365",
@@ -22411,26 +20273,6 @@
       "status": "reported",
       "source_type": "news_agency_original",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1777",
-      "media": "Chainvest (JP AI-analysis blog)",
-      "title": "Micronストライキで半導体・AI株はどう動くか 関連銘柄を整理",
-      "url": "https://chainvest.jp/topics/industry-tech/20260924-7xn9xg",
-      "published_date": "2026-09-24",
-      "published_at": null,
-      "display_at": "2026-09-24T12:00:00+08:00",
-      "listed_at": "2026-11-27T05:45:00+08:00",
-      "last_checked_at": "2026-11-27T05:45:00+08:00",
-      "language": "JP",
-      "topics": [
-        "罷工",
-        "記憶體／HBM"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-0351",
@@ -23608,7 +21450,7 @@
       ],
       "status": "syndicated",
       "source_type": "AMP mirror copy of recorded JJI master (syndicated, paragraph-identical)",
-      "duplicate_of": "https://jiji.com/jc/article?g=afp&k=20260918049373a"
+      "duplicate_of": "https://www.jiji.com/jc/article?k=20260918049373a&g=afp"
     },
     {
       "id": "news-1214",
@@ -24120,6 +21962,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1853",
+      "media": "Moomoo（富途）／Reuters",
+      "title": "マイクロン・台湾の労働組合が利益配分の要求を強く求め、ストライキの準備を継続している",
+      "url": "https://www.moomoo.com/news/post/76286465",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-09-15T14:17:00+08:00",
+      "listed_at": "2026-11-29T21:22:00+08:00",
+      "last_checked_at": "2026-11-29T21:22:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-taiwan-union-presses-profit-sharing-demand-keeps-strike-preparations-2026-09-15",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-0249",
@@ -25638,25 +23501,6 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
-      "id": "news-1564",
-      "media": "Investing.com zh-CN（AI翻譯副本）",
-      "title": "美光科技向中国台湾员工提供最高68个月奖金，罢工威胁阴云未散",
-      "url": "https://cn.investing.com/news/stock-market-news/article-3562774",
-      "published_date": null,
-      "published_at": null,
-      "display_at": "2026-09-11T12:00:00+08:00",
-      "listed_at": "2026-11-20T21:21:00+08:00",
-      "last_checked_at": "2026-11-20T21:21:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.investing.com/news/stock-market-news/micron-offers-taiwan-workers-up-to-68month-bonuses-as-strike-threat-looms-4897688",
-      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-1544",
@@ -27862,25 +25706,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-0173",
-      "media": "BigGo ファイナンス",
-      "title": "米マイクロン台湾工場でストライキの動き 韓国勢並みの利益配分を要求",
-      "url": "https://finance.biggo.jp/news/9a216d68-f24c-47df-8e1d-33753852d7b9",
-      "published_date": "2026-09-01",
-      "published_at": "2026-09-01T12:05:28+00:00",
-      "display_at": "2026-09-01T12:05:28+00:00",
-      "listed_at": "2026-09-09T01:04:06+08:00",
-      "last_checked_at": "2026-09-11T05:03:09.487199+08:00",
-      "language": "JP",
-      "topics": [
-        "獎金／分紅",
-        "罷工"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator_translation",
-      "duplicate_of": "https://finance.biggo.com/news/9a216d68-f24c-47df-8e1d-33753852d7b9"
-    },
-    {
       "id": "news-1736",
       "media": "Futu News flash (news.futunn.com, Futu)",
       "title": "美光科技中国台湾工会：除非同意对奖金制度进行改革，否则他们将发起罢工",
@@ -28761,25 +26586,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-0077",
-      "media": "BigGo ファイナンス",
-      "title": "マイクロン台湾の従業員、ストライキへ前進——8割が賞与制度見直しを支持",
-      "url": "https://finance.biggo.jp/news/293528b8-ee19-4e4f-95bf-68b17470950d",
-      "published_date": "2026-08-29",
-      "published_at": "2026-08-29T02:32:11+08:00",
-      "display_at": "2026-08-29T02:32:11+08:00",
-      "listed_at": "2026-09-02T23:39:10+08:00",
-      "last_checked_at": "2026-09-10T11:02:40.741343+08:00",
-      "language": "JP",
-      "topics": [
-        "獎金／分紅",
-        "罷工"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator_translation",
-      "duplicate_of": "https://finance.biggo.com.tw/news/293528b8-ee19-4e4f-95bf-68b17470950d"
-    },
-    {
       "id": "news-0027",
       "media": "TrendForce",
       "title": "[News] Micron Taiwan Strike Vote Possible in Sept. as ~80% Union Back Action Over Bonus Gap With Samsung, SK hynix",
@@ -28898,25 +26704,6 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
-    },
-    {
-      "id": "news-1528",
-      "media": "富途资讯（芯智讯，HK 頁）",
-      "title": "效仿三星！美光台湾工会计划罢工！",
-      "url": "https://news.futunn.com/hk/post/1000750972",
-      "published_date": "2026-08-02",
-      "published_at": null,
-      "display_at": "2026-08-02T12:00:00+08:00",
-      "listed_at": "2026-11-19T23:45:00+08:00",
-      "last_checked_at": "2026-11-20T05:15:00+08:00",
-      "language": "SC",
-      "topics": [
-        "美光產業"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://news.futunn.com/post/76974495",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1119",
@@ -29089,6 +26876,24 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-1851",
+      "media": "TVBS 財經",
+      "title": "美光開始裁員！員工「10分鐘就走人」 公司證實回應了",
+      "url": "https://news.tvbs.com.tw/money/2039013",
+      "published_date": "2023-02-10",
+      "published_at": "2023-02-10T16:16:31+08:00",
+      "display_at": "2023-02-10T16:16:31+08:00",
+      "listed_at": "2026-11-29T21:20:00+08:00",
+      "last_checked_at": "2026-11-29T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-0741",
       "media": "NOWnews（中央社）",
       "title": "美光聲請停止工會理事長復職 最高行政法院駁回",
@@ -29144,6 +26949,2261 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1850",
+      "media": "Asia Daily (Japanese edition, jp.asiadaily.org)",
+      "title": "営業利益15％の配分求める マイクロン台湾の労組、10月22日にスト計画",
+      "url": "https://jp.asiadaily.org/news/15910/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-29T09:20:00+08:00",
+      "last_checked_at": "2026-11-29T09:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "independent_analysis",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1832",
+      "media": "Nikkei (日本経済新聞)",
+      "title": "不足のDRAM「2027年にさらに逼迫」 マイクロン日本法人トップ",
+      "url": "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-28T13:20:00+08:00",
+      "last_checked_at": "2026-11-28T13:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1824",
+      "media": "NOWnews (nownews.com)",
+      "title": "美光工會質疑勞資協議效力！勞動部：可循司法民事訴訟途徑處理",
+      "url": "https://nownews.com/news/6877319",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-28T05:25:00+08:00",
+      "last_checked_at": "2026-11-28T05:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1815",
+      "media": "焦點事件 / Events In Focus (eventsinfocus.org)",
+      "title": "美光罷工》桃園工會投票否決方案 十二月續調解",
+      "url": "https://eventsinfocus.org/news/7148581",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-28T03:40:00+08:00",
+      "last_checked_at": "2026-11-28T03:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1818",
+      "media": "Liberty Times Finance (stock.ltn.com.tw)",
+      "title": "台灣美光關係企業工會申請登記 桃市府勞動局已啟動審查",
+      "url": "https://stock.ltn.com.tw/article/6ka1hfbbzlk2",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-28T03:40:00+08:00",
+      "last_checked_at": "2026-11-28T03:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1812",
+      "media": "NOWnews 今日新聞",
+      "title": "美光驚爆撤資關廠？張善政長文戰民進黨「這手法」再次重演",
+      "url": "https://nownews.com/news/6895963",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-28T01:40:00+08:00",
+      "last_checked_at": "2026-11-28T01:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1811",
+      "media": "Commonwealth Magazine (cw.com.tw)",
+      "title": "美光勞資爭議100天！問題為何未解？會加速外商撤資台灣嗎？",
+      "url": "https://www.cw.com.tw/article/5143923",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-28T01:40:00+08:00",
+      "last_checked_at": "2026-11-28T01:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1771",
+      "media": "Taoyuan Electron News (tyenews.com)",
+      "title": "美光恐關桃園廠？工會痛批資方協商前放話施壓 反對不合理「和平協議」",
+      "url": "https://tyenews.com/2026-11-1434673/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-27",
+      "last_checked_at": "2026-11-27",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1741",
+      "media": "Wealth Magazine 財訊 (wealth.com.tw; Shie Jone-hwa original post text)",
+      "title": "謝金河：美光在台灣可能做出最壞的決定！",
+      "url": "https://www.wealth.com.tw/articles/aff3b77b-f6a5-49ae-a35f-53fa9d09a532",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-26T13:45:00+08:00",
+      "last_checked_at": "2026-11-26T13:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1735",
+      "media": "Liberty Times LTN (ec.ltn.com.tw, Taoyuan)",
+      "title": "謝金河評論美光可能關廠？市府：不多做評論、全力協調勞資達成共識",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5653857",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-26T11:20:00+08:00",
+      "last_checked_at": "2026-11-26T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1728",
+      "media": "Yahoo Finance (article states it first appeared on GuruFocus, sourced to Seeking Alpha news item)",
+      "title": "Micron Rolls Out Quarterly Profit-Linked Bonuses",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-rolls-quarterly-profit-linked-162125635.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-26T07:12:00+08:00",
+      "last_checked_at": "2026-11-26T07:12:00+08:00",
+      "language": "EN",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "market_analysis",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1725",
+      "media": "Futu News flash (MT Newswires/Reuters wire, machine-translated)",
+      "title": "美光表示已与台湾台中工会达成劳资协议 / Micron Says It Has Reached Labour-Management Agreement With Taichung Union in Taiwan",
+      "url": "https://news.futunn.com/flash/1001765157/micron-says-it-has-reached-labour-management-agreement-with-taichung",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-26T01:22:00+08:00",
+      "last_checked_at": "2026-11-26T01:22:00+08:00",
+      "language": "SC",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "aggregator/flash",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1724",
+      "media": "DataCenterDynamics (citing Nikkei Asia)",
+      "title": "Micron plans $9.6bn HBM fab at Hiroshima site - report",
+      "url": "https://datacenterdynamics.com/en/news/micron-planning-96bn-hbm-fab-at-hiroshima-site-report",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-26T01:20:00+08:00",
+      "last_checked_at": "2026-11-26T01:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1759",
+      "media": "DIGITIMES (digitimes.com.tw canonical re-established)",
+      "title": "美光台湾工会投票取得罢工权 逾9成投票会员同意罢工",
+      "url": "https://gb-www.digitimes.com.tw/tech/dt/n/shwnws.asp?CnlID=1&id=0000770822_JAU748X03K5LVT1BMDMZL",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-26",
+      "last_checked_at": "2026-11-26",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1716",
+      "media": "財訊 (Wealth) - Samsung strike article",
+      "title": "三星全面罷工喊卡！ 「最後1小時」驚險拆彈",
+      "url": "https://www.wealth.com.tw/articles/14a6229b-5b86-4a5f-81a8-ee7de6bbd2ed",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-25T21:20:00+08:00",
+      "last_checked_at": "2026-11-25T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1697",
+      "media": "三立iNEWS",
+      "title": "美光工會遭外部勢力「借殼」主導？桃產總把罷工當目的 恐嚇跑1.6兆外資",
+      "url": "https://inews.setn.com/news/1940483",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-24T23:12:00+08:00",
+      "last_checked_at": "2026-11-24T23:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1681",
+      "media": "Futu News flash",
+      "title": "[DISCOVERY ONLY - page returned 403/not-found shell; body not extractable]",
+      "url": "https://news.futunn.com/flash/1001830470/micron-technology-s-taoyuan-union-in-taiwan-china-despite-the",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-23T17:25:00+08:00",
+      "last_checked_at": "2026-11-23T17:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media (aggregator)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1661",
+      "media": "Joho Todai (independent analysis synthesizing Bloomberg/CNA/Taiwan News)",
+      "title": "Labor Dispute Nearly Halts Construction of Micron's Taiwan Fab 11E, Clouding 2028 HBM and DRAM Expansion Plans",
+      "url": "https://joho-todai.com/en/micron-taiwan-fab-11e-construction-halted-hbm-dram/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-23T11:30:00+08:00",
+      "last_checked_at": "2026-11-23T11:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "independent_analysis",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1653",
+      "media": "Liberty Times (自由時報)",
+      "title": "美光桃園工會退出勞資協商 桃市府籲透過務實、理性對話進行協商",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5638612",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-23T05:55:00+08:00",
+      "last_checked_at": "2026-11-23T05:55:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1652",
+      "media": "財訊 (Wealth Magazine, TW)",
+      "title": "美光台中四廠今啟用！先進製程落地台灣",
+      "url": "https://wealth.com.tw/articles/690adfa2-6e8f-4008-848c-2a97a10c8b16",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-23T05:30:00+08:00",
+      "last_checked_at": "2026-11-23T05:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1648",
+      "media": "Futu News (market roundup)",
+      "title": "成交额TOP20 | 甲骨文跳涨8.5%后转跌；美光将发史上最高员工奖金",
+      "url": "https://news.futunn.com/post/79171202/top-20-by-trading-volume-oracle-shares-reversed-gains-to",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-23T03:12:00+08:00",
+      "last_checked_at": "2026-11-23T03:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1649",
+      "media": "Futu News",
+      "title": "AI服务器迎来新变量，美光推出全球首款超高密度内存模块",
+      "url": "https://news.futunn.com/post/79308428/new-variables-emerge-for-ai-servers-as-micron-launches-the",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-23T03:12:00+08:00",
+      "last_checked_at": "2026-11-23T03:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1625",
+      "media": "PivotNews (AI-generated news page)",
+      "title": "Micron workers in Taiwan reject pay deal after chip industry's first strike",
+      "url": "https://pivotnews.ai/five/micron-workers-in-taiwan-reject-pay-deal-after-chip",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T15:25:00+08:00",
+      "last_checked_at": "2026-11-22T15:25:00+08:00",
+      "language": "EN",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "aggregator",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1623",
+      "media": "財訊",
+      "title": "美光桃園勞資爭議難解 群聯潘健成「怕了！」不去桃園設研發據點了",
+      "url": "https://www.wealth.com.tw/articles/509d8a59-209d-4c65-9ffa-960b65afea50",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T13:16:00+08:00",
+      "last_checked_at": "2026-11-22T13:16:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.ftvnews.com.tw/news/detail/2026929F04M1",
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1622",
+      "media": "富途牛牛新聞",
+      "title": "港市速睇",
+      "url": "https://news.futunn.com/post/1005157361/hong-kong-market-quick-look-the-three-major-indices-are",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T13:16:00+08:00",
+      "last_checked_at": "2026-11-22T13:16:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1621",
+      "media": "EMSODM（經濟通訊社转载/訂閱制）",
+      "title": "コントローラICのPhison、台湾R&D拠点計画取り止め",
+      "url": "https://www.emsodm.com/html/2026-11-20/1795142551584.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T13:16:00+08:00",
+      "last_checked_at": "2026-11-22T13:16:00+08:00",
+      "language": "JP",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1620",
+      "media": "中国新聞（Chugoku Shimbun）",
+      "title": "半導体関連メーカー支える「眠らない社食」 多彩なメニューで働くモチベーション【広島シリコンヒルズ】",
+      "url": "https://www.chugoku-np.co.jp/articles/-/927328",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T13:14:00+08:00",
+      "last_checked_at": "2026-11-22T13:14:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1606",
+      "media": "DNYU (aggregator mirror of Futurism master)",
+      "title": "You Know These AI Chips That Are Making Billions of Dollars? The Workers Building Them Say They're Being Paid Peanuts, and Now They're Realizing They Have Leverage",
+      "url": "https://dnyuz.com/2026-11-21/you-know-these-ai-chips-that-are-making-billions-of-dollars-the-workers-building-them-say-theyre-being-paid-peanuts-and-now-theyre-realizing-they-have-leverage",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T07:40:00+08:00",
+      "last_checked_at": "2026-11-22T07:40:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated_mirror",
+      "duplicate_of": "https://futurism.com/future-society/workers-semiconductors-ai-chips-taiwan-strike-labor",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1605",
+      "media": "Futu News (market round-up, SC)",
+      "title": "成交额TOP20 | 苹果换帅首日大涨3%…美光台湾身陷罢工风波…",
+      "url": "https://news.futunn.com/post/78654382/top-20-by-trading-volume-apple-surges-3-on-first",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T07:35:00+08:00",
+      "last_checked_at": "2026-11-22T07:35:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1595",
+      "media": "DNYUZ (aggregator copy of Futurism master)",
+      "title": "You Know These AI Chips That Are Making Billions of Dollars? The Workers Building Them Say They're Being Paid Peanuts, and Now They're Realizing They Have Leverage",
+      "url": "https://dnyuz.com/2026/11/21/you-know-these-ai-chips-that-are-making-billions-of-dollars-the-workers-building-them-say-theyre-being-paid-peanuts-and-now-theyre-realizing-they-have-leverage",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-22T01:20:00+08:00",
+      "last_checked_at": "2026-11-22T01:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_copy",
+      "duplicate_of": "https://futurism.com/future-society/workers-semiconductors-ai-chips-taiwan-strike-labor",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1589",
+      "media": "UDN 經濟日報",
+      "title": "台灣美光取得罷工權 資方持續溝通",
+      "url": "https://udn.com/news/story/7240/9801632",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-21T23:30:00+08:00",
+      "last_checked_at": "2026-11-21T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "news_article",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1592",
+      "media": "Futurism",
+      "title": "You Know These AI Chips That Are Making Billions of Dollars? The Workers Building Them Say They're Being Paid Peanuts, and Now They're Realizing They Have Leverage",
+      "url": "https://futurism.com/future-society/workers-semiconductors-ai-chips-taiwan-strike-labor",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-21T23:30:00+08:00",
+      "last_checked_at": "2026-11-21T23:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "news_article",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1587",
+      "media": "Cleanroom Technology",
+      "title": "Micron breaks ground on $9.3bn Hiroshima fab expansion to boost AI memory production",
+      "url": "https://cleanroomtechnology.com/micron-breaks-ground-on-9-3bn-hiroshima-fab-expansion",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-21T21:25:00+08:00",
+      "last_checked_at": "2026-11-21T21:25:00+08:00",
+      "language": "EN",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1583",
+      "media": "note.com (tek_teck, independent JP analyst blog)",
+      "title": "【覚書】台湾マイクロン労組が\"敗北\"宣言 ― 営業利益\"15%\"の分配要求は通らず、工場\"最大45億ドル\"の建設は止まったまま、\"1.5兆円\"広島工場は他人事か",
+      "url": "https://note.com/tek_teck/n/n8e34e6a49d41",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-21T17:00:00+08:00",
+      "last_checked_at": "2026-11-21T17:00:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "independent opinion/analysis piece, full body verified via direct extract this round",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1536",
+      "media": "Life.tw (Sunmedia, based on Radio Taiwan International report)",
+      "title": "Micron union petitions the Executive Yuan for profit sharing; Premier Cho Jung-tai expresses stance to coordinate the labor dispute",
+      "url": "https://life.tw/article/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E9%99%B3%E6%83%85%E7%88%AD%E5%8F%96%E5%88%86%E7%B4%85-%E5%8D%93%E6%A6%AE%E6%B3%B0%E8%A1%A8%E6%85%8B%E5%8D%94%E8%AA%BF%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0-3223460",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-20T03:25:00+08:00",
+      "last_checked_at": "2026-11-20T03:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1534",
+      "media": "Economic Daily / UDN (United Daily News)",
+      "title": "Micron labor dispute effect: Linkou cancels Taoyuan site",
+      "url": "https://udn.com/news/story/7240/9890199",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-20T03:25:00+08:00",
+      "last_checked_at": "2026-11-20T03:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1535",
+      "media": "Economic Daily / UDN (United Daily News)",
+      "title": "Micron Singapore HBM packaging plant: first equipment move-in",
+      "url": "https://udn.com/news/story/7240/9890200",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-20T03:25:00+08:00",
+      "last_checked_at": "2026-11-20T03:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1529",
+      "media": "公民行動影音紀錄資料庫 (Civilmedia)",
+      "title": "【採訪通知】請美光公司不要打臉自己的新聞稿，支配介入工會活動，施壓個別員工",
+      "url": "https://www.civilmedia.tw/event/【採訪通知】請美光公司不要打臉自己的新聞稿，支配介入工會活動，施壓個別員工",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-20T01:12:00+08:00",
+      "last_checked_at": "2026-11-20T01:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "union_statement",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1522",
+      "media": "集微网 / 爱集微 JW Insights (SC)",
+      "title": "美光台湾工会不满奖金上限200%，计划效仿三星发起罢工",
+      "url": "https://www.laoyaoba.com/n/1074917",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T23:45:00+08:00",
+      "last_checked_at": "2026-11-19T23:45:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1525",
+      "media": "Taiwan Political Economy Collaborative 共力研究社 (t-pec.org)",
+      "title": "Micron Strike Dispute Enters a Protracted Battle",
+      "url": "https://t-pec.org/micron-strike-dispute-enters-a-protracted-battle",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T23:45:00+08:00",
+      "last_checked_at": "2026-11-19T23:45:00+08:00",
+      "language": "EN",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1508",
+      "media": "NNA (Nikkei Nikkei Asia? Japan news aggregator page)",
+      "title": "nna.jp listing page referencing Japan labor items (aggregator, not article body)",
+      "url": "https://nna.jp/news/2969033",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T13:35:00+08:00",
+      "last_checked_at": "2026-11-19T13:35:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "aggregator",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1506",
+      "media": "TechNews 科技新報（財經）",
+      "title": "美光勞資協議內容曝光！季分潤、調薪、勞退 10% 再加碼三天有薪假（pending body verification）",
+      "url": "https://finance.technews.tw/2026-10-22/microns-labor-agreement-details-revealed",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T13:22:00+08:00",
+      "last_checked_at": "2026-11-19T13:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1507",
+      "media": "TechNews 科技新報（財經）",
+      "title": "獲利分紅成主戰場，勞資都要面對的課題，台灣美光釀罷工危機（pending body verification; likely same-copy of Wealth master）",
+      "url": "https://finance.technews.tw/2026-10-10/strike-risk-looms-at-micron-taiwan",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T13:22:00+08:00",
+      "last_checked_at": "2026-11-19T13:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1497",
+      "media": "経済産業省 九州（Kyushu METI）",
+      "title": "Kyushu METI event PDF: Micron Memory Japan technical-needs event Day1 2026-11-18 / Day2 2026-11-19 (search snippet only)",
+      "url": "https://kyushu.meti.go.jp/event/2607/260713_1_1.pdf",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T11:16:00+08:00",
+      "last_checked_at": "2026-11-19T11:16:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "government",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1494",
+      "media": "中国新聞 (Chugoku Shimbun)",
+      "title": "マイクロンメモリジャパン広島工場の社員食堂は「眠らない」 社員もメニューも多国籍【社食探訪 気になる企業の一皿】",
+      "url": "https://www.chugoku-np.co.jp/articles/-/925259",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T11:15:00+08:00",
+      "last_checked_at": "2026-11-19T11:15:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1496",
+      "media": "Taiwan Reports 台灣報導",
+      "title": "美光勞資爭議重大進展 張善政多日協調 11月17日重回談判桌進入調停程序",
+      "url": "https://taiwanreports.com/archives/1026926",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T11:15:00+08:00",
+      "last_checked_at": "2026-11-19T11:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1491",
+      "media": "Higashi Hiroshima Digital (東広島デジタル/プレスネット)",
+      "title": "東広島の未来が変わる 巨大半導体工場がもたらす「暮らしのこれから」 マイクロンフロンティア 第１弾",
+      "url": "https://www.higashihiroshima-digital.com/report/special-micron-2611",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T05:20:00+08:00",
+      "last_checked_at": "2026-11-19T05:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "local regional-background feature",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1489",
+      "media": "Effect Story (effectstory.com)",
+      "title": "Micron Taoyuan Union Goes to Executive Yuan Before Nov. 17 Mediation",
+      "url": "https://effectstory.com/en/articles/micron-taoyuan-union-executive-yuan-petition-mediation",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-19T03:12:00+08:00",
+      "last_checked_at": "2026-11-19T03:12:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "translation copy of already-recorded zh-Hant article",
+      "duplicate_of": "https://effectstory.com/zh-Hant/articles/micron-taoyuan-union-executive-yuan-petition-mediation-nov-17",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1483",
+      "media": "Effect Story（effectstory.com，作者林紀旭）",
+      "title": "美光桃園工會赴政院陳情 勞資 11 月 17 日下午調解",
+      "url": "https://effectstory.com/zh-Hant/articles/micron-taoyuan-union-executive-yuan-petition-mediation-nov-17",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-18T17:40:00+08:00",
+      "last_checked_at": "2026-11-18T17:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media_site_summary_analysis",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1474",
+      "media": "gBizINFO（経済産業省オープンデータ）",
+      "title": "マイクロンメモリジャパンＦａｂ１５労働組合（gBizINFO 事業所情報：被保険者数1人）",
+      "url": "https://info.gbiz.go.jp/hojin/ichiran?hojinBango=9240005012925",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-18T07:40:00+08:00",
+      "last_checked_at": "2026-11-18T07:40:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "government open-data record (registry listing)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1473",
+      "media": "J-Net21（中小企業ビジネス支援サイト, SMRJ）",
+      "title": "マイクロンメモリジャパンと商談「チャレンジマーケット2026」開催",
+      "url": "https://j-net21.smrj.go.jp/news/bt5puv000000p22o.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-18T07:40:00+08:00",
+      "last_checked_at": "2026-11-18T07:40:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "government site news (Kyushu METI consortium business matching)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1438",
+      "media": "METI Chugoku Regional Bureau (government notice) - candidate pending full-body verification",
+      "title": "マイクロンメモリ ジャパンと中堅・中小企業の技術ニーズに基づくマッチング（Day1 2026-11-18）",
+      "url": "https://chugoku.meti.go.jp/r8fy/koubo/handoutai/260715.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-17T17:40:00+08:00",
+      "last_checked_at": "2026-11-17T17:40:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "government_notice",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1429",
+      "media": "Civil Media / 公民行動影音紀錄資料庫 (union event notice, primary source: Micron Taoyuan Union + TPCPA)",
+      "title": "【採訪通知】美光勞工需要協助！請行政院長立刻支持",
+      "url": "https://www.civilmedia.tw/event/%E3%80%90%E6%8E%A1%E8%A8%AA%E9%80%9A%E7%9F%A5%E3%80%91%E7%BE%8E%E5%85%89%E5%8B%9E%E5%B7%A5%E9%9C%80%E8%A6%81%E5%8D%94%E5%8A%A9%EF%BC%81%E8%AB%8B%E8%A1%8C%E6%94%BF%E9%99%A2%E9%95%B7%E7%AB%8B%E5%88%BB",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-17T13:35:00+08:00",
+      "last_checked_at": "2026-11-17T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "union_primary",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1409",
+      "media": "Livemint (Mint) / AFP",
+      "title": "Micron workers demand 15% of operating profit as AI boom lifts chip earnings, point to Samsung, SK Hynix",
+      "url": "https://www.livemint.com/companies/news/micron-workers-demand-15-of-operating-profit-as-ai-boom-lifts-chip-earnings-point-to-samsung-sk-hynix-11789897628988.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-16T23:16:00+08:00",
+      "last_checked_at": "2026-11-16T23:16:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1402",
+      "media": "Taoyuan City Government Labor Bureau press release (tycg.gov.tw)",
+      "title": "美光勞資爭議重大進展 張市長多日協調 11/17重回談判桌進入調停程序",
+      "url": "https://www.tycg.gov.tw/NewsPage_Content.aspx?n=10&s=1980241",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-16T21:05:00+08:00",
+      "last_checked_at": "2026-11-16T21:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "official_press_release",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1357",
+      "media": "Futunn (Barron's syndication)",
+      "title": "[DISCOVERY ONLY - body unverified] Micron Stock Is Rallying but the Memory Giant Needs Much More to Hit Former Heights",
+      "url": "https://news.futunn.com/en/post/1004459871/micron-stock-is-rallying-but-the-memory-giant-needs-much",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-15T03:00:00+08:00",
+      "last_checked_at": "2026-11-15T03:00:00+08:00",
+      "language": "EN",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "aggregator",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1353",
+      "media": "The China Mail (CNMail)",
+      "title": "Handful of Micron workers strike in Taiwan",
+      "url": "https://cnmail.cn/Economy/779711-handful-of-micron-workers-strike-in-taiwan.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-14T23:34:00+08:00",
+      "last_checked_at": "2026-11-14T23:34:00+08:00",
+      "language": "EN",
+      "topics": [
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.freemalaysiatoday.com/category/business/2026-10-22/handful-of-micron-workers-strike-in-taiwan",
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1345",
+      "media": "Malay Mail",
+      "title": "[DISCOVERY ONLY - body unverified] Micron Taiwan union throws in the towel, admits 'defeat' in profit-share fight",
+      "url": "https://www.malaymail.com/news/money/2026-11-12/micron-taiwan-union-throws-in-the-towel-admits-defeat-in-profit-share-fight/242984",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-14T17:10:00+08:00",
+      "last_checked_at": "2026-11-14T19:12:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1334",
+      "media": "LINE TODAY（鏡週刊 Mirror Media）",
+      "title": "桃園工會認爭取分潤未果將退出協商 美光回應了",
+      "url": "https://today.line.me/tw/v3/article/LXeVy8n",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-14T07:20:00+08:00",
+      "last_checked_at": "2026-11-14T07:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1327",
+      "media": "Futu News (富途牛牛) - MT Newswires",
+      "title": "Market Chatter: Micron Taiwan Union to Strike Thursday Amid Bonus Dispute",
+      "url": "https://news.futunn.com/post/1001639752",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-14T01:18:00+08:00",
+      "last_checked_at": "2026-11-14T19:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1326",
+      "media": "Futu News (富途牛牛) - MT Newswires",
+      "title": "Market Chatter: Micron's Taoyuan, Taiwan Union to Launch Strike Amid Bonus Issue",
+      "url": "https://news.futunn.com/post/1001621122",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-14T01:17:00+08:00",
+      "last_checked_at": "2026-11-14T19:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1325",
+      "media": "Futu News (富途牛牛) - MT Newswires",
+      "title": "Market Chatter: Micron to Boost Employee Incentives After Taiwan Union Talks",
+      "url": "https://news.futunn.com/post/1002059450",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-14T01:16:00+08:00",
+      "last_checked_at": "2026-11-14T19:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1322",
+      "media": "Yahoo新聞（鏡週刊 Mirror Media 轉載）",
+      "title": "桃園工會認爭取分潤未果將退出協商 美光回應了",
+      "url": "https://news.yahoo.com/%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E8%AA%8D%E7%88%AD%E5%8F%96%E5%88%86%E6%BD%A4%E6%9C%AA%E6%9E%9C%E5%B0%87%E9%80%80%E5%87%BA%E5%8D%94%E5%95%86-%E7%BE%8E%E5%85%89%E5%9B%9E%E6%87%89%E4%BA%86-101800676.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-13T23:16:00+08:00",
+      "last_checked_at": "2026-11-13T23:16:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated_mirror",
+      "duplicate_of": "https://www.mirrordaily.news/story/97375",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1310",
+      "media": "Yahoo 股市 TW (own reporter content)",
+      "title": "美光大賺「CEO股票多拿400倍」！桃園近9成員工同意罷工 怒喊：台積電、三星都做得到",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E5%A4%A7%E8%B3%BA%E3%80%8Cceo%E8%82%A1%E7%A5%A8%E5%A4%9A%E6%8B%BF400%E5%80%8D%E3%80%8D%EF%BC%81%E6%8F%91%E5%9C%92%E8%BF%919%E6%88%90%E5%93%A1%E5%B7%A5%E5%90%8C%E6%84%8F%E7%BD%B7%E5%B7%A5-%E6%80%92%E5%96%8A%EF%BC%9A%E5%8F%B0%E7%A9%8D%E9%9B%BB%E3%80%81%E4%B8%89%E6%98%9F%E9%83%BD%E5%81%9A%E5%BE%97%E5%88%B0-064143664.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-13T19:25:00+08:00",
+      "last_checked_at": "2026-11-13T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "original_reporter",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1293",
+      "media": "富途牛牛（flash）",
+      "title": "美光科技(MU.O)：将于10月22日与工会进行下一轮调解。",
+      "url": "https://news.futunn.com/flash/20762763/micron-technology-muo-the-next-round-of-mediation-with-the",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-13T11:06:10+08:00",
+      "last_checked_at": "2026-11-13T11:06:10+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media (flash item)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1266",
+      "media": "鏡報 mirror path (mirrormedia.mg/external)",
+      "title": "「不簽就沒錢」？美光桃園工會控遭公司施壓 認分潤談判失利、宣布退出協商",
+      "url": "https://www.mirrormedia.mg/external/mirrordaily_97375",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T23:10:00+08:00",
+      "last_checked_at": "2026-11-12T23:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mirrordaily.news/story/97375",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1263",
+      "media": "自由時報",
+      "title": "桃園工會退出第4次勞資協商 美光回應「持續尋求建設性對話」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5638655",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T23:10:00+08:00",
+      "last_checked_at": "2026-11-12T23:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1265",
+      "media": "ETtoday新聞雲（財經雲）",
+      "title": "美光桃園工會退出協商！控領獎金恐須個別簽約 公司否認：未要求放棄權利",
+      "url": "https://finance.ettoday.net/news/3271126",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T23:10:00+08:00",
+      "last_checked_at": "2026-11-12T23:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1253",
+      "media": "YouTube (公視台語新聞 segment listing)",
+      "title": "[DISCOVERY ONLY - video, body unverified] Public TV Taiwanese news segment on Micron union bonus dispute / strike vote",
+      "url": "https://www.youtube.com/watch?v=rHnsFBBJHBo",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T19:15:00+08:00",
+      "last_checked_at": "2026-11-12T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "video_listing",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1242",
+      "media": "鏡報（Mirror Report，original outlet）",
+      "title": "「不簽就沒錢」？美光桃園工會控遭公司施壓 認分潤談判失利、宣布退出協商",
+      "url": "https://www.mirrordaily.news/story/97375",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T15:10:00+08:00",
+      "last_checked_at": "2026-11-12T15:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1243",
+      "media": "LINE TODAY (鏡報 mirror copy)",
+      "title": "「不簽就沒錢」？美光桃園工會控遭公司施壓 認分潤談判失利、宣布退出協商 | 鏡報 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/Vxp0JOR",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T15:10:00+08:00",
+      "last_checked_at": "2026-11-12T15:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_mirror",
+      "duplicate_of": "https://www.mirrordaily.news/story/97375",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1234",
+      "media": "Futu News (aggregator, machine-translated third-party flash)",
+      "title": "Micron's Taiwan Taoyuan Union Says It Will Proceed With Planned Strike on Oct 22, After Company Reached Agreement With Separate Taichung Union (machine translation)",
+      "url": "https://news.futunn.com/hk/flash/1001828534/micron-s-taiwan-taoyuan-union-says-it-will-proceed-with",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T05:20:00+08:00",
+      "last_checked_at": "2026-11-12T05:20:00+08:00",
+      "language": "MAC",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1233",
+      "media": "TVBS Finance",
+      "title": "[DISCOVERY ONLY - body unverified] TVBS money article (Micron/union keyword hit)",
+      "url": "https://news.tvbs.com.tw/money/4774873",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T03:41:00+08:00",
+      "last_checked_at": "2026-11-12T03:41:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1232",
+      "media": "Yonhap (via gate.com aggregator)",
+      "title": "[DISCOVERY ONLY - body unverified] Yonhap report on Micron Taoyuan expansion/halt context amid labor dispute",
+      "url": "https://gate.com/news/detail/micron-halts-45-billion-taiwan-memory-fab-amid-labor-disputes-over-profit-25497228",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-12T03:40:00+08:00",
+      "last_checked_at": "2026-11-14T19:12:00+08:00",
+      "language": "KR",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1220",
+      "media": "Investing.com（中文）／Zhitong Finance",
+      "title": "美光(MU.US)暂停桃园建厂计划：劳资纠纷波及AI存储关键产能，全球供应链再添变数",
+      "url": "https://cn.investing.com/news/stock-market-news/article-3651331",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-11T19:13:00+08:00",
+      "last_checked_at": "2026-11-11T19:13:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_mirror",
+      "duplicate_of": "https://www.zhitongcaijing.com/content/detail/1496211.html",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1176",
+      "media": "商傳媒 Sun Media (enn.tw), 何映辰／台北報導",
+      "title": "美光科技勞資糾紛未解 暫停桃園45億美元記憶體廠計畫",
+      "url": "https://www.enn.tw/805061",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-10T11:35:00+08:00",
+      "last_checked_at": "2026-11-10T11:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1172",
+      "media": "エン カイシャの評判（求職者評論 platform）",
+      "title": "マイクロンメモリジャパンFab15労働組合の年収・給与 平均年収 - エン カイシャの評判",
+      "url": "https://en-hyouban.com/company/10200206453/salary",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-10T09:30:00+08:00",
+      "last_checked_at": "2026-11-10T09:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "UGC platform page",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1082",
+      "media": "Traders Union (zh)",
+      "title": "工会要求加薪，Micron暂停台湾工厂建设",
+      "url": "https://tradersunion.com/zh/news/companies/show/4109209-micron-pauses-taiwan-plant",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-07T21:25:00+08:00",
+      "last_checked_at": "2026-11-07T21:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1054",
+      "media": "Storm Media Japan edition (japan.storm.mg)",
+      "title": "US Micron may halt up to $4.5B new Taoyuan plant in Taiwan; reports say labor dispute is affecting it",
+      "url": "https://japan.storm.mg/articles/1179067",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-07T13:22:00+08:00",
+      "last_checked_at": "2026-11-07T13:22:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1043",
+      "media": "Livemint (Mint)",
+      "title": "Micron reaches deal with Taiwan union amid bonus dispute; October 22 strike still looms",
+      "url": "https://www.livemint.com/companies/news/micron-reaches-deal-with-taiwan-union-amid-bonus-dispute-october-22-strike-still-looms-11792564002427.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-07T07:25:00+08:00",
+      "last_checked_at": "2026-11-07T07:25:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "independently structured single-source write-up (no wire attribution)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1038",
+      "media": "NOWnews",
+      "title": "三星罷工重點一次看！勞資談判破局原因是什麼？最新進度掌握",
+      "url": "https://www.nownews.com/news/6838226",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-07T05:20:00+08:00",
+      "last_checked_at": "2026-11-07T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1040",
+      "media": "CwF / 財訊",
+      "title": "三星勞資談判破裂！5萬人明起大罷工18天 股價重挫近4%",
+      "url": "https://www.wealth.com.tw/articles/be2e0927-d43a-4a56-82ee-f74d02ffbeb5",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-07T05:20:00+08:00",
+      "last_checked_at": "2026-11-07T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1023",
+      "media": "joho-todai.com (JP)",
+      "title": "Micronの台湾新工場Fab 11E、労使対立で建設がほぼ停止。2028年のHBM・DRAM増産計画に不透明感",
+      "url": "https://joho-todai.com/micron-taiwan-fab-11e-construction-halted-hbm-dram",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T23:30:00+08:00",
+      "last_checked_at": "2026-11-06T23:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1022",
+      "media": "DataCenterDynamics",
+      "title": "Ongoing labor dispute sees Micron pause construction at its $4.5bn memory fab in Taoyuan, Taiwan - report",
+      "url": "https://datacenterdynamics.com/en/news/ongoing-labor-dispute-sees-micron-pause-construction-at-its-45bn-memory-fab-in-taoyuan-taiwan-report",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T23:30:00+08:00",
+      "last_checked_at": "2026-11-06T23:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1012",
+      "media": "自由時報 LTN",
+      "title": "美光勞資第三次協商仍無共識 訂17日再協商",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5631981",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T19:15:00+08:00",
+      "last_checked_at": "2026-11-06T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1013",
+      "media": "聯合報（UDN）",
+      "title": "美光桃園廠勞資協商 張善政：盡力達成雙方滿意協議",
+      "url": "https://udn.com/news/story/6656/9862001",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T19:15:00+08:00",
+      "last_checked_at": "2026-11-06T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0988",
+      "media": "Silicon Report",
+      "title": "Micron pauses Taoyuan Fab 11E construction over profit-sharing terms",
+      "url": "https://siliconreport.com/micron-pauses-taoyuan-fab-11e-construction-over-profit-sharing-terms",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T11:17:45+08:00",
+      "last_checked_at": "2026-11-06T11:17:45+08:00",
+      "language": "EN",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0984",
+      "media": "华尔街见闻（来源：半导体行业观察）",
+      "title": "美光300亿晶圆厂，停建！",
+      "url": "https://wallstreetcn.com/articles/3785284",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T11:16:00+08:00",
+      "last_checked_at": "2026-11-06T19:15:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.futunn.com/post/1003574380/micron-s-30-billion-fab-construction-halted",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-0978",
+      "media": "Wealth / 財訊",
+      "title": "三星大罷工，是台灣的一面鏡子！記憶體獨強、手機家電成拖油瓶 謝金河：二次西進是自不量力",
+      "url": "https://www.wealth.com.tw/articles/2872537b-0681-44b0-8aff-60759ac00432",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T07:20:00+08:00",
+      "last_checked_at": "2026-11-06T07:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0977",
+      "media": "NOWnews",
+      "title": "快訊／三星全面罷工急轉彎！工會宣布暫緩 薪資案交會員投票",
+      "url": "https://www.nownews.com/news/6838373",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T07:20:00+08:00",
+      "last_checked_at": "2026-11-06T07:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0955",
+      "media": "Phoenix / ifeng original (凤凰AI研究院)",
+      "title": "工程师年薪翻三倍还不够？美光在台遭遇逼宫",
+      "url": "https://original.ifeng.com/c/8xoGezoiCuP",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T01:12:00+08:00",
+      "last_checked_at": "2026-11-06T01:20:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0952",
+      "media": "Liberty Times Finance (自由時報)",
+      "title": "桃園擴廠沒了？傳美光因勞資糾紛喊停1480億投資計畫",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5630851",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T01:12:00+08:00",
+      "last_checked_at": "2026-11-06T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0954",
+      "media": "Futu News (富途牛牛)",
+      "title": "美光300亿晶圆厂，停建！",
+      "url": "https://news.futunn.com/post/1003574380/micron-s-30-billion-fab-construction-halted",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-06T01:12:00+08:00",
+      "last_checked_at": "2026-11-06T19:15:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0924",
+      "media": "茉莉花新聞網 Molihua News",
+      "title": "台湾美光桃园工会22日罢工一天 声援台中工会第二次调解",
+      "url": "https://molihua.org/zonghe-1358/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-05T15:20:00+08:00",
+      "last_checked_at": "2026-11-05T15:20:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0922",
+      "media": "TradingKey（zh-hans 版）",
+      "title": "尽管美光与台中工会达成协议，桃园工会仍如期启动24小时罢工",
+      "url": "https://www.tradingkey.com/zh-hans/analysis/stocks/us-stock/262231113-micron-taichung-plant-union-agreement-taoyuan-union-24-hour-strike-tradingkey",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-05T13:20:00+08:00",
+      "last_checked_at": "2026-11-05T13:20:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262231170-micron-taichung-plant-union-agreement-taoyuan-union-24-hour-strike-tradingkey",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-0906",
+      "media": "NOWnews",
+      "title": "國科會看好科學園區全年營收上看7.56兆元 美光爭議全力協助",
+      "url": "https://nownews.com/news/6879068",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-05T09:25:21.880786+08:00",
+      "last_checked_at": "2026-11-05T09:25:21.880786+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0867",
+      "media": "転職会議（求職者評論）",
+      "title": "マイクロンメモリジャパンFab15労働組合の年収/給料/ボーナス/評価制度(全1件)",
+      "url": "https://jobtalk.jp/companies/8957613/answers?question_codes=earns&sort=recommend",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0870",
+      "media": "聯合新聞網／經濟日報",
+      "title": "台灣美光罷工危機升高 業界：牽動記憶體供給…茲事體大",
+      "url": "https://udn.com/news/story/7240/9801569",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0866",
+      "media": "焦點事件 Events in Focus",
+      "title": "美光勞資爭議》工會批資方擅自放話 破壞協商信任",
+      "url": "https://eventsinfocus.org/news/7148444",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0875",
+      "media": "東広島デジタル",
+      "title": "東広島のマイクロンメモリジャパン広島工場を例に玉木氏が代表質問 高市総理は規制改革の重要性を強調",
+      "url": "https://www.higashihiroshima-digital.com/news-micron-2610/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0871",
+      "media": "朝日新聞",
+      "title": "米マイクロン広島工場に1920億円補助 次世代半導体量産へ支援",
+      "url": "https://www.asahi.com/articles/ASRB344NZRB3ULFA00D.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0873",
+      "media": "中国新聞",
+      "title": "東広島のマイクロン、2029年から次世代メモリー生産 従業員1000人増計画も",
+      "url": "https://www.chugoku-np.co.jp/articles/-/905216",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0865",
+      "media": "エン カイシャの評判（求職者評論）",
+      "title": "マイクロンメモリジャパンFab15労働組合の評判・口コミ",
+      "url": "https://en-hyouban.com/company/10200206453/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0869",
+      "media": "TBS newsdig（RCC）",
+      "title": "「大きなビジネスチャンス」 半導体関連産業参入へ意欲 県内の企業も熱視線 マイクロン広島工場に１.５兆円の巨額投資で 広島",
+      "url": "https://newsdig.tbs.co.jp/articles/rcc/2927245?display=1",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-04T23:15:35.580438+08:00",
+      "last_checked_at": "2026-11-04T23:15:35.580438+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0812",
+      "media": "北桃園有線電視 (NTYC)",
+      "title": "美光勞資協商再破局 第三次協商11月6日登場",
+      "url": "https://ntyc.kbro.com.tw/K09/about-news-detail_6_0_636_558227.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-03T09:10:55+08:00",
+      "last_checked_at": "2026-11-06T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0806",
+      "media": "Futu news",
+      "title": "Escalating tensions over Micron's AI profit-sharing? Taiwan union threatens strike, raising alarms for HBM supply",
+      "url": "https://news.futunn.com/en/post/79284514/escalating-tensions-over-micron-s-ai-profit-sharing-taiwan-union",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-01T15:11:22.171246+08:00",
+      "last_checked_at": "2026-11-01T15:11:22.171246+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.zhitongcaijing.com/content/detail/1496211.html",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-0803",
+      "media": "Zhitong Finance",
+      "title": "美光(MU.US)AI红利分配战火升级？台湾工会威胁罢工，HBM供应或拉响警报",
+      "url": "https://www.zhitongcaijing.com/content/detail/1496211.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-01T13:12:09.748837+08:00",
+      "last_checked_at": "2026-11-01T13:12:09.748837+08:00",
+      "language": "SC",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0789",
+      "media": "永豐金證券 豐雲學堂",
+      "title": "美光罷工最新進度：桃園工會取得罷工權，董事會10月8日表態成關鍵，DRAM、HBM供應鏈受衝擊？｜美股觀察",
+      "url": "https://www.sinotrade.com.tw/richclub/hotstock/%E7%BE%8E%E5%85%89%E7%BD%B7%E5%B7%A5%E6%9C%80%E6%96%B0%E9%80%B2%E5%BA%A6-%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E5%8F%96%E5%BE%97%E7%BD%B7%E5%B7%A5%E6%AC%8A-%E8%91%A3%E4%BA%8B%E6%9C%8310%E6%9C%888%E6%97%A5%E8%A1%A8%E6%85%8B%E6%88%90%E9%97%9C%E9%8D%B5-DRAM-HBM%E4%BE%9B%E6%87%89%E9%8F%88%E5%8F%97%E8%A1%9D%E6%93%8A--%E7%BE%8E%E8%82%A1%E8%A7%80%E5%AF%9F-6a9a83090c88fd3593a00aae",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-30T17:10:00+08:00",
+      "last_checked_at": "2026-10-30T17:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0770",
+      "media": "自由時報（紙本）",
+      "title": "美光史上最高獎酬》工會不買單喊罷工 業界憂衝擊供應鏈缺口",
+      "url": "https://ec.ltn.com.tw/article/paper/1770300",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-30T09:12:00+08:00",
+      "last_checked_at": "2026-10-30T09:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0753",
+      "media": "silicon.co.uk",
+      "title": "One Micron Taiwan Union To Stage Strike, As Another Signs Deal",
+      "url": "https://www.silicon.co.uk/cloud/ai/micron-union-631979",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-30T03:40:00+08:00",
+      "last_checked_at": "2026-10-30T03:40:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0754",
+      "media": "TradingKey（日本語版）",
+      "title": "マイクロンが台中労組と合意も、桃園労組は予定通り24時間のストライキを実施",
+      "url": "https://www.tradingkey.com/jp/analysis/stocks/us-stocks/262231170-micron-taichung-plant-union-agreement-taoyuan-union-24-hour-strike-tradingkey",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-30T03:40:00+08:00",
+      "last_checked_at": "2026-10-30T03:40:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0708",
+      "media": "自由財經（Liberty Times Finance）",
+      "title": "200％獎金上限「相對剝奪感劇增」台灣美光工會醞釀罷工",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5525492",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-29T19:01:00+08:00",
+      "last_checked_at": "2026-10-29T19:01:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0712",
+      "media": "finanztrends.de",
+      "title": "Micron Aktie: Neuer Bonusplan rechnet Investitionen raus",
+      "url": "https://finanztrends.de/news/micron-aktie-neuer-bonusplan-rechnet-investitionen-raus",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-29T19:01:00+08:00",
+      "last_checked_at": "2026-10-29T19:01:00+08:00",
+      "language": "DE",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0710",
+      "media": "ETtoday 財經雲",
+      "title": "台灣美光工會喊「不要一次性獎金、要15％營利分潤」 公司：持續傾聽",
+      "url": "https://finance.ettoday.net/news/3237805",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-29T19:01:00+08:00",
+      "last_checked_at": "2026-10-29T19:01:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0679",
+      "media": "OpenWork Japan（社群 Q&A，僅 private 背景：Micron Memory Japan 存在勞工組合但力弱；無任何爭議/投票/罷工/獎金談判證據）",
+      "title": "OpenWork Q&A：マイクロンメモリジャパンの労働組合（存在但力弱；無爭議/投票/罷工紀錄）",
+      "url": "https://www.openwork.jp/one_answer.php?vid=a0AIh000001xFiE",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-29T09:20:00+08:00",
+      "last_checked_at": "2026-10-29T09:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-0366",
+      "media": "Global Sources",
+      "title": "Micron Taiwan union votes on strike over profit-sharing demands",
+      "url": "https://www.globalsources.com/sourcing-digest/micron-taiwan-union-votes-on-strike-over-profit-sharing-demands/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-10-01T09:27:13+08:00",
+      "last_checked_at": "2026-10-01T09:27:13+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "analysis",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。",
+      "updated_date_note": "來源更新時間（非發布日；時區未明）：2026-09-29 22:35／2026-09-30 10:35（不同呈現）"
     }
   ]
 }
