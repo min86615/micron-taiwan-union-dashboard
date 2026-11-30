@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T01:21:13.983384+08:00",
-    "record_count": 1571,
+    "generated_at": "2026-12-01T03:25:46.905479+08:00",
+    "record_count": 1573,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -978,6 +978,24 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-1913",
+      "media": "United Daily News (money.udn.com) - opinion/op-ed",
+      "title": "【重磅快評】綠為勝選出險招 卻要賭上美光員工飯碗？",
+      "url": "https://money.udn.com/money/story/12622/9905456",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T11:56:44+08:00",
+      "display_at": "2026-11-27T11:56:44+08:00",
+      "listed_at": "2026-12-01T03:45:00+08:00",
+      "last_checked_at": "2026-12-01T03:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media (opinion)",
+      "duplicate_of": "https://udn.com/news/story/124652/9905456"
+    },
+    {
       "id": "news-1789",
       "media": "United Daily News (UDN)",
       "title": "【重磅快評】綠為勝選出險招 卻要賭上美光員工飯碗？",
@@ -1032,6 +1050,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1912",
+      "media": "United Daily News (money.udn.com)",
+      "title": "美光勞資爭議淪選舉攻防 勞動部：持續與桃市府共同協助",
+      "url": "https://money.udn.com/money/story/7307/9904733",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T23:42:28+08:00",
+      "display_at": "2026-11-26T23:42:28+08:00",
+      "listed_at": "2026-12-01T03:45:00+08:00",
+      "last_checked_at": "2026-12-01T03:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9904733"
     },
     {
       "id": "news-1822",
