@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T23:42:41.989511+08:00",
-    "record_count": 1570,
+    "generated_at": "2026-12-01T01:21:13.983384+08:00",
+    "record_count": 1571,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -27717,6 +27717,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1910",
+      "media": "Asiadaily（Asia Daily 简体中文镜像，cn.asiadaily.org）",
+      "title": "美光台湾工会计划10月22日罢工，员工要求分配15%的营业利润",
+      "url": "https://cn.asiadaily.org/news/15910",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-01T01:15:00+08:00",
+      "last_checked_at": "2026-12-01T01:15:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://jp.asiadaily.org/news/15910/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-1901",
