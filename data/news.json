@@ -1,10 +1,47 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T09:27:35.801857+08:00",
-    "record_count": 1535,
+    "generated_at": "2026-11-30T13:37:35.669488+08:00",
+    "record_count": 1545,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-1868",
+      "media": "Liberty Times LTN (ec.ltn.com.tw, Taoyuan)",
+      "title": "美光桃園工會：協商卡在勞動三權 未堅持15％分潤、只要求公開獎酬公式",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5658143",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T11:59:48+08:00",
+      "display_at": "2026-11-30T11:59:48+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-1867",
+      "media": "China Times (chinatimes.com) realtimenews",
+      "title": "美光勞資協商卡關！工會駁15％利潤分配傳言 12／4開第三次調解會",
+      "url": "https://www.chinatimes.com/realtimenews/20261130001713-260405",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T10:43:27+08:00",
+      "display_at": "2026-11-30T10:43:27+08:00",
+      "listed_at": "2026-11-30T11:24:00+08:00",
+      "last_checked_at": "2026-11-30T11:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-1861",
       "media": "More News 墨新聞 (more-news.tw)",
@@ -405,6 +442,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1865",
+      "media": "TYENews (tyenews.com)",
+      "title": "美光勞資爭議協商歷時4小時達共識 12/4第3次調解拚和平落幕",
+      "url": "https://tyenews.com/2026-11-1435008/",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T15:49:43+08:00",
+      "display_at": "2026-11-27T15:49:43+08:00",
+      "listed_at": "2026-11-30T11:12:00+08:00",
+      "last_checked_at": "2026-11-30T11:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-1830",
       "media": "民生报网 (mnews.tw) / 桃园电子报稿件",
       "title": "美光劳资争议协商历时4小时达共识 12/4第3次调解拚和平落幕",
@@ -420,7 +476,7 @@
       ],
       "status": "syndicated",
       "source_type": "media",
-      "duplicate_of": "https://tyenews.com/2026-11-1434693/"
+      "duplicate_of": "https://tyenews.com/2026-11-1435008/"
     },
     {
       "id": "news-1820",
@@ -513,6 +569,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1869",
+      "media": "United Daily News (udn.com) 2026 election-section copy",
+      "title": "美光勞資爭議12月再開會溝通 張善政曝高層訊息：這是最好答案",
+      "url": "https://udn.com/vote2026/story/124652/9905868",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T14:25:33+08:00",
+      "display_at": "2026-11-27T14:25:33+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/6656/9905868"
     },
     {
       "id": "news-1791",
@@ -890,6 +964,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1870",
+      "media": "United Daily News (udn.com) alternate story-path copy",
+      "title": "傳美光關廠、暫停投資 桃市府：選舉操作不實指控",
+      "url": "https://udn.com/news/story/6656/9904009",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T17:03:12+08:00",
+      "display_at": "2026-11-26T17:03:12+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7307/9904009"
+    },
+    {
       "id": "news-1785",
       "media": "Mnews mirror (mnews.tw) of Taoyuan Electron News (tyenews.com)",
       "title": "爭取勞權錯了嗎？美光淨利年增895% 桃園工會拒絕讓步",
@@ -1050,6 +1142,24 @@
       "status": "syndicated",
       "source_type": "newspaper",
       "duplicate_of": "https://money.udn.com/money/story/5612/9903337"
+    },
+    {
+      "id": "news-1866",
+      "media": "Liberty Times (ec.ltn.com.tw) amp view",
+      "title": "美光桃園工會喊話 資方不要協商前就透過各種管道放話",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5654048",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T12:30:00+08:00",
+      "display_at": "2026-11-26T12:30:00+08:00",
+      "listed_at": "2026-11-30T11:12:00+08:00",
+      "last_checked_at": "2026-11-30T11:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5654048"
     },
     {
       "id": "news-1739",
@@ -4950,6 +5060,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1872",
+      "media": "Liberty Times (ec.ltn.com.tw) print view",
+      "title": "桃園工會退出第4次勞資協商 美光回應「持續尋求建設性對話」",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5638655/print",
+      "published_date": "2026-11-12",
+      "published_at": "2026-11-12T17:01:28+08:00",
+      "display_at": "2026-11-12T17:01:28+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5638655"
     },
     {
       "id": "news-1336",
@@ -10092,6 +10220,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1873",
+      "media": "Cnyes (gfemobile mirror)",
+      "title": "美光勞資協議爆無效？勞部：一般契約不受3年限制 若不服可循司法途徑",
+      "url": "https://gfemobile.cnyes.com/news/id/6639817",
+      "published_date": "2026-10-28",
+      "published_at": "2026-10-28T20:28:21+08:00",
+      "display_at": "2026-10-28T20:28:21+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6639817"
+    },
+    {
       "id": "news-0735",
       "media": "TradingView 新聞（cnYES 鉅亨）",
       "title": "美光勞資協議爆無效？勞部：一般契約不受3年限制 若不服可循司法途徑",
@@ -10144,6 +10290,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1871",
+      "media": "Liberty Times (ec.ltn.com.tw) amp view",
+      "title": "勞團質疑台中美光勞資協議合法性 勞動部認定屬一般性協議未違法",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5621910",
+      "published_date": "2026-10-28",
+      "published_at": "2026-10-28T20:26:09+08:00",
+      "display_at": "2026-10-28T20:26:09+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5621910"
     },
     {
       "id": "news-0656",
@@ -21187,6 +21351,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1874",
+      "media": "ChainCatcher (ja article)",
+      "title": "マイクロンと台湾マイクロンメモリ協会の初回調停が終了し、10月22日に再協議することに合意しました。",
+      "url": "https://chaincatcher.com/ja/article/2291140",
+      "published_date": "2026-09-21",
+      "published_at": "2026-09-21T08:18:30+08:00",
+      "display_at": "2026-09-21T08:18:30+08:00",
+      "listed_at": "2026-11-30T13:35:00+08:00",
+      "last_checked_at": "2026-11-30T13:35:00+08:00",
+      "language": "JP",
+      "topics": [
+        "勞資調解",
+        "記憶體／HBM"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chaincatcher.com/en/article/2291140"
     },
     {
       "id": "news-0361",
