@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T19:42:39.849943+08:00",
-    "record_count": 1555,
+    "generated_at": "2026-11-30T21:28:40.322573+08:00",
+    "record_count": 1567,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-1891",
+      "media": "經濟日報 (money.udn.com)",
+      "title": "美光桃園廠勞資爭議未解 工會：薪酬非關鍵、應保障勞動三權",
+      "url": "https://money.udn.com/money/story/5612/9911382",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T18:04:18+08:00",
+      "display_at": "2026-11-30T18:04:18+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-1877",
       "media": "NewTalk 民報",
@@ -22,6 +41,66 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1892",
+      "media": "工商時報 (ctee.com.tw)",
+      "title": "美光勞資協商卡關！工會駁15％利潤分配傳言 12／4開第三次調解會",
+      "url": "https://www.ctee.com.tw/news/20261130700914-431401",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "display_at": "2026-11-30T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261130001713-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1894",
+      "media": "Yahoo!新聞 TW (RSS copy of TaiSounds 太報)",
+      "title": "美光勞資協商膠著！桃園工會「不堅持15%分潤」 12/4調解會再拋2訴求",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E6%8F%AD%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E7%A0%B4%E5%B1%80%E4%B8%BB%E5%9B%A0-%E5%BC%B7%E8%AA%BF%E5%B7%B2-%E4%B8%8D%E5%A0%85%E6%8C%8115-%E5%88%A9%E6%BD%A4%E5%88%86%E9%85%8D-%E7%B1%B2%E9%81%B5%E5%AE%88%E5%8B%9E%E5%8B%95%E4%B8%89%E6%B3%95-025735968.html",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "display_at": "2026-11-30T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://taisounds.com/news/content/76/312652",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1895",
+      "media": "LINE TODAY (TaiSounds 太報 feed)",
+      "title": "美光勞資協商膠著！桃園工會「不堅持15%分潤」 12/4調解會再拋2訴求",
+      "url": "https://today.line.me/tw/v3/article/WBOmQmL",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "display_at": "2026-11-30T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://taisounds.com/news/content/76/312652",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1878",
@@ -78,6 +157,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1893",
+      "media": "Yahoo!新聞 TW (RSS copy of China Times)",
+      "title": "美光勞資協商卡關！工會駁15％利潤分配傳言 12／4開第三次調解會",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E5%8D%A1%E9%97%9C-%E5%B7%A5%E6%9C%83%E9%A7%8115-%E5%88%A9%E6%BD%A4%E5%88%86%E9%85%8D%E5%82%B3%E8%A8%80-12-4%E9%96%8B%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%AA%BF%E8%A7%A3%E6%9C%83-024827972.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-30T10:43:27+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261130001713-260405",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-1867",
@@ -158,6 +257,28 @@
       "source_type": "media",
       "duplicate_of": "https://more-news.tw/781081/",
       "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-1905",
+      "media": "Startup Fortune",
+      "title": "Micron's Taiwan union stages first chip strike as memory boom bonus fight drags on",
+      "url": "https://startupfortune.com/microns-taiwan-union-stages-first-chip-strike-as-memory-boom-bonus-fight-drags-on/",
+      "published_date": "2026-11-29",
+      "published_at": null,
+      "display_at": "2026-11-29T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:22:00+08:00",
+      "last_checked_at": "2026-11-30T21:22:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1863",
@@ -14951,6 +15072,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1897",
+      "media": "LINE TODAY (TaiSounds 太報 feed)",
+      "title": "美光勞資協商有進展！台中工會達共識、撤回調解 桃園工會議題續談",
+      "url": "https://today.line.me/tw/v3/article/RBKYkyz",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.taisounds.com/news/content/76/295330",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1889",
       "media": "PeopleNews 民報",
       "title": "【獨家】美光罷工倒數3》台中工會談好了 新分潤制度曝光",
@@ -19047,6 +19188,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1899",
+      "media": "新浪财经 7x24 快讯",
+      "title": "美光科技在中国台湾的工会宣布已正式取得罢工权。",
+      "url": "https://finance.sina.com.cn/7x24/2026-10-07/doc-iniuksyf4936428.shtml",
+      "published_date": "2026-10-07",
+      "published_at": null,
+      "display_at": "2026-10-07T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:22:00+08:00",
+      "last_checked_at": "2026-11-30T21:22:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "aggregator",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1705",
       "media": "自由財經（LTN print view）",
       "title": "美光桃園工會要求透明分潤 擬採「突襲式罷工」（列印頁）",
@@ -22671,6 +22831,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1896",
+      "media": "LINE TODAY (EBC 東森新聞 feed)",
+      "title": "美光祭百萬獎金 工會不滿喊15%分潤！醞釀罷工",
+      "url": "https://today.line.me/tw/v3/article/peZBaze",
+      "published_date": "2026-09-15",
+      "published_at": null,
+      "display_at": "2026-09-15T12:00:00+08:00",
+      "listed_at": "2026-11-30T21:20:00+08:00",
+      "last_checked_at": "2026-11-30T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://news.ebc.net.tw/news/business/571358",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1199",
@@ -27461,6 +27642,63 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1901",
+      "media": "工商時報 (ctee.com.tw)",
+      "title": "美光祭出四大獎酬福利改革",
+      "url": "https://www.ctee.com.tw/news/20261023700180-439901",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-30T21:22:00+08:00",
+      "last_checked_at": "2026-11-30T21:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1900",
+      "media": "中央社 CNA",
+      "title": "台灣美光要求澄清否則提告工會籲公開資遣方案",
+      "url": "https://www.cna.com.tw/news/ahel/202302240055.aspx",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-30T21:22:00+08:00",
+      "last_checked_at": "2026-11-30T21:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-1898",
+      "media": "Yahoo!新聞 TW (Liberty Times RSS copy)",
+      "title": "美光桃園工會：協商卡在勞動三權 未堅持15％分潤、只要求公開獎酬公式",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83-%E5%8D%94%E5%95%86%E5%8D%A1%E5%9C%A8%E5%8B%9E%E5%8B%95%E4%B8%89%E6%AC%8A-%E6%9C%AA%E5%A0%85%E6%8C%8115-%E5%88%86%E6%BD%A4-%E5%8F%AA%E8%A6%81%E6%B1%82%E5%85%AC%E9%96%8B%E7%8D%8E%E9%85%AC%E5%85%AC%E5%BC%8F-035948721.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-11-30T21:22:00+08:00",
+      "last_checked_at": "2026-11-30T21:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "aggregator",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-1854",
