@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T15:34:30.485956+08:00",
+    "generated_at": "2026-11-30T15:48:32.622203+08:00",
     "record_count": 1550,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
@@ -14888,9 +14888,9 @@
       "topics": [
         "工會／勞資"
       ],
-      "status": "reported",
+      "status": "syndicated",
       "source_type": "media",
-      "duplicate_of": null,
+      "duplicate_of": "https://www.taiwannews.com.tw/news/6462506",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
