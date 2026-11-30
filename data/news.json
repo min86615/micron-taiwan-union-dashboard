@@ -1,28 +1,10 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T17:16:51.099691+08:00",
+    "generated_at": "2026-11-30T17:18:31.904891+08:00",
     "record_count": 1552,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
-    {
-      "id": "news-1885",
-      "media": "Liberty Times Finance / 財富自由 (stock.ltn.com.tw)",
-      "title": "美光桃園工會：協商卡在勞動三權 未堅持15％分潤、只要求公開獎酬公式",
-      "url": "https://stock.ltn.com.tw/article/wqkc1gtugjgf",
-      "published_date": "2026-11-30",
-      "published_at": "2026-11-30T15:25:00+08:00",
-      "display_at": "2026-11-30T15:25:00+08:00",
-      "listed_at": "2026-11-30T17:35:00+08:00",
-      "last_checked_at": "2026-11-30T17:40:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null
-    },
     {
       "id": "news-1877",
       "media": "NewTalk 民報",
@@ -60,6 +42,24 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1885",
+      "media": "Liberty Times Finance / 財富自由 stock mirror (stock.ltn.com.tw, copy of ec.ltn breakingnews master)",
+      "title": "美光桃園工會：協商卡在勞動三權 未堅持15％分潤、只要求公開獎酬公式",
+      "url": "https://stock.ltn.com.tw/article/wqkc1gtugjgf",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T11:59:48+08:00",
+      "display_at": "2026-11-30T11:59:48+08:00",
+      "listed_at": "2026-11-30T17:35:00+08:00",
+      "last_checked_at": "2026-11-30T17:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5658143"
     },
     {
       "id": "news-1868",
