@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-11-30T17:18:31.904891+08:00",
-    "record_count": 1552,
+    "generated_at": "2026-11-30T19:42:39.849943+08:00",
+    "record_count": 1555,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -1200,6 +1200,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1890",
+      "media": "UDN 聯合新聞網 (科技產業)",
+      "title": "美光桃園廠爭議延燒 工會：不要每次協商前就放話施壓",
+      "url": "https://udn.com/news/story/7240/9903337",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T12:38:36+08:00",
+      "display_at": "2026-11-26T12:38:36+08:00",
+      "listed_at": "2026-11-30T19:35:00+08:00",
+      "last_checked_at": "2026-11-30T19:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9903337"
     },
     {
       "id": "news-1814",
@@ -12925,6 +12943,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1888",
+      "media": "PeopleNews 民報",
+      "title": "台灣工會撼動美光全球獎酬制度 新增季分紅、IPP最高500%",
+      "url": "https://www.peoplenews.tw/articles/economic-news/63124",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-11-30T19:35:00+08:00",
+      "last_checked_at": "2026-11-30T19:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1694",
       "media": "Yahoo! Japan news mirror (news.yahoo.co.jp)",
       "title": "米マイクロン、27年から全世界で業績連動報酬導入へ 台湾労組の圧力受け（ロイター）",
@@ -14911,6 +14949,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1889",
+      "media": "PeopleNews 民報",
+      "title": "【獨家】美光罷工倒數3》台中工會談好了 新分潤制度曝光",
+      "url": "https://www.peoplenews.tw/articles/economic-news/62921",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-11-30T19:35:00+08:00",
+      "last_checked_at": "2026-11-30T19:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1879",
