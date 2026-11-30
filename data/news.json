@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T03:25:46.905479+08:00",
-    "record_count": 1573,
+    "generated_at": "2026-12-01T07:28:28.604134+08:00",
+    "record_count": 1574,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-1914",
+      "media": "聯合新聞網 (udn.com, 桃竹苗/地方)",
+      "title": "美光勞資爭議 工會：薪酬非關鍵",
+      "url": "https://udn.com/news/story/7324/9911897",
+      "published_date": "2026-12-01",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "display_at": "2026-12-01T00:00:00+08:00",
+      "listed_at": "2026-12-01T07:30:00+08:00",
+      "last_checked_at": "2026-12-01T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9911382"
+    },
     {
       "id": "news-1891",
       "media": "經濟日報 (money.udn.com)",
