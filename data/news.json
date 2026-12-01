@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T23:12:14.187351+08:00",
-    "record_count": 1587,
+    "generated_at": "2026-12-02T03:18:35.479216+08:00",
+    "record_count": 1588,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-1937",
+      "media": "Common Wealth English (天下 English edition; English translation of CW feature 5143923)",
+      "title": "100 Days Into Micron Taiwan’s Labor Dispute: The Dilemma and the Risks",
+      "url": "https://english.cw.com.tw/article/article.action?id=5166",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "display_at": "2026-12-02T12:00:00+08:00",
+      "listed_at": "2026-12-02T03:15:00+08:00",
+      "last_checked_at": "2026-12-02T03:15:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cw.com.tw/article/5143923",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-1914",
       "media": "聯合新聞網 (udn.com, 桃竹苗/地方)",
