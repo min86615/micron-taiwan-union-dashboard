@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T07:28:28.604134+08:00",
-    "record_count": 1574,
+    "generated_at": "2026-12-01T09:25:51.739798+08:00",
+    "record_count": 1578,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -15,6 +15,25 @@
       "display_at": "2026-12-01T00:00:00+08:00",
       "listed_at": "2026-12-01T07:30:00+08:00",
       "last_checked_at": "2026-12-01T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9911382"
+    },
+    {
+      "id": "news-1915",
+      "media": "United Daily News (udn.com channel copy)",
+      "title": "美光桃園廠勞資爭議未解 工會：薪酬非關鍵、應保障勞動三權",
+      "url": "https://udn.com/news/story/121591/9911382",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T18:04:18+08:00",
+      "display_at": "2026-11-30T18:04:18+08:00",
+      "listed_at": "2026-12-01T09:45:00+08:00",
+      "last_checked_at": "2026-12-01T09:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資",
@@ -788,6 +807,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1916",
+      "media": "Liberty Times LTN (Taoyuan channel copy)",
+      "title": "台灣美光關係企業工會申請登記 桃市府勞動局已啟動審查",
+      "url": "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5655361",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T14:51:16+08:00",
+      "display_at": "2026-11-27T14:51:16+08:00",
+      "listed_at": "2026-12-01T09:45:00+08:00",
+      "last_checked_at": "2026-12-01T09:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5655361"
+    },
+    {
       "id": "news-1794",
       "media": "自由時報",
       "title": "台灣美光關係企業工會申請登記 桃市府勞動局已啟動審查",
@@ -1065,6 +1102,24 @@
       "topics": [
         "工會／勞資",
         "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-1917",
+      "media": "United Daily News (udn.com)",
+      "title": "綠追打美光勞資 張善政轟政治操作",
+      "url": "https://udn.com/news/story/124652/9904731",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T00:03:49+08:00",
+      "display_at": "2026-11-27T00:03:49+08:00",
+      "listed_at": "2026-12-01T09:45:00+08:00",
+      "last_checked_at": "2026-12-01T09:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
       ],
       "status": "reported",
       "source_type": "media",
@@ -12162,6 +12217,25 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-1325",
+      "media": "Futu News (富途牛牛) - MT Newswires",
+      "title": "Market Chatter: Micron to Boost Employee Incentives After Taiwan Union Talks",
+      "url": "https://news.futunn.com/post/1002059450",
+      "published_date": "2026-10-23",
+      "published_at": null,
+      "display_at": "2026-10-23T12:00:00+08:00",
+      "listed_at": "2026-11-14T01:16:00+08:00",
+      "last_checked_at": "2026-11-14T19:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-0917",
       "media": "香港中通社 / JP China Press",
       "title": "美光科技台湾桃园工会罢工 要求提高利润分红",
@@ -12526,6 +12600,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1918",
+      "media": "Cnyes (gfe-desktop channel copy)",
+      "title": "美光台中工會協商成功！8成人員調薪近2.7倍 經部盼桃園廠跟進",
+      "url": "https://gfe-desktop.cnyes.com/news/id/6636455",
+      "published_date": "2026-10-23",
+      "published_at": "2026-10-23T10:15:06+08:00",
+      "display_at": "2026-10-23T10:15:06+08:00",
+      "listed_at": "2026-12-01T09:45:00+08:00",
+      "last_checked_at": "2026-12-01T09:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6636455"
     },
     {
       "id": "news-0600",
@@ -29020,25 +29112,6 @@
         "工會／勞資",
         "獎金／分紅",
         "罷工"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
-    },
-    {
-      "id": "news-1325",
-      "media": "Futu News (富途牛牛) - MT Newswires",
-      "title": "Market Chatter: Micron to Boost Employee Incentives After Taiwan Union Talks",
-      "url": "https://news.futunn.com/post/1002059450",
-      "published_date": null,
-      "published_at": null,
-      "display_at": null,
-      "listed_at": "2026-11-14T01:16:00+08:00",
-      "last_checked_at": "2026-11-14T19:12:00+08:00",
-      "language": "SC",
-      "topics": [
-        "工會／勞資"
       ],
       "status": "reported",
       "source_type": "media",
