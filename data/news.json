@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T03:22:44.603244+08:00",
-    "record_count": 1589,
+    "generated_at": "2026-12-02T05:20:51.860539+08:00",
+    "record_count": 1595,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -13429,6 +13429,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1949",
+      "media": "Liberty Times Finance LTN (print view of master)",
+      "title": "美光獎酬制度大改革！新增季度分潤獎金、IPP最高獎金倍率達500％（print view）",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5615330/print",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-02T05:30:00+08:00",
+      "last_checked_at": "2026-12-02T05:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5615330",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1888",
@@ -27916,6 +27935,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1945",
+      "media": "Reuters",
+      "title": "Micron to invest $9.6 billion in Japan to build AI memory chip plant, Nikkei reports",
+      "url": "https://www.reuters.com/world/asia-pacific/micron-invest-96-billion-japan-build-ai-memory-chip-plant-nikkei-reports-2025-11-29",
+      "published_date": "2025-11-29",
+      "published_at": null,
+      "display_at": "2025-11-29T12:00:00+08:00",
+      "listed_at": "2026-12-02T05:30:00+08:00",
+      "last_checked_at": "2026-12-02T05:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "syndicated",
+      "source_type": "wire",
+      "duplicate_of": "https://www.reuters.com/world/asia-pacific/micron-invest-96-billion-japan-build-ai-memory-chip-plant-nikkei-reports-2025-11-29/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1704",
       "media": "Taipei Times",
       "title": "Japan to spend US$1.6bn on AI, semiconductors",
@@ -27973,6 +28011,25 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-1947",
+      "media": "Reuters",
+      "title": "Micron poised to get $1.5 bln from Japan for next-gen chips - Bloomberg News",
+      "url": "https://www.reuters.com/technology/micron-poised-get-15-bln-japan-next-gen-chips-bloomberg-news-2023-05-18",
+      "published_date": "2023-05-17",
+      "published_at": null,
+      "display_at": "2023-05-17T12:00:00+08:00",
+      "listed_at": "2026-12-02T05:30:00+08:00",
+      "last_checked_at": "2026-12-02T05:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "wire",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1851",
       "media": "TVBS 財經",
       "title": "美光開始裁員！員工「10分鐘就走人」 公司證實回應了",
@@ -27989,6 +28046,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1943",
+      "media": "Reuters",
+      "title": "Micron launches mass output of advanced chip in Japan",
+      "url": "https://www.reuters.com/technology/micron-launches-mass-output-advanced-chip-japan-2022-11-16",
+      "published_date": "2022-11-16",
+      "published_at": null,
+      "display_at": "2022-11-16T12:00:00+08:00",
+      "listed_at": "2026-12-02T05:30:00+08:00",
+      "last_checked_at": "2026-12-02T05:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "wire",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1946",
+      "media": "Reuters",
+      "title": "Japan to give Micron Tech up to $320 million to boost Hiroshima chip output",
+      "url": "https://www.reuters.com/technology/japan-give-micron-technology-up-320-mln-boost-chip-output-hiroshima-paper-2022-09-30",
+      "published_date": "2022-09-30",
+      "published_at": null,
+      "display_at": "2022-09-30T12:00:00+08:00",
+      "listed_at": "2026-12-02T05:30:00+08:00",
+      "last_checked_at": "2026-12-02T05:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "wire",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-0741",
@@ -28046,6 +28141,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1944",
+      "media": "Reuters",
+      "title": "Micron likely winner in bidding for Japan's Elpida-NHK",
+      "url": "https://www.reuters.com/article/elpida-micron-idUSL4E8G45KC20120504",
+      "published_date": "2012-05-04",
+      "published_at": null,
+      "display_at": "2012-05-04T12:00:00+08:00",
+      "listed_at": "2026-12-02T05:30:00+08:00",
+      "last_checked_at": "2026-12-02T05:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "wire",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1940",
