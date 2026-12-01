@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T05:20:51.860539+08:00",
-    "record_count": 1595,
+    "generated_at": "2026-12-02T07:25:18.624782+08:00",
+    "record_count": 1599,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -13230,6 +13230,24 @@
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261022003603-260410"
     },
     {
+      "id": "news-1951",
+      "media": "财联社 (CLS Wire)",
+      "title": "美光宣布推出与公司利润挂钩的全球员工季度奖金计划",
+      "url": "https://www.cls.cn/detail/2512264",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T16:20:20+08:00",
+      "display_at": "2026-10-22T16:20:20+08:00",
+      "listed_at": "2026-12-02T07:15:00+08:00",
+      "last_checked_at": "2026-12-02T07:15:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-0845",
       "media": "Economic Daily / UDN (經濟日報)",
       "title": "美光獎酬大改革 全球員工享季度分潤",
@@ -15250,6 +15268,25 @@
       "status": "syndicated",
       "source_type": "newspaper reprint of CNA wire",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202610210155.aspx"
+    },
+    {
+      "id": "news-1952",
+      "media": "TechNews 科技新報",
+      "title": "台灣美光記憶體工會與台灣美光達成多項共識，並正式簽署勞資協議",
+      "url": "https://finance.technews.tw/2026/10/21/micron-taiwan-memory-industry-association-and-micron-taiwan-reach-several-consensuses",
+      "published_date": "2026-10-21",
+      "published_at": "2026-10-21T14:45:00+08:00",
+      "display_at": "2026-10-21T14:45:00+08:00",
+      "listed_at": "2026-12-02T07:15:00+08:00",
+      "last_checked_at": "2026-12-02T07:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-1319",
@@ -22301,6 +22338,25 @@
       "duplicate_of": "https://www.cna.com.tw/news/afe/202609190065.aspx"
     },
     {
+      "id": "news-1954",
+      "media": "自由財經 (Liberty Times Finance)",
+      "title": "美光與工會首場調解落幕 雙方同意10/22再協商",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5579087/print",
+      "published_date": "2026-09-19",
+      "published_at": "2026-09-19T11:33:00+08:00",
+      "display_at": "2026-09-19T11:33:00+08:00",
+      "listed_at": "2026-12-02T07:15:00+08:00",
+      "last_checked_at": "2026-12-02T07:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5579087"
+    },
+    {
       "id": "news-1683",
       "media": "自由時報 財富自由 LTN stock",
       "title": "美光與工會首場調解落幕 雙方同意10/22再協商",
@@ -28084,6 +28140,24 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1953",
+      "media": "Reuters",
+      "title": "Micron to build $7 bln plant in Japan to expand DRAM production - report",
+      "url": "https://www.reuters.com/technology/micron-build-7-bln-plant-japans-hiroshima-report-2021-10-20/",
+      "published_date": "2021-10-20",
+      "published_at": "2021-10-20T04:53:00+00:00",
+      "display_at": "2021-10-20T04:53:00+00:00",
+      "listed_at": "2026-12-02T07:15:00+08:00",
+      "last_checked_at": "2026-12-02T07:15:00+08:00",
+      "language": "EN",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-0741",
