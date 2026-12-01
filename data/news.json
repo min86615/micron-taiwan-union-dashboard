@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T21:16:23.307130+08:00",
-    "record_count": 1584,
+    "generated_at": "2026-12-01T23:11:07.473498+08:00",
+    "record_count": 1587,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -823,6 +823,24 @@
       "status": "reported",
       "source_type": "original_source",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1931",
+      "media": "自由電子報 AMP（Liberty Times ePaper AMP mirror）",
+      "title": "台灣美光關係企業工會申請登記 桃市府劷動局已啟動審查",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5655361",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T14:51:16+08:00",
+      "display_at": "2026-11-27T14:51:16+08:00",
+      "listed_at": "2026-12-01T23:20:00+08:00",
+      "last_checked_at": "2026-12-01T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5655361"
     },
     {
       "id": "news-1916",
@@ -8410,6 +8428,24 @@
       "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5630998"
     },
     {
+      "id": "news-1932",
+      "media": "鉅亨網 gfe-mobile channel copy",
+      "title": "美光桃園新廠傳暫緩施工！最高45億美元投資遇變數 勞資爭議未解",
+      "url": "https://gfemobile.cnyes.com/news/id/6648995",
+      "published_date": "2026-11-05",
+      "published_at": "2026-11-05T21:30:00+08:00",
+      "display_at": "2026-11-05T21:30:00+08:00",
+      "listed_at": "2026-12-01T23:20:00+08:00",
+      "last_checked_at": "2026-12-01T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6648995"
+    },
+    {
       "id": "news-1150",
       "media": "鉅亨網 Cnyes",
       "title": "美光桃園新廠傳暫緩施工！最高45億美元投資遇變數 勞資爭議未解",
@@ -12729,6 +12765,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1933",
+      "media": "Cnyes print-mirror (anuenews.cnyes.com)",
+      "title": "Cnyes print copy: Micron Taichung union deal, MOEA comment (title match to master, verified via content fingerprint)",
+      "url": "https://anuenews.cnyes.com/news/print/6636455",
+      "published_date": "2026-10-23",
+      "published_at": "2026-10-23T02:15:06+00:00",
+      "display_at": "2026-10-23T02:15:06+00:00",
+      "listed_at": "2026-12-01T23:20:00+08:00",
+      "last_checked_at": "2026-12-01T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6636455"
     },
     {
       "id": "news-0607",
