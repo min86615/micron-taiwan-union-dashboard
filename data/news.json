@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T03:18:35.479216+08:00",
-    "record_count": 1588,
+    "generated_at": "2026-12-02T03:22:44.603244+08:00",
+    "record_count": 1589,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -28046,6 +28046,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1940",
+      "media": "United Daily News (udn.com)",
+      "title": "台灣美光工會：不要一次性獎金 盼營業利益15%分潤制",
+      "url": "https://udn.com/news/story/7240/9755464",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-02T03:18:00+08:00",
+      "last_checked_at": "2026-12-02T03:18:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-1910",
