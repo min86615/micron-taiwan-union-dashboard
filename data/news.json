@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T15:14:22.196080+08:00",
-    "record_count": 1579,
+    "generated_at": "2026-12-01T17:14:03.065612+08:00",
+    "record_count": 1582,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -13176,6 +13176,42 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1925",
+      "media": "太報 TaiSounds",
+      "title": "美光獎酬再調升！新版IPP方案曝光 年度總薪酬大增2.5倍 12/1生效",
+      "url": "https://www.taisounds.com/news/content/76/295586",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T14:48:38+08:00",
+      "display_at": "2026-10-22T14:48:38+08:00",
+      "listed_at": "2026-12-01T17:15:00+08:00",
+      "last_checked_at": "2026-12-01T17:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "original publisher",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-1926",
+      "media": "LINE TODAY mirror (太報 publisher credit)",
+      "title": "美光獎酬再調升！新版IPP方案曝光 年度總薪酬大增2.5倍 12/1生效 | 太報 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/9m3R89r",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T14:48:38+08:00",
+      "display_at": "2026-10-22T14:48:38+08:00",
+      "listed_at": "2026-12-01T17:15:00+08:00",
+      "last_checked_at": "2026-12-01T17:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator-mirror",
+      "duplicate_of": "https://www.taisounds.com/news/content/76/295586"
+    },
+    {
       "id": "news-1392",
       "media": "自由時報／自由財經(財富自由)",
       "title": "台灣美光爆勞資爭議 桃園、台中不同調？",
@@ -14897,6 +14933,24 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://news.cnyes.com/news/id/6634988"
+    },
+    {
+      "id": "news-1927",
+      "media": "财联社 via Sina Finance",
+      "title": "美光劳资纠纷峰回路转！称与台中工会已达成协议",
+      "url": "https://finance.sina.com.cn/jjxw/2026-10-21/doc-inivynsq8119349.shtml",
+      "published_date": "2026-10-21",
+      "published_at": "2026-10-21T16:31:17+08:00",
+      "display_at": "2026-10-21T16:31:17+08:00",
+      "listed_at": "2026-12-01T17:16:00+08:00",
+      "last_checked_at": "2026-12-01T17:16:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-0664",
