@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-01T23:11:07.473498+08:00",
+    "generated_at": "2026-12-01T23:12:14.187351+08:00",
     "record_count": 1587,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
@@ -12768,8 +12768,8 @@
     },
     {
       "id": "news-1933",
-      "media": "Cnyes print-mirror (anuenews.cnyes.com)",
-      "title": "Cnyes print copy: Micron Taichung union deal, MOEA comment (title match to master, verified via content fingerprint)",
+      "media": "鉅亨網印刷頁鏡像 (anuenews.cnyes.com print mirror)",
+      "title": "美光台中工會協商成功！8成人员調薪近2.7倍 經部盼桃園廠跟進",
       "url": "https://anuenews.cnyes.com/news/print/6636455",
       "published_date": "2026-10-23",
       "published_at": "2026-10-23T02:15:06+00:00",
