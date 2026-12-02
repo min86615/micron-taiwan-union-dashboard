@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T09:15:06.401702+08:00",
-    "record_count": 1601,
+    "generated_at": "2026-12-02T11:21:19.496979+08:00",
+    "record_count": 1606,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -82,6 +82,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1963",
+      "media": "United Daily News (udn.com, 桃竹苗/地方 channel variant)",
+      "title": "美光桃園廠勞資爭議未解 工會：薪酬非關鍵、應保障勞動三權",
+      "url": "https://udn.com/news/story/7240/9911382",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T18:04:00+08:00",
+      "display_at": "2026-11-30T18:04:00+08:00",
+      "listed_at": "2026-12-02T11:30:00+08:00",
+      "last_checked_at": "2026-12-02T11:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9911382"
+    },
+    {
       "id": "news-1877",
       "media": "NewTalk 民報",
       "title": "美光桃園工會聲明「15%分潤不爭了」 協商關鍵在公式透明、符合勞動三權",
@@ -98,6 +117,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1965",
+      "media": "Eastmoney / 科创板日报 (citing Nikkei)",
+      "title": "美光广岛工厂满载生产 客户仅能采购到所需数量约50%",
+      "url": "https://finance.eastmoney.com/a/202611303942663023.html",
+      "published_date": "2026-11-30",
+      "published_at": null,
+      "display_at": "2026-11-30T12:00:00+08:00",
+      "listed_at": "2026-12-02T11:30:00+08:00",
+      "last_checked_at": "2026-12-02T11:30:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1906",
@@ -2260,6 +2298,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1964",
+      "media": "Yahoo Finance mirror (Investing.com-sourced)",
+      "title": "Micron faces Taiwan uncertainty as labor dispute threatens expansion, report warns",
+      "url": "https://finance.yahoo.com/news/micron-faces-taiwan-uncertainty-labor-055543451.html",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T00:55:00-05:00",
+      "display_at": "2026-11-26T00:55:00-05:00",
+      "listed_at": "2026-12-02T11:30:00+08:00",
+      "last_checked_at": "2026-12-02T11:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.investing.com/news/stock-market-news/micron-faces-taiwan-uncertainty-as-labor-dispute-threatens-expansion-report-warns-5052030"
     },
     {
       "id": "news-1723",
@@ -13465,6 +13521,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1967",
+      "media": "PChome Online 股市 (CNA wire copy)",
+      "title": "美光回應工會訴求獎酬升級 增季度分潤獎金結構調薪",
+      "url": "https://pchome.megatime.com.tw/news/cat1/20261022/17926612186786422003.html",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-02T11:30:00+08:00",
+      "last_checked_at": "2026-12-02T11:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202610220264.aspx",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1949",
@@ -28076,6 +28152,25 @@
       "listed_at": "2026-11-21T03:25:00+08:00",
       "last_checked_at": "2026-11-21T05:20:00+08:00",
       "language": "TW",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1966",
+      "media": "IT之家 (ithome.com)",
+      "title": "日本经济产业省宣布向美光广岛 DRAM 内存工厂授予最多 5360 亿日元补贴",
+      "url": "https://ithome.com/0/882/805.htm",
+      "published_date": "2025-09-14",
+      "published_at": null,
+      "display_at": "2025-09-14T12:00:00+08:00",
+      "listed_at": "2026-12-02T11:30:00+08:00",
+      "last_checked_at": "2026-12-02T11:30:00+08:00",
+      "language": "SC",
       "topics": [
         "記憶體／HBM"
       ],
