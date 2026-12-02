@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T13:33:51.291244+08:00",
-    "record_count": 1610,
+    "generated_at": "2026-12-02T21:17:18.655662+08:00",
+    "record_count": 1612,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -236,6 +236,25 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1980",
+      "media": "Liberty Times Finance (Liberty Times)",
+      "title": "Liberty Times: Micron Taoyuan union: negotiations stuck on the three labor rights, no longer insisting on the 15% profit sharing, only requesting disclosure of the bonus calculation formula",
+      "url": "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5658143",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T11:59:48+08:00",
+      "display_at": "2026-11-30T11:59:48+08:00",
+      "listed_at": "2026-12-02T21:10:00+08:00",
+      "last_checked_at": "2026-12-02T21:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5658143"
     },
     {
       "id": "news-1928",
@@ -1597,6 +1616,24 @@
       "status": "syndicated",
       "source_type": "newspaper",
       "duplicate_of": "https://money.udn.com/money/story/5612/9903337"
+    },
+    {
+      "id": "news-1979",
+      "media": "Liberty Times Finance (Liberty Times)",
+      "title": "Liberty Times: Micron Taoyuan union tells company not to make threatening statements before negotiations",
+      "url": "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5654048",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T12:30:00+08:00",
+      "display_at": "2026-11-26T12:30:00+08:00",
+      "listed_at": "2026-12-02T21:10:00+08:00",
+      "last_checked_at": "2026-12-02T21:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5654048"
     },
     {
       "id": "news-1866",
