@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T21:17:18.655662+08:00",
-    "record_count": 1612,
+    "generated_at": "2026-12-02T23:22:28.798954+08:00",
+    "record_count": 1616,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -8595,6 +8595,24 @@
       "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5630998"
     },
     {
+      "id": "news-1993",
+      "media": "Cnyes mirror alias gfe-desktop.cnyes.com",
+      "title": "美光桃園新廠傳暫緩施工！最高45億美元投資遇變數 勞資爭議未解",
+      "url": "https://gfe-desktop.cnyes.com/news/id/6648995",
+      "published_date": "2026-11-05",
+      "published_at": "2026-11-05T21:30:00+08:00",
+      "display_at": "2026-11-05T21:30:00+08:00",
+      "listed_at": "2026-12-02T23:12:00+08:00",
+      "last_checked_at": "2026-12-02T23:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "mirror_alias",
+      "duplicate_of": "https://news.cnyes.com/news/id/6648995"
+    },
+    {
       "id": "news-1932",
       "media": "鉅亨網 gfe-mobile channel copy",
       "title": "美光桃園新廠傳暫緩施工！最高45億美元投資遇變數 勞資爭議未解",
@@ -12895,6 +12913,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://news.cnyes.com/news/id/6636455"
+    },
+    {
+      "id": "news-1994",
+      "media": "Yahoo News amp mirror alias of NOWnews",
+      "title": "桃園美光罷工未解 經濟部、勞動部：盼勞資達成雙贏",
+      "url": "https://news.yahoo.com/amp/news/6885848",
+      "published_date": "2026-10-23",
+      "published_at": "2026-10-23T09:44:26+08:00",
+      "display_at": "2026-10-23T09:44:26+08:00",
+      "listed_at": "2026-12-02T23:12:00+08:00",
+      "last_checked_at": "2026-12-02T23:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "mirror_alias",
+      "duplicate_of": "https://www.nownews.com/news/6885848"
     },
     {
       "id": "news-0600",
@@ -23499,6 +23536,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1986",
+      "media": "CFM Flash Memory Market (chinaflashmarket.com)",
+      "title": "美光\"史上最高奖金\"未能平息劳资争议，美光桃园工会称双方尚未达成共识",
+      "url": "https://chinaflashmarket.com/newsflash/38855",
+      "published_date": "2026-09-15",
+      "published_at": null,
+      "display_at": "2026-09-15T12:00:00+08:00",
+      "listed_at": "2026-12-02T23:05:00+08:00",
+      "last_checked_at": "2026-12-02T23:05:00+08:00",
+      "language": "ZH-",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "trade_media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1896",
       "media": "LINE TODAY (EBC 東森新聞 feed)",
       "title": "美光祭百萬獎金 工會不滿喊15%分潤！醞釀罷工",
@@ -26009,6 +26065,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1985",
+      "media": "Liberty Times LTN (stock.ltn.com.tw, Fortune Free column)",
+      "title": "美光桃園罷工首度調解無共識 數周內公布更多獎勵細節｜財富自由",
+      "url": "https://stock.ltn.com.tw/article/chwyz7kueju1",
+      "published_date": "2026-09-04",
+      "published_at": null,
+      "display_at": "2026-09-04T12:00:00+08:00",
+      "listed_at": "2026-12-02T23:05:00+08:00",
+      "last_checked_at": "2026-12-02T23:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1679",
