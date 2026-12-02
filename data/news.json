@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-02T11:21:19.496979+08:00",
-    "record_count": 1606,
+    "generated_at": "2026-12-02T13:33:51.291244+08:00",
+    "record_count": 1610,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -5555,6 +5555,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-1971",
+      "media": "時報資訊（工商時報）",
+      "title": "《科技》季度利潤獎金試算開放 美光強調持續與桃園工會協商",
+      "url": "https://www.ctee.com.tw/news/20261112702199-430503",
+      "published_date": "2026-11-12",
+      "published_at": "2026-11-12T17:36:00+08:00",
+      "display_at": "2026-11-12T17:36:00+08:00",
+      "listed_at": "2026-12-02T13:30:00+08:00",
+      "last_checked_at": "2026-12-02T13:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-1306",
       "media": "中央社 CNA",
       "title": "桃園工會退出17日協商　美光：未要求簽個別協議、持續溝通",
@@ -6621,6 +6640,24 @@
       "display_at": "2026-11-12T11:24:10+08:00",
       "listed_at": "2026-11-12T15:10:00+08:00",
       "last_checked_at": "2026-11-12T15:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-1970",
+      "media": "工商時報 CTEE",
+      "title": "拋震撼彈！美光桃園工會認爭分潤失利 曝未來3動向",
+      "url": "https://www.ctee.com.tw/news/20261112701183-430502",
+      "published_date": "2026-11-12",
+      "published_at": "2026-11-12T11:24:00+08:00",
+      "display_at": "2026-11-12T11:24:00+08:00",
+      "listed_at": "2026-12-02T13:30:00+08:00",
+      "last_checked_at": "2026-12-02T13:30:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -8844,6 +8881,25 @@
       "status": "reported",
       "source_type": "aggregator",
       "duplicate_of": null
+    },
+    {
+      "id": "news-1968",
+      "media": "ChinaFlashMarket 闪存市场 (CFM, China)",
+      "title": "劳资纠纷持续发酵，传美光暂停台湾桃园45亿美元芯片厂建设",
+      "url": "https://www.chinaflashmarket.com/a/184397",
+      "published_date": "2026-11-05",
+      "published_at": null,
+      "display_at": "2026-11-05T12:00:00+08:00",
+      "listed_at": "2026-12-02T13:30:00+08:00",
+      "last_checked_at": "2026-12-02T13:30:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1296",
@@ -28290,6 +28346,24 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-1972",
+      "media": "NOWnews 今日新聞",
+      "title": "三工會團體靜坐抗議桃市府不聞問 鄭文燦：勞動部權責",
+      "url": "https://www.nownews.com/news/2664639",
+      "published_date": "2017-12-18",
+      "published_at": "2017-12-18T18:47:21+08:00",
+      "display_at": "2017-12-18T18:47:21+08:00",
+      "listed_at": "2026-12-02T13:30:00+08:00",
+      "last_checked_at": "2026-12-02T13:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-1552",
