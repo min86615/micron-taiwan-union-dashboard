@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T03:24:05.590466+08:00",
-    "record_count": 1621,
+    "generated_at": "2026-12-03T03:26:22.570160+08:00",
+    "record_count": 1620,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -790,25 +790,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-1999",
-      "media": "TYENews 大台北新聞網",
-      "title": "美光勞資爭議協商歷時4小時達共識 12/4第3次調解拚和平落幕",
-      "url": "https://tyenews.com/2026/11/1435008",
-      "published_date": "2026-11-27",
-      "published_at": "2026-11-27T15:49:43+08:00",
-      "display_at": "2026-11-27T15:49:43+08:00",
-      "listed_at": "2026-12-03T03:14:00+08:00",
-      "last_checked_at": "2026-12-03T03:14:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資",
-        "勞資調解"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.ettoday.net/news/20261127/3279573.htm"
-    },
-    {
       "id": "news-1865",
       "media": "TYENews (tyenews.com)",
       "title": "美光勞資爭議協商歷時4小時達共識 12/4第3次調解拚和平落幕",
@@ -817,7 +798,7 @@
       "published_at": "2026-11-27T15:49:43+08:00",
       "display_at": "2026-11-27T15:49:43+08:00",
       "listed_at": "2026-11-30T11:12:00+08:00",
-      "last_checked_at": "2026-11-30T11:12:00+08:00",
+      "last_checked_at": "2026-12-03T03:14:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資",
