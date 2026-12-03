@@ -1,10 +1,104 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T13:27:21.620196+08:00",
-    "record_count": 1628,
+    "generated_at": "2026-12-03T15:28:51.774136+08:00",
+    "record_count": 1635,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2026",
+      "media": "自由時報 / Liberty Times eNews (ec.ltn.com.tw)",
+      "title": "控公司主管施壓 美光桃園工會呼籲回歸勞動三法保障",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5661828",
+      "published_date": "2026-12-03",
+      "published_at": "2026-12-03T14:19:06+08:00",
+      "display_at": "2026-12-03T14:19:06+08:00",
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2029",
+      "media": "Yahoo!ニュース mirror of テレビ新広島 (TSS)",
+      "title": "「薬品がかかった」半導体大手マイクロン広島工場 １１人が病院搬送、うち男女２人がやけど 有毒な液体「フッ化水素酸」かかる 広島・東広島市",
+      "url": "https://news.yahoo.co.jp/articles/2faac6e4a05e381a87472d01de9cd63bf5a45b56",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2027",
+      "media": "Epoch Times Chinese edition (大紀元)",
+      "title": "台湾美光劳资争议延烧百日 桃园工会谴责美光破坏劳动三权",
+      "url": "https://www.epochtimes.com/gb/26/12/3/n14900099.htm",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2030",
+      "media": "日本テレビ / NTV NEWS24 (Hiroshima TV)",
+      "title": "マイクロン広島工場「薬品かかった」従業員２人ケガ 広島・東広島市",
+      "url": "https://news.ntv.co.jp/n/htv/category/society/ht7029b9fd315c4108bd80a4790b9eb3b1",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "display_at": "2026-12-02T12:00:00+08:00",
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "JP",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2031",
+      "media": "TBS NEWS DIG (newsdig.tbs.co.jp)",
+      "title": "【続報】20代の従業員２人がやけど 9人が気分不良を訴え 半導体工場で「薬品がかかった」と通報 フッ化水素酸か",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3128501",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "display_at": "2026-12-02T12:00:00+08:00",
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2018",
       "media": "商傳媒 SUN MEDIA (sunmedia.tw)",
@@ -8631,6 +8725,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2032",
+      "media": "Futu News (news.futunn.com, 財聯社 republication)",
+      "title": "美光據悉將停止在臺灣地區新建工廠！勞資糾紛成阻礙擴張關鍵原因",
+      "url": "https://news.futunn.com/hk/post/1003681624",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-05T23:18:00+08:00",
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.futunn.com/en/post/1003681624/micron-reportedly-to-halt-construction-of-new-factories-in-taiwan",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-1145",
@@ -28739,6 +28852,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2028",
+      "media": "Yahoo!新聞 (n.yam.com) mirror of 商傳媒 SUN MEDIA",
+      "title": "台灣美光勞資爭議延燒百日 桃園工會獲罷工權週五重啟談判",
+      "url": "https://n.yam.com/Article/20261202438852",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-03T15:25:00+08:00",
+      "last_checked_at": "2026-12-03T15:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://sunmedia.tw/news/lead/1796164943",
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-1995",
