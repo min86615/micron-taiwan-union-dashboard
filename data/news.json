@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T23:26:27.985040+08:00",
-    "record_count": 1640,
+    "generated_at": "2026-12-04T05:25:49.925992+08:00",
+    "record_count": 1642,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -22,6 +22,45 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2042",
+      "media": "鏡週刊 Mirror Media (mnews.tw)",
+      "title": "不簽就沒獎金？美光桃園交付調解破局兩大關鍵",
+      "url": "https://www.mnews.tw/story/mm-20261126-236pol-104419",
+      "published_date": "2026-12-03",
+      "published_at": "2026-12-03T13:20:00+08:00",
+      "display_at": "2026-12-03T13:20:00+08:00",
+      "listed_at": "2026-12-04T05:20:00+08:00",
+      "last_checked_at": "2026-12-04T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "updated_date_note": "更新於 2026-12-04 03:00 臺北時間（頁面顯示）；本輪核對全文，更新部分未含新事實"
+    },
+    {
+      "id": "news-2043",
+      "media": "LINE TODAY TW / 鏡週刊 distribution (publisher credit)",
+      "title": "不簽就沒獎金？美光桃園交付調解破局兩大關鍵 | 鏡週刊 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/8njkXaq",
+      "published_date": "2026-12-03",
+      "published_at": "2026-12-03T13:20:00+08:00",
+      "display_at": "2026-12-03T13:20:00+08:00",
+      "listed_at": "2026-12-04T05:20:00+08:00",
+      "last_checked_at": "2026-12-04T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "distribution copy",
+      "duplicate_of": "https://www.mnews.tw/story/mm-20261126-236pol-104419"
     },
     {
       "id": "news-2036",
