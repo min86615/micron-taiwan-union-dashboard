@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T15:28:51.774136+08:00",
-    "record_count": 1635,
+    "generated_at": "2026-12-03T17:31:41.142084+08:00",
+    "record_count": 1639,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -22,6 +22,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2036",
+      "media": "TechNews 科技新報 (licensed republication of 經濟日報 by 尹慧中)",
+      "title": "NVIDIA 宣布與夥伴美光、台積電、鴻海、緯創等擴大美國製造規模",
+      "url": "https://finance.technews.tw/2026/12/03/nvidia-expands-us-manufacturing-micron-tsmc-foxconn-wistron",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-03T17:30:00+08:00",
+      "last_checked_at": "2026-12-03T17:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2035",
+      "media": "Sina Finance / 快科技 (Kuaikeji) content",
+      "title": "美光广岛DRAM工厂化学药液泄漏 员工遭化骨水喷溅",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-03/doc-inkavcqt0498060.shtml",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-03T17:30:00+08:00",
+      "last_checked_at": "2026-12-03T17:30:00+08:00",
+      "language": "SC",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2029",
@@ -55,6 +93,44 @@
       "language": "SC",
       "topics": [
         "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2033",
+      "media": "TV Asahi News (news.tv-asahi.co.jp)",
+      "title": "化学薬品がかかり2人やけど　フッ素系薬剤か　マイクロンメモリジャパン広島工場",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/000552165.html",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "display_at": "2026-12-02T12:00:00+08:00",
+      "listed_at": "2026-12-03T17:30:00+08:00",
+      "last_checked_at": "2026-12-03T17:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2034",
+      "media": "TBS NEWS DIG (newsdig.tbs.co.jp) via 中国放送 (RCC)",
+      "title": "「骨溶かし強烈な痛みが…」半導体工場で従業員に薬品かかる事故 毒物\"フッ化水素酸\"か 専門家に聞く「半導体製造での必須性」と「人体への影響」　広島",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3129907",
+      "published_date": "2026-12-02",
+      "published_at": null,
+      "display_at": "2026-12-02T12:00:00+08:00",
+      "listed_at": "2026-12-03T17:30:00+08:00",
+      "last_checked_at": "2026-12-03T17:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
       ],
       "status": "reported",
       "source_type": "media",
