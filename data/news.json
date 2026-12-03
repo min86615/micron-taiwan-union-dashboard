@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T17:31:41.142084+08:00",
-    "record_count": 1639,
+    "generated_at": "2026-12-03T23:26:27.985040+08:00",
+    "record_count": 1640,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -28928,6 +28928,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2039",
+      "media": "LINE TODAY TW / 太報 TaiSounds distribution (publisher credit)",
+      "title": "協商前又出招！桃園工會譴責美光施壓員工簽個別協議 破壞勞動三權",
+      "url": "https://today.line.me/tw/v3/article/7NrpGMM",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-03T23:22:00+08:00",
+      "last_checked_at": "2026-12-03T23:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2028",
