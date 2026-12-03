@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-03T11:23:40.910760+08:00",
-    "record_count": 1627,
+    "generated_at": "2026-12-03T13:27:21.620196+08:00",
+    "record_count": 1628,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -7061,6 +7061,24 @@
       "display_at": "2026-11-11T11:16:40+08:00",
       "listed_at": "2026-11-11T15:16:00+08:00",
       "last_checked_at": "2026-11-11T15:18:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2024",
+      "media": "經濟日報（聯合新聞網）",
+      "title": "美光桃園新廠傳暫停 張善政：總裁承諾持續投資桃園",
+      "url": "https://money.udn.com/money/story/7307/9871108",
+      "published_date": "2026-11-11",
+      "published_at": "2026-11-11T10:31:27+08:00",
+      "display_at": "2026-11-11T10:31:27+08:00",
+      "listed_at": "2026-12-03T13:45:00+08:00",
+      "last_checked_at": "2026-12-03T13:45:00+08:00",
       "language": "TW",
       "topics": [
         "美光產業"
