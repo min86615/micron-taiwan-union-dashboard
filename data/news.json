@@ -1,10 +1,85 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T17:20:25.542778+08:00",
-    "record_count": 1658,
+    "generated_at": "2026-12-04T19:44:34.800617+08:00",
+    "record_count": 1668,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2082",
+      "media": "Storm Media 風傳媒",
+      "title": "美光桃園第三次勞資調解又破局！盼工會12月7日前回覆獎酬方案，首季利潤獎金待確認",
+      "url": "https://storm.mg/article/11187881",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:13:03+08:00",
+      "display_at": "2026-12-04T18:13:03+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2076",
+      "media": "United Daily News / 聯合報",
+      "title": "美光桃園廠勞資爭議延燒 美光首曝新獎酬方案細節",
+      "url": "https://udn.com/news/story/7240/9920708",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T17:02:25+08:00",
+      "display_at": "2026-12-04T17:02:25+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2073",
+      "media": "NewTalk / 新頭殼",
+      "title": "不滿關係企業工會證書遲遲不發 7日起美光桃園工會理事長帶頭無限期絕食",
+      "url": "https://newtalk.tw/news/view/2026-12-04/1075461",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:44:35+08:00",
+      "display_at": "2026-12-04T16:44:35+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2072",
+      "media": "Liberty Times Finance / 自由財經",
+      "title": "美光桃園工會調解破局 7日起桃市府前無限期絕食",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663155",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:42:42+08:00",
+      "display_at": "2026-12-04T16:42:42+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2067",
       "media": "United Daily News (UDN)",
@@ -15,6 +90,24 @@
       "display_at": "2026-12-04T16:34:02+08:00",
       "listed_at": "2026-12-04T17:15:00+08:00",
       "last_checked_at": "2026-12-04T17:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2074",
+      "media": "United Daily News / 聯合報",
+      "title": "美光勞資爭議延燒！桃園工會揚言絕食 桃市府：依法審查無黑箱",
+      "url": "https://udn.com/news/story/7240/9920611",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:26:51+08:00",
+      "display_at": "2026-12-04T16:26:51+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -41,6 +134,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2081",
+      "media": "China Times / 中國時報（科技）",
+      "title": "《科技》美光、桃園工會協商未果 盼工會7日前回覆獎酬方案",
+      "url": "https://www.chinatimes.com/realtimenews/20261204003413-260410",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-04T16:06:37+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261204003322-260410",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2065",
@@ -81,6 +193,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2077",
+      "media": "TechNews 科技新報",
+      "title": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
+      "url": "https://www.technews.tw/2026-12-04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T15:50:00+08:00",
+      "display_at": "2026-12-04T15:50:00+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2066",
       "media": "United Daily News (UDN)",
       "title": "美光桃園廠勞資爭議持續 工會幹部預告下周絕食抗議",
@@ -97,6 +227,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2075",
+      "media": "China Times Financial / 工商時報",
+      "title": "美光桃園工會調解又破局！不滿成立證書未核發 下周起無限期絕食",
+      "url": "https://ctee.com.tw/news/20261204701244-431401",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T14:48:12+08:00",
+      "display_at": "2026-12-04T14:48:12+08:00",
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261204003082-260405"
     },
     {
       "id": "news-2064",
@@ -29250,6 +29399,46 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2078",
+      "media": "Taoyuan e-News / 桃園電子報",
+      "title": "美光3度調解未達協議 桃園工會捍衛勞工基本權益",
+      "url": "https://tyenews.com/2026-12-1437651/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2079",
+      "media": "LINE TODAY mirror of 桃園電子報",
+      "title": "美光3度調解未達協議 桃園工會捍衛勞工基本權益",
+      "url": "https://ripple.yam.com/Article/20261204279323",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-04T19:20:00+08:00",
+      "last_checked_at": "2026-12-04T19:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437651/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2048",
