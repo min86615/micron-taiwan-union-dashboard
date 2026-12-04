@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T05:29:41.824303+08:00",
-    "record_count": 1699,
+    "generated_at": "2026-12-05T07:24:43.027499+08:00",
+    "record_count": 1702,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -114,6 +114,24 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.mirrormedia.mg/story/20261204-180fin-172157"
+    },
+    {
+      "id": "news-2128",
+      "media": "Yahoo News mirror of Mirror Daily (鏡報)",
+      "title": "美光勞資協商三度破局！工會將赴桃市府無前期絕食 最新進度一次看",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E4%B8%89%E5%BA%A6%E7%A0%B4%E5%B1%80-%E5%B7%A5%E6%9C%83%E5%B0%87%E8%B5%B4%E6%A1%83%E5%B8%82%E5%BA%9C%E7%84%A1%E5%89%8D%E6%9C%9F%E7%B5%95%E9%A3%9F-%E6%9C%80%E6%96%B0%E9%80%B2%E5%BA%A6-%E6%AC%A1%E7%9C%8B-115500730.html",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T19:55:00+08:00",
+      "display_at": "2026-12-04T19:55:00+08:00",
+      "listed_at": "2026-12-05T07:20:00+08:00",
+      "last_checked_at": "2026-12-05T07:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "syndication mirror",
+      "duplicate_of": "https://mirrordaily.news/story/102101"
     },
     {
       "id": "news-2106",
@@ -633,6 +651,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2129",
+      "media": "Liberty Times (LTN) Taoyuan section path",
+      "title": "美光工會預告絕食 桃市府籲重視健康安全",
+      "url": "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5663460",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T07:20:00+08:00",
+      "last_checked_at": "2026-12-05T07:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/breakingnews/5663460",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2123",
       "media": "自由財經 (AMP mirror)",
       "title": "美光桃園工會調解破局 7日起桃市府前無限期絕食",
@@ -1108,6 +1145,24 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2126",
+      "media": "TSS-TV (The Telebroadcasting Shin-Hiroshima)",
+      "title": "【速報】マイクロン広島工場「薬物がかかった」男女２人が病院に搬送 有毒なフッ化水素酸 広島・東広島市",
+      "url": "https://tss-tv.co.jp/tssnews/000037067.html",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-02T11:31:00+09:00",
+      "display_at": "2026-12-02T11:31:00+09:00",
+      "listed_at": "2026-12-05T07:20:00+08:00",
+      "last_checked_at": "2026-12-05T07:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "broadcaster",
       "duplicate_of": null
     },
     {
