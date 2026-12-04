@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T03:23:57.651849+08:00",
-    "record_count": 1690,
+    "generated_at": "2026-12-05T05:29:41.824303+08:00",
+    "record_count": 1699,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2113",
+      "media": "United Daily News / 聯合報",
+      "title": "美光桃園廠 勞資協商3度無果",
+      "url": "https://udn.com/news/story/7324/9921281",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "display_at": "2026-12-05T12:00:00+08:00",
+      "listed_at": "2026-12-05T05:21:00+08:00",
+      "last_checked_at": "2026-12-05T05:21:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2099",
       "media": "鏈新聞 ABMedia",
@@ -237,6 +256,24 @@
       "display_at": "2026-12-04T17:58:19+08:00",
       "listed_at": "2026-12-04T23:20:00+08:00",
       "last_checked_at": "2026-12-04T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2114",
+      "media": "United Daily News / 聯合報",
+      "title": "美光重申獎酬方案與長期留才承諾 持續與桃園工會對話",
+      "url": "https://udn.com/news/story/7314/9920795",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T17:38:00+08:00",
+      "display_at": "2026-12-04T17:38:00+08:00",
+      "listed_at": "2026-12-05T05:21:00+08:00",
+      "last_checked_at": "2026-12-05T05:21:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -594,6 +631,64 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2123",
+      "media": "自由財經 (AMP mirror)",
+      "title": "美光桃園工會調解破局 7日起桃市府前無限期絕食",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5663155",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T05:23:00+08:00",
+      "last_checked_at": "2026-12-05T05:23:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5663155",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2124",
+      "media": "工商時報 / 時報資訊",
+      "title": "《科技》美光、桃園工會協商未果 盼工會7日前回覆獎酬方案",
+      "url": "https://ctee.com.tw/news/20261204701493-430503",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T05:23:00+08:00",
+      "last_checked_at": "2026-12-05T05:23:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261204003322-260410",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2122",
+      "media": "TechNews 科技新報 (finance section)",
+      "title": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
+      "url": "https://finance.technews.tw/2026-12-04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T05:23:00+08:00",
+      "last_checked_at": "2026-12-05T05:23:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.technews.tw/2026-12-04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2093",
@@ -1614,6 +1709,24 @@
       "source_type": "aggregator",
       "duplicate_of": "https://www.nikkei.com/article/DGXZQOUB1637F0W6A111C2000000/",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2115",
+      "media": "United Daily News / 聯合報",
+      "title": "美光勞資爭議12月再開會溝通 張善政曝高層訊息：這是最好答案",
+      "url": "https://udn.com/news/story/124652/9905868",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T22:25:33+08:00",
+      "display_at": "2026-11-27T22:25:33+08:00",
+      "listed_at": "2026-12-05T05:21:00+08:00",
+      "last_checked_at": "2026-12-05T05:21:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-1828",
@@ -5245,6 +5358,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2116",
+      "media": "Tseng Law (Taiwan Law in the News)",
+      "title": "Micron's union application and Taiwan's corporate-group rules",
+      "url": "https://tseng-law.com/en/columns/issues/taiwan-micron-group-enterprise-union-registration",
+      "published_date": "2026-11-16",
+      "published_at": null,
+      "display_at": "2026-11-16T12:00:00+08:00",
+      "listed_at": "2026-12-05T05:21:00+08:00",
+      "last_checked_at": "2026-12-05T05:21:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1698",
@@ -27299,6 +27431,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2125",
+      "media": "鉅亨網 (mobile mirror)",
+      "title": "美光首輪勞資調解無共識 數周內將公布更多獎勵細節",
+      "url": "https://gfemobile.cnyes.com/news/id/6597661",
+      "published_date": "2026-09-04",
+      "published_at": null,
+      "display_at": "2026-09-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T05:23:00+08:00",
+      "last_checked_at": "2026-12-05T05:23:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6597661",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2059",
       "media": "玉山證券（轉錄鉅亨網新聞中心）",
       "title": "美光首輪勞資調解無共識 數周內將公布更多獎勵細節",
@@ -29807,6 +29959,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2112",
+      "media": "TYENews 大紀元時報台灣",
+      "title": "美光3度調解未達協議 桃園工會捍衛勞工基本權益",
+      "url": "https://tyenews.com/2026/12/1437651",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-05T05:20:00+08:00",
+      "last_checked_at": "2026-12-05T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2078",
