@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T01:44:03.802880+08:00",
-    "record_count": 1685,
+    "generated_at": "2026-12-05T03:23:57.651849+08:00",
+    "record_count": 1690,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -61,6 +61,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2105",
+      "media": "工商時報 (Commercial Times)",
+      "title": "美光工會串聯卡關擬絕食！桃市勞動局駁拖延：籲以健康為重",
+      "url": "https://www.ctee.com.tw/news/20261204701796-431401",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T20:35:00+08:00",
+      "display_at": "2026-12-04T20:35:00+08:00",
+      "listed_at": "2026-12-05T03:20:00+08:00",
+      "last_checked_at": "2026-12-05T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2102",
       "media": "三立新聞網 (SETN)",
       "title": "美光與桃園工會協調未果 工會下週一發動絕食抗議",
@@ -77,6 +95,42 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.mirrormedia.mg/story/20261204-180fin-172157"
+    },
+    {
+      "id": "news-2106",
+      "media": "鏡報 feed copy on Mirror Media",
+      "title": "美光勞資協商三度破局！工會將赴桃市府無前期絕食 最新進度一次看",
+      "url": "https://mirrormedia.mg/external/mirrordaily_102101",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T19:55:00+08:00",
+      "display_at": "2026-12-04T19:55:00+08:00",
+      "listed_at": "2026-12-05T03:20:00+08:00",
+      "last_checked_at": "2026-12-05T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrordaily.news/story/102101"
+    },
+    {
+      "id": "news-2107",
+      "media": "摩天 news feed copy (Mirror Daily syndication)",
+      "title": "美光勞資協商三度破局！工會將赴桃市府無前期絕食 最新進度一次看",
+      "url": "https://mnews.tw/external/mirrordaily102101",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T19:55:00+08:00",
+      "display_at": "2026-12-04T19:55:00+08:00",
+      "listed_at": "2026-12-05T03:20:00+08:00",
+      "last_checked_at": "2026-12-05T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrordaily.news/story/102101"
     },
     {
       "id": "news-2092",
@@ -300,6 +354,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2108",
+      "media": "聯合報 (UDN)",
+      "title": "美光勞資爭議延燒 桃園工會揚言絕食 桃市府：依法審查無黑箱",
+      "url": "https://money.udn.com/money/story/7307/9920611",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:26:53+08:00",
+      "display_at": "2026-12-04T16:26:53+08:00",
+      "listed_at": "2026-12-05T03:20:00+08:00",
+      "last_checked_at": "2026-12-05T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9920611"
     },
     {
       "id": "news-2074",
@@ -16049,6 +16121,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.freemalaysiatoday.com/category/business/2026/10/22/handful-of-micron-workers-strike-in-taiwan"
+    },
+    {
+      "id": "news-2111",
+      "media": "NOWnews (AMP copy)",
+      "title": "協商無果！台灣美光桃園工會10/22罷工24小時",
+      "url": "https://nownews.com/amp/news/6885479",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T09:15:49+08:00",
+      "display_at": "2026-10-22T09:15:49+08:00",
+      "listed_at": "2026-12-05T03:20:00+08:00",
+      "last_checked_at": "2026-12-05T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.nownews.com/news/6885479"
     },
     {
       "id": "news-1033",
