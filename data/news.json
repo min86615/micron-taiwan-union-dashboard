@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T11:25:31.974068+08:00",
-    "record_count": 1647,
+    "generated_at": "2026-12-04T13:25:32.500714+08:00",
+    "record_count": 1649,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -61,6 +61,25 @@
       "status": "syndicated",
       "source_type": "distribution copy",
       "duplicate_of": "https://www.mnews.tw/story/mm-20261126-236pol-104419"
+    },
+    {
+      "id": "news-2058",
+      "media": "自由時報財富自由 (stock.ltn.com.tw)",
+      "title": "控公司主管施壓 美光桃園工會呼籲回歸勞動三法保障",
+      "url": "https://stock.ltn.com.tw/article/tcryjvgczh2b",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-04T13:12:00+08:00",
+      "last_checked_at": "2026-12-04T13:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5661828",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2047",
@@ -26552,6 +26571,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2059",
+      "media": "玉山證券（轉錄鉅亨網新聞中心）",
+      "title": "美光首輪勞資調解無共識 數周內將公布更多獎勵細節",
+      "url": "https://www.esunsec.com.tw/market/news?id=6597661",
+      "published_date": "2026-09-04",
+      "published_at": null,
+      "display_at": "2026-09-04T12:00:00+08:00",
+      "listed_at": "2026-12-04T13:25:00+08:00",
+      "last_checked_at": "2026-12-04T13:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6597661",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1985",
