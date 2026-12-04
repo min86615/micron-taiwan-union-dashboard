@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-04T05:25:49.925992+08:00",
-    "record_count": 1642,
+    "generated_at": "2026-12-04T11:25:31.974068+08:00",
+    "record_count": 1647,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -61,6 +61,25 @@
       "status": "syndicated",
       "source_type": "distribution copy",
       "duplicate_of": "https://www.mnews.tw/story/mm-20261126-236pol-104419"
+    },
+    {
+      "id": "news-2047",
+      "media": "TaiSounds/太報",
+      "title": "協商前又出招！桃園工會譴責美光施壓員工簽個別協議 破壞勞動三權",
+      "url": "https://taisounds.com/news/content/76/313290",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-04T07:12:00+08:00",
+      "last_checked_at": "2026-12-04T07:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2036",
@@ -137,6 +156,24 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2050",
+      "media": "Yahoo!ニュース distribution copy of RCC (中国放送)",
+      "title": "「骨溶かし強烈な痛みが…」半導体工場で従業員に薬品かかる事故 毒物\"フッ化水素酸\"か 専門家に聞く「半導体製造での必須性」と「人体への影響」 広島",
+      "url": "https://news.yahoo.co.jp/articles/de2c2f3598eb54009378279e333c2f7f75935146",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-02T19:08:00+09:00",
+      "display_at": "2026-12-02T19:08:00+09:00",
+      "listed_at": "2026-12-04T07:11:00+08:00",
+      "last_checked_at": "2026-12-04T07:11:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://newsdig.tbs.co.jp/articles/-/3129907"
     },
     {
       "id": "news-2033",
@@ -252,6 +289,24 @@
       "source_type": "media",
       "duplicate_of": "https://www.cw.com.tw/article/5143923",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2049",
+      "media": "Nippon News24 (NTV)",
+      "title": "マイクロンメモリジャパンの工場 薬品浴び20代男女がケガ 広島県東広島市",
+      "url": "https://news.ntv.co.jp/n/htv/category/society/hte80602ee01374ebb943398c8ea31b1c4",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-02T11:36:00+09:00",
+      "display_at": "2026-12-02T11:36:00+09:00",
+      "listed_at": "2026-12-04T07:11:00+08:00",
+      "last_checked_at": "2026-12-04T07:11:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-1914",
@@ -16093,6 +16148,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2051",
+      "media": "鉅亨網 (embed variant copy)",
+      "title": "勞資爭議現曙光！台灣美光與台中工會簽署協議 撤回10/22調解程序",
+      "url": "https://news.cnyes.com/news/id/6634988?embed=1",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-04T07:12:00+08:00",
+      "last_checked_at": "2026-12-04T07:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6634988",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1897",
       "media": "LINE TODAY (TaiSounds 太報 feed)",
       "title": "美光勞資協商有進展！台中工會達共識、撤回調解 桃園工會議題續談",
@@ -28967,6 +29042,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2048",
+      "media": "EBC News/東森新聞",
+      "title": "美光薪酬制度大改！輪班津貼調高 獎金最高「可達500%」",
+      "url": "https://news.ebc.net.tw/news/living/577094",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-04T07:06:00+08:00",
+      "last_checked_at": "2026-12-04T07:06:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2039",
