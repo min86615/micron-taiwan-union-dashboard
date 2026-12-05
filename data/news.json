@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T23:28:40.962686+08:00",
-    "record_count": 1728,
+    "generated_at": "2026-12-06T01:40:10.119463+08:00",
+    "record_count": 1731,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2174",
+      "media": "三立新聞網 SETN (republication of 鏡週刊 article)",
+      "title": "美光勞資爭議／抗議升級！美光工會12/7無限期絕食",
+      "url": "https://www.setn.com/news/1950197",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T23:04:00+08:00",
+      "display_at": "2026-12-05T23:04:00+08:00",
+      "listed_at": "2026-12-06T01:22:00+08:00",
+      "last_checked_at": "2026-12-06T01:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
+    },
     {
       "id": "news-2157",
       "media": "工商時報 (CTEE)",
@@ -23,6 +41,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2173",
+      "media": "鏡週刊 Mirror Media",
+      "title": "美光勞資爭議／抗議升級！美光工會12/7無限期絕食",
+      "url": "https://www.mirrormedia.mg/story/20261205-236pol-194620",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "display_at": "2026-12-05T12:00:00+08:00",
+      "listed_at": "2026-12-06T01:22:00+08:00",
+      "last_checked_at": "2026-12-06T01:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2160",
@@ -675,6 +712,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2175",
+      "media": "自由時報／自由報系 stock 版面 (same main text as breaking-news master)",
+      "title": "美光與桃園工會調解再破局",
+      "url": "https://stock.ltn.com.tw/article/1kn2jqzrg6f2",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-04T15:52:35+08:00",
+      "listed_at": "2026-12-06T01:22:00+08:00",
+      "last_checked_at": "2026-12-06T01:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5663094",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2063",
