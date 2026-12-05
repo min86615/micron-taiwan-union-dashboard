@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T21:19:08.541379+08:00",
-    "record_count": 1727,
+    "generated_at": "2026-12-05T23:28:40.962686+08:00",
+    "record_count": 1728,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -686,6 +686,24 @@
       "display_at": "2026-12-04T15:52:35+08:00",
       "listed_at": "2026-12-04T17:15:00+08:00",
       "last_checked_at": "2026-12-04T17:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2168",
+      "media": "TechNews 科技新報",
+      "title": "美光與桃園工會最新協商未達共識，提出新獎酬方案盼下週一前回覆",
+      "url": "https://finance.technews.tw/2026/12/04/micron-and-taoyuan-union-fail-to-reach-consensus-in-latest-negotiations",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T15:50:00+08:00",
+      "display_at": "2026-12-04T15:50:00+08:00",
+      "listed_at": "2026-12-05T23:12:00+08:00",
+      "last_checked_at": "2026-12-05T23:12:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
