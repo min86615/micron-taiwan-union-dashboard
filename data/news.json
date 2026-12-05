@@ -1,10 +1,67 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T13:38:25.052337+08:00",
-    "record_count": 1712,
+    "generated_at": "2026-12-05T15:21:21.298843+08:00",
+    "record_count": 1718,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2148",
+      "media": "聯合新聞網 (UDN) - repost of 桃園電子報",
+      "title": "美光新工會成立卡關醞釀絕食抗議！桃園勞動局曝尚未核准原因",
+      "url": "https://udn.com/news/story/7240/9921882",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "display_at": "2026-12-05T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437838/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2147",
+      "media": "桃園電子報 (Tyenews)",
+      "title": "美光新工會成立卡關醞釀絕食抗議！桃園勞動局曝尚未核准原因",
+      "url": "https://tyenews.com/2026/12/1437838/",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "display_at": "2026-12-05T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2149",
+      "media": "Yahoo 新聞 mirror of 桃園電子報",
+      "title": "美光新工會成立卡關醞釀絕食抗議！桃園勞動局曝尚未核准原因",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E6%96%B0%E5%B7%A5%E6%9C%83%E6%88%90%E7%AB%8B%E5%8D%A1%E9%97%9C%E9%86%9E%E9%87%80%E7%B5%95%E9%A3%9F%E6%8A%97%E8%AD%B0-%E6%A1%83%E5%9C%92%E5%8B%9E%E5%8B%95%E5%B1%80%E6%9B%9D%E5%B0%9A%E6%9C%AA%E6%A0%B8%E5%87%86%E5%8E%9F%E5%9B%A0-034422585.html",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "display_at": "2026-12-05T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437838/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2113",
       "media": "United Daily News / 聯合報",
@@ -726,6 +783,64 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2153",
+      "media": "風傳媒 Storm Media",
+      "title": "美光調解又破局！桃園工會不滿桃市府「卡住新工會成立」 下周起無限期絕食抗議",
+      "url": "https://www.storm.mg/article/11187990",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2151",
+      "media": "記者新聞網 newsdaily.tw (repost of 桃園電子報)",
+      "title": "美光新工會等不到成立證書 幹部將無限期絕食",
+      "url": "https://newsdaily.tw/news/kxpysn2qv9n",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437660/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2152",
+      "media": "蕃新聞 n.yam.com (repost of 桃園電子報)",
+      "title": "美光新工會等不到成立證書 幹部將無限期絕食",
+      "url": "https://n.yam.com/Article/20261204745346",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437660/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2133",
