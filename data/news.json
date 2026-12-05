@@ -1,10 +1,48 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T17:20:23.274219+08:00",
-    "record_count": 1720,
+    "generated_at": "2026-12-05T19:28:55.834529+08:00",
+    "record_count": 1726,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2157",
+      "media": "工商時報 (CTEE)",
+      "title": "美光桃園調解第8度破局 公司方案內容一次看：季度分紅、退休金提撥10％",
+      "url": "https://www.ctee.com.tw/news/20261205700493-431202",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T13:03:00+08:00",
+      "display_at": "2026-12-05T13:03:00+08:00",
+      "listed_at": "2026-12-05T19:25:00+08:00",
+      "last_checked_at": "2026-12-05T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2160",
+      "media": "Yahoo (n.yam mirror copy of 桃園電子報 master)",
+      "title": "美光新工會成立卡關醞釀絕食抗議！桃園勞動局曝尚未核准原因",
+      "url": "https://n.yam.com/Article/20261205848461",
+      "published_date": "2026-12-05",
+      "published_at": null,
+      "display_at": "2026-12-05T12:00:00+08:00",
+      "listed_at": "2026-12-05T19:25:00+08:00",
+      "last_checked_at": "2026-12-05T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (syndicated mirror copy of media master)",
+      "duplicate_of": "https://tyenews.com/2026/12/1437838/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2148",
       "media": "聯合新聞網 (UDN) - repost of 桃園電子報",
@@ -783,6 +821,83 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2159",
+      "media": "摩天 news feed (Mirror Media mirror copy)",
+      "title": "美光與桃園工會協調未果 工會下週一發動絕食抗議",
+      "url": "https://mnews.tw/story/mm-20261204-180fin-172157",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T19:25:00+08:00",
+      "last_checked_at": "2026-12-05T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (syndicated mirror copy of media master)",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261204-180fin-172157",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2158",
+      "media": "工商時報 (CTEE) - China Times family cross-post",
+      "title": "美光工會串聯卡關擬絕食！桃市勞動局駁拖延：籲以健康為重",
+      "url": "https://www.ctee.com.tw/news/20261204701796-431202",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T19:25:00+08:00",
+      "last_checked_at": "2026-12-05T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.ctee.com.tw/news/20261204701796-431401",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2162",
+      "media": "Yahoo News mirror copy of 桃園電子報 master",
+      "title": "美光3度調解未達協議 桃園工會捍衛勞工基本權益",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%893%E5%BA%A6%E8%AA%BF%E8%A7%A3%E6%9C%AA%E9%81%94%E5%8D%94%E8%AD%B0-%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E6%8D%8D%E8%A1%9B%E5%8B%9E%E5%B7%A5%E5%9F%BA%E6%9C%AC%E6%AC%8A%E7%9B%8A-093841578.html",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T19:25:00+08:00",
+      "last_checked_at": "2026-12-05T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (syndicated mirror copy of media master)",
+      "duplicate_of": "https://tyenews.com/2026/12/1437651",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2161",
+      "media": "LINE TODAY (aggregator copy of 鏡報 Mirror Daily)",
+      "title": "美光勞資協商三度破局！工會將赴桃市府無前期絕食 最新進度一次看",
+      "url": "https://today.line.me/tw/v3/article/Zaj78kj",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T19:25:00+08:00",
+      "last_checked_at": "2026-12-05T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (syndicated copy of media master)",
+      "duplicate_of": "https://mirrordaily.news/story/102101",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2155",
