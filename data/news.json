@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T15:21:21.298843+08:00",
-    "record_count": 1718,
+    "generated_at": "2026-12-05T17:20:23.274219+08:00",
+    "record_count": 1720,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -783,6 +783,45 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2155",
+      "media": "自由時報（紙本版面頁）",
+      "title": "美光與桃園工會調解再破局",
+      "url": "https://ec.ltn.com.tw/article/paper/1781058",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T17:06:00+08:00",
+      "last_checked_at": "2026-12-05T17:06:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (paper edition page)",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5663094",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2154",
+      "media": "LINE TODAY (aggregator copy of 太報 TaiSounds)",
+      "title": "桃市遲未核發「美光關係企業工會」成立證書 工會代表下週啟動無限期絕食 | 太報 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/peMmQ5a",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T17:05:00+08:00",
+      "last_checked_at": "2026-12-05T17:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (syndicated copy of media master)",
+      "duplicate_of": "https://taisounds.com/news/content/76/313497",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2153",
