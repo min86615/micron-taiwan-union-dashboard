@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T05:19:38.364088+08:00",
-    "record_count": 1735,
+    "generated_at": "2026-12-06T07:29:12.678292+08:00",
+    "record_count": 1741,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -21,6 +21,24 @@
       ],
       "status": "syndicated",
       "source_type": "media",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
+    },
+    {
+      "id": "news-2183",
+      "media": "鏡報 mnews.tw (Mirror Media group mirror)",
+      "title": "美光勞資爭議／抗議升級！美光工會12/7無限期絕食（鏡報 mirror copy of Mirror Media master）",
+      "url": "https://mnews.tw/story/mm-20261205-236pol-194620",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T20:20:00+08:00",
+      "display_at": "2026-12-05T20:20:00+08:00",
+      "listed_at": "2026-12-06T07:30:00+08:00",
+      "last_checked_at": "2026-12-06T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator mirror (same-group mirror of media master)",
       "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
     },
     {
@@ -932,6 +950,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2185",
+      "media": "經濟日報 UDN money 頻道視圖",
+      "title": "美光桃園廠勞資爭議延燒 美光首曝新獎酬方案細節（money-channel view of UDN master）",
+      "url": "https://money.udn.com/money/story/5612/9920708",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-06T07:30:00+08:00",
+      "last_checked_at": "2026-12-06T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "same-outlet duplicate URL of media master",
+      "duplicate_of": "https://udn.com/news/story/7240/9920708",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2184",
+      "media": "經濟日報 UDN AMP view",
+      "title": "美光桃園廠勞資爭議持續 工會幹部預告下周絕食抗議（AMP view of UDN master）",
+      "url": "https://money.udn.com/money/amp/story/5612/9920490",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-06T07:30:00+08:00",
+      "last_checked_at": "2026-12-06T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator/AMP duplicate of media master",
+      "duplicate_of": "https://udn.com/news/story/7240/9920490",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2164",
@@ -7763,6 +7819,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2186",
+      "media": "自由財經 LTN print view",
+      "title": "美光桃園工會退出勞資協商 桃市府籲透過務實、理性對話進行協商（print view）",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5638612/print",
+      "published_date": "2026-11-12",
+      "published_at": null,
+      "display_at": "2026-11-12T12:00:00+08:00",
+      "listed_at": "2026-12-06T07:30:00+08:00",
+      "last_checked_at": "2026-12-06T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "same-outlet duplicate URL of media master",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5638612",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2017",
       "media": "Yahoo Finance Singapore / AFP",
       "title": "Taiwan union ends bonus talks with Micron after 'defeat'",
@@ -9641,6 +9716,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2187",
+      "media": "鉅亨網 cnyes desktop mirror",
+      "title": "美光傳因勞資爭議喊卡45億美元桃園擴廠計畫 勞動部今上火線協調（desktop mirror）",
+      "url": "https://gfe-desktop.cnyes.com/news/id/6649665",
+      "published_date": "2026-11-06",
+      "published_at": null,
+      "display_at": "2026-11-06T12:00:00+08:00",
+      "listed_at": "2026-12-06T07:30:00+08:00",
+      "last_checked_at": "2026-12-06T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "same-outlet duplicate URL of media master",
+      "duplicate_of": "https://m.cnyes.com/news/id/6649665",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1512",
@@ -24453,6 +24547,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2188",
+      "media": "鉅亨網 cnyes mobile mirror",
+      "title": "美光勞資談判觸及三議題 10/22再舉行第二次會議（mobile mirror）",
+      "url": "https://gfemobile.cnyes.com/news/id/6610827",
+      "published_date": "2026-09-19",
+      "published_at": null,
+      "display_at": "2026-09-19T12:00:00+08:00",
+      "listed_at": "2026-12-06T07:30:00+08:00",
+      "last_checked_at": "2026-12-06T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "same-outlet duplicate URL of media master",
+      "duplicate_of": "https://news.cnyes.com/news/id/6610827",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1123",
