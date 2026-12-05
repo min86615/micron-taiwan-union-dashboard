@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T01:40:10.119463+08:00",
-    "record_count": 1731,
+    "generated_at": "2026-12-06T03:35:31.652501+08:00",
+    "record_count": 1734,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -638,6 +638,24 @@
       "duplicate_of": "https://udn.com/news/story/7240/9920611"
     },
     {
+      "id": "news-2178",
+      "media": "聯合報 (UDN)",
+      "title": "美光勞資爭議延燒！桃園工會揚言絕食 桃市府：依法審查無黑箱",
+      "url": "https://udn.com/news/story/7241/9920611",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:26:51+08:00",
+      "display_at": "2026-12-04T16:26:51+08:00",
+      "listed_at": "2026-12-06T03:15:00+08:00",
+      "last_checked_at": "2026-12-06T03:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9920611"
+    },
+    {
       "id": "news-2074",
       "media": "United Daily News / 聯合報",
       "title": "美光勞資爭議延燒！桃園工會揚言絕食 桃市府：依法審查無黑箱",
@@ -1088,6 +1106,44 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://tyenews.com/2026-12-1437660/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2150",
+      "media": "生活網 life.tw (repost of 桃園電子報)",
+      "title": "美光新工會登記案 桃市府3度發函積極釐清法律疑義",
+      "url": "https://life.tw/article/美光新工會登記案-桃市府3度發函積極釐清法律疑義-3249163",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T15:21:13+08:00",
+      "last_checked_at": "2026-12-05T15:21:13+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437672/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-2142",
+      "media": "Taoyuan e-News (桃園電子報)",
+      "title": "美光新工會登記案 桃市府3度發函積極釐清法律疑義",
+      "url": "https://tyenews.com/2026-12-1437672/",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-05T11:21:00+08:00",
+      "last_checked_at": "2026-12-05T11:21:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
