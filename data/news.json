@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-05T09:13:16.247898+08:00",
-    "record_count": 1704,
+    "generated_at": "2026-12-05T13:24:15.706332+08:00",
+    "record_count": 1710,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -245,6 +245,46 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2137",
+      "media": "Storm Media Group syndication page",
+      "title": "美光罷工》調解仍膠著　工會下週絕食討證書",
+      "url": "https://www.stormmediagroup.com/story/f19c49650c273c318f1d3609d3b601ae",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:13:03+08:00",
+      "display_at": "2026-12-04T18:13:03+08:00",
+      "listed_at": "2026-12-05T11:16:00+08:00",
+      "last_checked_at": "2026-12-05T11:16:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (syndication page)",
+      "duplicate_of": "https://storm.mg/article/11187881"
+    },
+    {
+      "id": "news-2138",
+      "media": "Events in Focus (Storm Media republication)",
+      "title": "美光罷工》調解仍膠著　工會下週絕食討證書",
+      "url": "https://eventsinfocus.org/news/7148599",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:13:03+08:00",
+      "display_at": "2026-12-04T18:13:03+08:00",
+      "listed_at": "2026-12-05T11:16:00+08:00",
+      "last_checked_at": "2026-12-05T11:16:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (republication page)",
+      "duplicate_of": "https://storm.mg/article/11187881"
+    },
+    {
       "id": "news-2082",
       "media": "Storm Media 風傳媒",
       "title": "美光桃園第三次勞資調解又破局！盼工會12月7日前回覆獎酬方案，首季利潤獎金待確認",
@@ -409,6 +449,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2139",
+      "media": "Economic Daily / UDN (CNA wire republication)",
+      "title": "美光與桃園工會調解仍未能達成協議　盼工會12/7前回覆獎酬方案",
+      "url": "https://money.udn.com/money/story/5612/9920625",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:31:42+08:00",
+      "display_at": "2026-12-04T16:31:42+08:00",
+      "listed_at": "2026-12-05T11:17:00+08:00",
+      "last_checked_at": "2026-12-05T11:17:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (wire republication)",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612040181.aspx"
     },
     {
       "id": "news-2134",
@@ -1689,6 +1748,25 @@
       "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
+      "id": "news-2144",
+      "media": "World Journal News (世界新聞網)",
+      "title": "美光傳暫停投資台灣、關閉桃園廠 3000員工恐資遣",
+      "url": "https://www.worldjournal.com/wj/story/121220/9905759",
+      "published_date": "2026-11-28",
+      "published_at": null,
+      "display_at": "2026-11-28T12:00:00+08:00",
+      "listed_at": "2026-12-05T13:20:00+08:00",
+      "last_checked_at": "2026-12-05T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1855",
       "media": "RootData (mirror of Nikkei interview)",
       "title": "Micron Japan Head: The supply and demand for DRAM will further tighten in 2027-2028, and customers can currently only obtain about half of their demand",
@@ -2847,6 +2925,25 @@
       "status": "syndicated",
       "source_type": "newspaper",
       "duplicate_of": "https://money.udn.com/money/story/5612/9903337"
+    },
+    {
+      "id": "news-2141",
+      "media": "Liberty Times (LTN)",
+      "title": "協商無成果 台灣美光桃園工會：10/22罷工24小時",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5654048",
+      "published_date": "2026-11-26",
+      "published_at": "2026-11-26T12:30:00+08:00",
+      "display_at": "2026-11-26T12:30:00+08:00",
+      "listed_at": "2026-12-05T11:20:00+08:00",
+      "last_checked_at": "2026-12-05T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5654048"
     },
     {
       "id": "news-1979",
@@ -30051,6 +30148,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2136",
+      "media": "TVBS News",
+      "title": "勞資協商再度無果！美光盼桃園工會12/7前回覆獎酬方案 推進首季獎金發放",
+      "url": "https://news.tvbs.com.tw/life/4060810",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-05T11:15:00+08:00",
+      "last_checked_at": "2026-12-05T11:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2112",
