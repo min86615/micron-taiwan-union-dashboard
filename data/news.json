@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T03:35:31.652501+08:00",
-    "record_count": 1734,
+    "generated_at": "2026-12-06T05:19:38.364088+08:00",
+    "record_count": 1735,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -41,6 +41,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2181",
+      "media": "Yahoo!新聞（鏡週刊 Mirror Media 轉載，頁面標示 Source: 鏡週刊Mirror Media）",
+      "title": "美光勞資爭議／抗議升級！美光工會12/7無限期絕食",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0-%E6%8A%97%E8%AD%B0%E5%8D%87%E7%B4%9A-%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%8312-7%E7%84%A1%E9%99%90%E6%9C%9F%E7%B5%95%E9%A3%9F-120800363.html",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T12:08:00+00:00",
+      "display_at": "2026-12-05T12:08:00+00:00",
+      "listed_at": "2026-12-06T05:20:00+08:00",
+      "last_checked_at": "2026-12-06T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (syndicated copy)",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
     },
     {
       "id": "news-2173",
