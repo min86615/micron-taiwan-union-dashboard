@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T15:28:00.065387+08:00",
-    "record_count": 1758,
+    "generated_at": "2026-12-06T15:29:34.624575+08:00",
+    "record_count": 1757,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -43,24 +43,6 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2213",
-      "media": "Yahoo（鏡新聞 mirror）",
-      "title": "美光工會明起絕食 桃市府稱「三度函請相關部會」卻不說是哪個部會 中央至今未回覆",
-      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%BD%B7%E5%B7%A5%E6%A1%88%E5%A3%93%E5%80%92%E6%80%A7%E9%80%9A%E9%81%8E-%E5%8F%96%E5%BE%97%E7%BD%B7%E5%B7%A5%E6%AC%8A-124323270.html",
-      "published_date": "2026-12-06",
-      "published_at": "2026-12-06T10:31:00+08:00",
-      "display_at": "2026-12-06T10:31:00+08:00",
-      "listed_at": "2026-12-06T15:20:00+08:00",
-      "last_checked_at": "2026-12-06T15:20:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator mirror (body read)",
-      "duplicate_of": "https://n.yam.com/Article/20261206308258"
-    },
-    {
       "id": "news-2174",
       "media": "三立新聞網 SETN (republication of 鏡週刊 article)",
       "title": "美光勞資爭議／抗議升級！美光工會12/7無限期絕食",
@@ -97,7 +79,7 @@
       "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
     },
     {
-      "id": "news-2216",
+      "id": "news-2215",
       "media": "經濟日報（UDN）",
       "title": "美光新制度爭議未歇 加班、季度獎金、薪資數字5大疑問一次看",
       "url": "https://money.udn.com/money/story/5612/9921869",
@@ -1083,7 +1065,7 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2215",
+      "id": "news-2214",
       "media": "三立 iNEWS（mirror path）",
       "title": "美光桃園勞資調解未果！美光端出「8+2年」承諾 盼12/7前獲工會回應",
       "url": "https://inews.setn.com/news/1949591",
@@ -1103,7 +1085,7 @@
       "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
-      "id": "news-2214",
+      "id": "news-2213",
       "media": "Yahoo（中時 mirror）",
       "title": "工會提前離席未達成協議 美光祭出總薪酬最高6百萬獎酬方案",
       "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E8%AA%BF%E8%A7%A3%E7%A0%B4%E5%B1%80%E5%B7%A5%E6%9C%83%E6%8F%90%E5%89%8D%E9%9B%A2%E5%B8%AD-%E7%A5%AD%E5%87%BA%E7%B8%BD%E8%96%AA%E9%85%AC%E6%9C%80%E9%AB%98600%E8%90%AC%E7%8D%8E%E9%85%AC%E6%96%B9%E6%A1%88-081137138.html",
@@ -22165,7 +22147,7 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2217",
+      "id": "news-2216",
       "media": "LINE TODAY（Reuters AI-translated copy）",
       "title": "美光科技台灣工會獲准罷工",
       "url": "https://today.line.me/tw/v3/article/ZapYP0Q",
