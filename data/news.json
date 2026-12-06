@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T11:21:05.399209+08:00",
-    "record_count": 1748,
+    "generated_at": "2026-12-06T13:36:45.074758+08:00",
+    "record_count": 1752,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -7912,6 +7912,26 @@
       "status": "reported",
       "source_type": "original_reporter",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2207",
+      "media": "AFP Deutsch (German-language copy of AFP wire)",
+      "title": "Taiwan union ends bonus talks with Micron after 'defeat'",
+      "url": "https://www.afp.com/de/node/3852567",
+      "published_date": "2026-11-12",
+      "published_at": null,
+      "display_at": "2026-11-12T12:00:00+08:00",
+      "listed_at": "2026-12-06T13:30:00+08:00",
+      "last_checked_at": "2026-12-06T13:30:00+08:00",
+      "language": "DE",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.afp.com/en/taiwan-union-ends-bonus-talks-micron-after-defeat",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2186",
@@ -24662,6 +24682,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2208",
+      "media": "FinanceFeeds JP (Japanese translation of own English article)",
+      "title": "マイクロン台中労組、本日調停入り、営業利益15%を要求",
+      "url": "https://financefeeds.com/ja/micron-taichung-union-mediation-strike-vote/",
+      "published_date": "2026-09-19",
+      "published_at": null,
+      "display_at": "2026-09-19T12:00:00+08:00",
+      "listed_at": "2026-12-06T13:30:00+08:00",
+      "last_checked_at": "2026-12-06T13:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://financefeeds.com/microns-taichung-union-went-into-mediation-today-demanding-15-of-operating-profit-with-a-strike-vote-behind-door-two/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2188",
       "media": "鉅亨網 cnyes mobile mirror",
       "title": "美光勞資談判觸及三議題 10/22再舉行第二次會議（mobile mirror）",
@@ -30775,6 +30815,25 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-2209",
+      "media": "Coolloud / 苦勞網 (社運公佈欄, union press release)",
+      "title": "【記者會】絕食四十小時，何時才能復職",
+      "url": "https://www.coolloud.org.tw/node/89742",
+      "published_date": "2017-11-29",
+      "published_at": null,
+      "display_at": "2017-11-29T12:00:00+08:00",
+      "listed_at": "2026-12-06T13:30:00+08:00",
+      "last_checked_at": "2026-12-06T13:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1370",
       "media": "Nikkei (日本経済新聞)",
       "title": "歩けばボーナス2万円　マイクロンメモリ、距離に応じ家電や金券",
@@ -30811,6 +30870,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2206",
+      "media": "BusinessKorea",
+      "title": "Micron Plans Quarterly Bonus System",
+      "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=279479",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-06T13:30:00+08:00",
+      "last_checked_at": "2026-12-06T13:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2205",
