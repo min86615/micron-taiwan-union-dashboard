@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T07:29:12.678292+08:00",
-    "record_count": 1741,
+    "generated_at": "2026-12-06T09:23:19.594630+08:00",
+    "record_count": 1743,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -1752,6 +1752,24 @@
       ],
       "status": "reported",
       "source_type": "broadcaster",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2195",
+      "media": "Yahoo! News Japan mirror (TSS-TV, The Telebroadcasting Shin-Hiroshima)",
+      "title": "JP Yahoo mirror of TSS-TV hiroshima feature (city-change feature; company president quote, no labor union content)",
+      "url": "https://news.yahoo.co.jp/articles/8a27f0db864026b41d3aaa98fd919d255f83bfb8",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-02T08:00:00+09:00",
+      "display_at": "2026-12-02T08:00:00+09:00",
+      "listed_at": "2026-12-06T09:15:00+08:00",
+      "last_checked_at": "2026-12-06T09:15:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
       "duplicate_of": null
     },
     {
@@ -14959,6 +14977,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2200",
+      "media": "Anue News cnyes variant",
+      "title": "cnyes anue variant of recorded master news-1959 (6636455); same text, no print-path",
+      "url": "https://anuenews.cnyes.com/news/id/6636455",
+      "published_date": "2026-10-23",
+      "published_at": "2026-10-23T02:15:06+00:00",
+      "display_at": "2026-10-23T02:15:06+00:00",
+      "listed_at": "2026-12-06T09:15:00+08:00",
+      "last_checked_at": "2026-12-06T09:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6636455"
     },
     {
       "id": "news-1933",
