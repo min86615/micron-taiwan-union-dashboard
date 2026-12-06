@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T09:23:19.594630+08:00",
-    "record_count": 1743,
+    "generated_at": "2026-12-06T11:21:05.399209+08:00",
+    "record_count": 1748,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2201",
+      "media": "遠見雜誌",
+      "title": "美光新獎酬制度卡關，員工權益會受影響？拆解加班、獎金與薪資五大疑問一次看",
+      "url": "https://www.gvm.com.tw/article/135141",
+      "published_date": "2026-12-06",
+      "published_at": null,
+      "display_at": "2026-12-06T12:00:00+08:00",
+      "listed_at": "2026-12-06T11:20:00+08:00",
+      "last_checked_at": "2026-12-06T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2174",
       "media": "三立新聞網 SETN (republication of 鏡週刊 article)",
@@ -473,6 +492,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2204",
+      "media": "UURL 財經新聞",
+      "title": "Micron Taoyuan Labor Mediation Fails! Awaiting Union Response on Compensation Plan by Dec 7",
+      "url": "https://news.uurl.ws/en/industry/micron-taoyuan-labor-mediation-update-744500001.html",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T18:13:00+08:00",
+      "display_at": "2026-12-04T18:13:00+08:00",
+      "listed_at": "2026-12-06T11:20:00+08:00",
+      "last_checked_at": "2026-12-06T11:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2089",
       "media": "桃園電子報 (Taoyuan e-News)",
       "title": "美光新工會等不到成立證書 幹部將無限期絕食",
@@ -564,6 +602,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2202",
+      "media": "ETtoday新聞雲",
+      "title": "美光重申獎酬承諾！工會12/7前回覆 3000人季獎金拚1月底入帳",
+      "url": "https://finance.ettoday.net/news/3283569",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:47:00+08:00",
+      "display_at": "2026-12-04T16:47:00+08:00",
+      "listed_at": "2026-12-06T11:20:00+08:00",
+      "last_checked_at": "2026-12-06T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2073",
       "media": "NewTalk / 新頭殼",
       "title": "不滿關係企業工會證書遲遲不發 7日起美光桃園工會理事長帶頭無限期絕食",
@@ -580,6 +637,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2203",
+      "media": "Yahoo新聞（轉載自由時報）",
+      "title": "美光桃園工會調解破局 7日起桃市府前無限期絕食（Yahoo mirror of LTN master）",
+      "url": "https://tw.mobi.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E8%AA%BF%E8%A7%A3%E7%A0%B4%E5%B1%80-7%E6%97%A5%E8%B5%B7%E6%A1%83%E5%B8%82%E5%BA%9C%E5%89%8D%E7%84%A1%E9%99%90%E6%9C%9F%E7%B5%95%E9%A3%9F-084242769.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-04T16:42:42+08:00",
+      "listed_at": "2026-12-06T11:20:00+08:00",
+      "last_checked_at": "2026-12-06T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_mirror",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5663155",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2072",
@@ -30734,6 +30811,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2205",
+      "media": "知新聞/knews（Yahoo 鏡像全文）",
+      "title": "美光桃園勞資調解未達協議！工會提前離席 資方喊話下周一前答覆「總薪翻2.7倍方案」（knews 全文 via Yahoo mirror）",
+      "url": "https://tw.stock.yahoo.com/news/美光桃園勞資調解未達協議-工會提前離席-資方喊話下周一前答覆-總薪翻2-083300316.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-06T11:20:00+08:00",
+      "last_checked_at": "2026-12-06T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "aggregator_mirror",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2145",
