@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T15:29:34.624575+08:00",
-    "record_count": 1757,
+    "generated_at": "2026-12-07T05:22:05.004021+08:00",
+    "record_count": 1758,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -95,6 +95,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2219",
+      "media": "今周刊 (Business Today)",
+      "title": "季度利潤獎金、退休保障與增假3天 美光重申獎酬方案三大亮點 盼工會回應",
+      "url": "https://businesstoday.com.tw/article/category/183015/post/202612040036",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-05T13:03:00+08:00",
+      "listed_at": "2026-12-07T05:35:00+08:00",
+      "last_checked_at": "2026-12-07T05:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.ctee.com.tw/news/20261205700493-431202",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2157",
