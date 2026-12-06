@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-06T13:36:45.074758+08:00",
-    "record_count": 1752,
+    "generated_at": "2026-12-06T15:28:00.065387+08:00",
+    "record_count": 1758,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -23,6 +23,42 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2212",
+      "media": "報新聞（via 蕃新聞 n.yam）",
+      "title": "美光工會明起絕食 桃市府稱「三度函請相關部會」卻不說是哪個部會 中央至今未回覆",
+      "url": "https://n.yam.com/Article/20261206308258",
+      "published_date": "2026-12-06",
+      "published_at": "2026-12-06T10:31:00+08:00",
+      "display_at": "2026-12-06T10:31:00+08:00",
+      "listed_at": "2026-12-06T15:20:00+08:00",
+      "last_checked_at": "2026-12-06T15:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2213",
+      "media": "Yahoo（鏡新聞 mirror）",
+      "title": "美光工會明起絕食 桃市府稱「三度函請相關部會」卻不說是哪個部會 中央至今未回覆",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%BD%B7%E5%B7%A5%E6%A1%88%E5%A3%93%E5%80%92%E6%80%A7%E9%80%9A%E9%81%8E-%E5%8F%96%E5%BE%97%E7%BD%B7%E5%B7%A5%E6%AC%8A-124323270.html",
+      "published_date": "2026-12-06",
+      "published_at": "2026-12-06T10:31:00+08:00",
+      "display_at": "2026-12-06T10:31:00+08:00",
+      "listed_at": "2026-12-06T15:20:00+08:00",
+      "last_checked_at": "2026-12-06T15:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator mirror (body read)",
+      "duplicate_of": "https://n.yam.com/Article/20261206308258"
     },
     {
       "id": "news-2174",
@@ -59,6 +95,24 @@
       "status": "syndicated",
       "source_type": "aggregator mirror (same-group mirror of media master)",
       "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
+    },
+    {
+      "id": "news-2216",
+      "media": "經濟日報（UDN）",
+      "title": "美光新制度爭議未歇 加班、季度獎金、薪資數字5大疑問一次看",
+      "url": "https://money.udn.com/money/story/5612/9921869",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T14:41:02+08:00",
+      "display_at": "2026-12-05T14:41:02+08:00",
+      "listed_at": "2026-12-06T15:20:00+08:00",
+      "last_checked_at": "2026-12-06T15:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-2157",
@@ -1027,6 +1081,46 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2215",
+      "media": "三立 iNEWS（mirror path）",
+      "title": "美光桃園勞資調解未果！美光端出「8+2年」承諾 盼12/7前獲工會回應",
+      "url": "https://inews.setn.com/news/1949591",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-06T15:20:00+08:00",
+      "last_checked_at": "2026-12-06T15:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (mirror path of recorded master)",
+      "duplicate_of": "https://www.setn.com/news/1949591",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-2214",
+      "media": "Yahoo（中時 mirror）",
+      "title": "工會提前離席未達成協議 美光祭出總薪酬最高6百萬獎酬方案",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E8%AA%BF%E8%A7%A3%E7%A0%B4%E5%B1%80%E5%B7%A5%E6%9C%83%E6%8F%90%E5%89%8D%E9%9B%A2%E5%B8%AD-%E7%A5%AD%E5%87%BA%E7%B8%BD%E8%96%AA%E9%85%AC%E6%9C%80%E9%AB%98600%E8%90%AC%E7%8D%8E%E9%85%AC%E6%96%B9%E6%A1%88-081137138.html",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-06T15:20:00+08:00",
+      "last_checked_at": "2026-12-06T15:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator mirror (body read)",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261204003322-260410",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2185",
@@ -22071,6 +22165,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2217",
+      "media": "LINE TODAY（Reuters AI-translated copy）",
+      "title": "美光科技台灣工會獲准罷工",
+      "url": "https://today.line.me/tw/v3/article/ZapYP0Q",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-10-07T12:00:00+08:00",
+      "listed_at": "2026-12-06T15:20:00+08:00",
+      "last_checked_at": "2026-12-06T15:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media (translated copy of recorded Reuters master)",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/microns-taoyuan-union-taiwan-secures-authorisation-strike-2026-10-07/",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-1899",
       "media": "新浪财经 7x24 快讯",
       "title": "美光科技在中国台湾的工会宣布已正式取得罢工权。",
@@ -23838,7 +23952,7 @@
       "published_at": "2026-09-23T11:30:00+09:00",
       "display_at": "2026-09-23T11:30:00+09:00",
       "listed_at": "2026-11-04T03:28:27.360406+08:00",
-      "last_checked_at": "2026-11-04T03:28:27.360406+08:00",
+      "last_checked_at": "2026-12-06T15:22:00+08:00",
       "language": "JP",
       "topics": [
         "工會／勞資",
