@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T03:30:51.077143+08:00",
-    "record_count": 1785,
+    "generated_at": "2026-12-08T05:16:43.369609+08:00",
+    "record_count": 1786,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -315,6 +315,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2262",
+      "media": "Mirror Media mobile mirror (mnews.tw) of 鏡報 master news-2231",
+      "title": "美光工會今起無限期絕食！跨廠工會申請41天未獲准 喊話張善政立即核發證書",
+      "url": "https://mnews.tw/external/mirrordaily102450",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T11:10:00+08:00",
+      "display_at": "2026-12-07T11:10:00+08:00",
+      "listed_at": null,
+      "last_checked_at": null,
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mirrordaily.news/story/102450"
     },
     {
       "id": "news-2201",
