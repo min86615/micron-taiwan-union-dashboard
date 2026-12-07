@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T17:22:29.018822+08:00",
-    "record_count": 1772,
+    "generated_at": "2026-12-07T19:26:40.137584+08:00",
+    "record_count": 1773,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -112,6 +112,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2242",
+      "media": "蕃新聞 Ripple（via Yahoo.news TW；內容来源：桃園電子報）",
+      "title": "台灣美光桃園工會絕食抗議 要求桃市府核發關係企業工會成立證書",
+      "url": "https://ripple.yam.com/Article/20261207961800",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-07T19:05:00+08:00",
+      "last_checked_at": "2026-12-07T19:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (republication of Taoyuan e-News)",
+      "duplicate_of": "https://news.pchome.com.tw/society/tyenews/20261207/index-79661559666831343002.html",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2233",
