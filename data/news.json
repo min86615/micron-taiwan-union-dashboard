@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T19:26:40.137584+08:00",
-    "record_count": 1773,
+    "generated_at": "2026-12-07T21:35:12.444004+08:00",
+    "record_count": 1775,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -112,6 +112,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2245",
+      "media": "LINE TODAY（鏡報／Mirror Media 轉載聚合頁）",
+      "title": "美光工會今起無限期絕食！跨廠工會申請41天未獲准 喊話張善政立即核發證書",
+      "url": "https://today.line.me/tw/v3/article/wJXrZER",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-07T21:12:00+08:00",
+      "last_checked_at": "2026-12-07T21:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (republication of Mirror Daily / 鏡報)",
+      "duplicate_of": "https://www.mirrordaily.news/story/102450",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2244",
+      "media": "工商時報（CTEE，與中時新聞網同稿／同一中國時報集團作者）",
+      "title": "美光工會怒控桃市府拖延發證！2幹部絕食抗議",
+      "url": "https://www.ctee.com.tw/news/20261207701143-431401",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-07T21:10:00+08:00",
+      "last_checked_at": "2026-12-07T21:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261207002177-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2242",
