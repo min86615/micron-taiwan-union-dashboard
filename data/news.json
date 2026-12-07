@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T21:35:12.444004+08:00",
-    "record_count": 1775,
+    "generated_at": "2026-12-07T23:15:54.140009+08:00",
+    "record_count": 1776,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2248",
+      "media": "Civil Media Times 報新聞",
+      "title": "【新聞稿】美光關工申請超過一個月！美光勞工桃市府前絕食行動正式開始",
+      "url": "https://www.civilmedia.tw/archives/142453",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T16:51:15+08:00",
+      "display_at": "2026-12-07T16:51:15+08:00",
+      "listed_at": "2026-12-07T23:15:38+08:00",
+      "last_checked_at": "2026-12-07T23:15:38+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "union press release (published full text by media)",
+      "duplicate_of": null
+    },
     {
       "id": "news-2234",
       "media": "Central News Agency / CNA",
