@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T09:12:07.772860+08:00",
-    "record_count": 1760,
+    "generated_at": "2026-12-07T11:22:33.821687+08:00",
+    "record_count": 1761,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -4440,6 +4440,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2227",
+      "media": "China Times 中时新闻网（cn 简体版）",
+      "title": "签协议10年禁止罢工、拒绝加班！美光桃园工会1567票压倒性否决（中时简体版 cn 页面）",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20261125002714-260405",
+      "published_date": "2026-11-25",
+      "published_at": "2026-11-25T13:27:00+08:00",
+      "display_at": "2026-11-25T13:27:00+08:00",
+      "listed_at": "2026-12-07T11:25:00+08:00",
+      "last_checked_at": "2026-12-07T11:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ctee.com.tw/news/20261125701270-431401"
     },
     {
       "id": "news-1713",
