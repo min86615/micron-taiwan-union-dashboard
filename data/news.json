@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T05:16:43.369609+08:00",
-    "record_count": 1786,
+    "generated_at": "2026-12-08T07:24:12.459359+08:00",
+    "record_count": 1790,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -204,6 +204,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2266",
+      "media": "United Daily News 聯合報 (story/7321 path variant of master news-2239)",
+      "title": "不滿成立關係企業工會卡關 美光桃園工會理事長市府前絕食抗議",
+      "url": "https://udn.com/news/story/7321/9924749",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-08T07:23:56+08:00",
+      "last_checked_at": "2026-12-08T07:23:56+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (alternate UDN story-bucket path of the same article)",
+      "duplicate_of": "https://udn.com/news/story/7238/9924749",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2245",
@@ -1431,6 +1450,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2267",
+      "media": "TVBS 科技/tech channel path variant of master news-2087",
+      "title": "美光勞資調解沒共識！公司拋「年薪最高600萬」籲工會下週回覆",
+      "url": "https://tech.tvbs.com.tw/money/4060830",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-08T07:23:56+08:00",
+      "last_checked_at": "2026-12-08T07:23:56+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (TVBS tech-channel path of the same TVBS article)",
+      "duplicate_of": "https://news.tvbs.com.tw/money/4060830",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2226",
@@ -31390,6 +31429,44 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2264",
+      "media": "Liberty Times (LTN) 自由時報",
+      "title": "籌組工會送件41天未核證 台灣美光工會代表絕食抗議",
+      "url": "https://news.ltn.com.tw/news/life/paper/1781470",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T07:23:56+08:00",
+      "last_checked_at": "2026-12-08T07:23:56+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media (Liberty Times print/paper edition)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2265",
+      "media": "KNews 知新聞",
+      "title": "美光工會桃市府前絕食！ 苦等41天審查卡關掀波 喊話張善政別看勞工倒下",
+      "url": "https://knews.com.tw/news/BF7A1ADED7FEA2C5CCBCCA303AC27879",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T07:23:56+08:00",
+      "last_checked_at": "2026-12-08T07:23:56+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2250",
