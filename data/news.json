@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T15:25:41.886617+08:00",
-    "record_count": 1768,
+    "generated_at": "2026-12-07T17:22:29.018822+08:00",
+    "record_count": 1772,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -24,6 +24,60 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2241",
+      "media": "PTS News 公視新訓 PNN",
+      "title": "關係企業工會申請送件40日無果 美光工會展開無期限絕食抗議",
+      "url": "https://news.pts.org.tw/article/838906",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T14:14:00+08:00",
+      "display_at": "2026-12-07T14:14:00+08:00",
+      "listed_at": "2026-12-07T17:21:24+08:00",
+      "last_checked_at": "2026-12-07T17:21:24+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2240",
+      "media": "Newtalk 新頭殻",
+      "title": "美光關係企業工會證書卡關 工會幹部赴桃市府發起絕食促發牌",
+      "url": "https://newtalk.tw/news/view/2026-12-07/1075748",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T13:14:35+08:00",
+      "display_at": "2026-12-07T13:14:35+08:00",
+      "listed_at": "2026-12-07T17:21:24+08:00",
+      "last_checked_at": "2026-12-07T17:21:24+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2238",
+      "media": "China Times (中時新訓署)",
+      "title": "美光工會怒控桃市府拖延發證！2幹部絕食抗議",
+      "url": "https://www.chinatimes.com/realtimenews/20261207002177-260405",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T12:31:17+08:00",
+      "display_at": "2026-12-07T12:31:17+08:00",
+      "listed_at": "2026-12-07T17:21:24+08:00",
+      "last_checked_at": "2026-12-07T17:21:24+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2232",
       "media": "Liberty Times (LTN)",
       "title": "不滿美光關係企業工會成立證書41天仍未核發 工會幹部桃市府前絕食抗爭",
@@ -33,6 +87,24 @@
       "display_at": "2026-12-07T12:15:00+08:00",
       "listed_at": "2026-12-07T13:20:00+08:00",
       "last_checked_at": "2026-12-07T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2239",
+      "media": "United Daily News (聯合新訓署)",
+      "title": "不滿成立關係企業工會卡關 美光桃園工會理事長市府前絕食抗議",
+      "url": "https://udn.com/news/story/7238/9924749",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T12:09:26+08:00",
+      "display_at": "2026-12-07T12:09:26+08:00",
+      "listed_at": "2026-12-07T17:21:24+08:00",
+      "last_checked_at": "2026-12-07T17:21:24+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
