@@ -1,10 +1,64 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T11:26:23.531944+08:00",
-    "record_count": 1761,
+    "generated_at": "2026-12-07T13:25:05.827717+08:00",
+    "record_count": 1764,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2232",
+      "media": "Liberty Times (LTN)",
+      "title": "不滿美光關係企業工會成立證書41天仍未核發 工會幹部桃市府前絕食抗爭",
+      "url": "https://stock.ltn.com.tw/article/uegr1gwblhna",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T12:15:00+08:00",
+      "display_at": "2026-12-07T12:15:00+08:00",
+      "listed_at": "2026-12-07T13:20:00+08:00",
+      "last_checked_at": "2026-12-07T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2233",
+      "media": "PChome News (republication of Taoyuan e-News)",
+      "title": "台灣美光桃園工會絕食抗議 要求桃市府核發關係企業工會成立證書",
+      "url": "https://news.pchome.com.tw/society/tyenews/20261207/index-79661559666831343002.html",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T11:53:16+08:00",
+      "display_at": "2026-12-07T11:53:16+08:00",
+      "listed_at": "2026-12-07T13:20:00+08:00",
+      "last_checked_at": "2026-12-07T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2231",
+      "media": "Mirror Media / 鏡報",
+      "title": "美光工會今起無限期絕食！跨廠工會申請41天未獲准 喊話張善政立即核發證書",
+      "url": "https://www.mirrordaily.news/story/102450",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T11:10:00+08:00",
+      "display_at": "2026-12-07T11:10:00+08:00",
+      "listed_at": "2026-12-07T13:20:00+08:00",
+      "last_checked_at": "2026-12-07T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2201",
       "media": "遠見雜誌",
