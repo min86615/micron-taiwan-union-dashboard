@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-07T23:15:54.140009+08:00",
-    "record_count": 1776,
+    "generated_at": "2026-12-08T01:22:03.896268+08:00",
+    "record_count": 1781,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -132,6 +132,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2252",
+      "media": "太報（鏡報集團，經 LINE TODAY 分發）",
+      "title": "美光勞方代表在桃市府前啟動「絕食」抗議 籲盡速發放新工會成立證書",
+      "url": "https://today.line.me/tw/v3/article/GgPOMey",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T12:01:00+08:00",
+      "display_at": "2026-12-07T12:01:00+08:00",
+      "listed_at": "2026-12-08T01:21:24+08:00",
+      "last_checked_at": "2026-12-08T01:21:24+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2245",
       "media": "LINE TODAY（鏡報／Mirror Media 轉載聚合頁）",
       "title": "美光工會今起無限期絕食！跨廠工會申請41天未獲准 喊話張善政立即核發證書",
@@ -205,6 +223,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2251",
+      "media": "Yahoo/Rakuten News（Yam 轉載，来源：桃園電子報）",
+      "title": "台灣美光桃園工會絕食抗議 要求桃市府核發關係企業工會成立證書",
+      "url": "https://n.yam.com/Article/20261207961800",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T11:53:00+08:00",
+      "display_at": "2026-12-07T11:53:00+08:00",
+      "listed_at": "2026-12-08T01:21:24+08:00",
+      "last_checked_at": "2026-12-08T01:21:24+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://tyenews.com/2026-12-1438497/"
     },
     {
       "id": "news-2231",
@@ -31263,6 +31299,65 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
+      "id": "news-2250",
+      "media": "桃園電子報（Tyenews，本輪直接核驗之原始稿）",
+      "title": "台灣美光桃園工會絕食抗議 要求桃市府核發關係企業工會成立證書",
+      "url": "https://tyenews.com/2026-12-1438497/",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T01:21:24+08:00",
+      "last_checked_at": "2026-12-08T01:21:24+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2254",
+      "media": "wrkm.app（轉載 Tom's Hardware）",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
+      "url": "https://wrkm.app/news/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T01:21:24+08:00",
+      "last_checked_at": "2026-12-08T01:21:24+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
+      "id": "news-2253",
+      "media": "Tom's Hardware",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall — city hasn't recognized new cross-site union despite profit-share agreement with workers",
+      "url": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T01:21:24+08:00",
+      "last_checked_at": "2026-12-08T01:21:24+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
       "id": "news-2236",
       "media": "Yahoo News TW (republication of Taoyuan e-News / tyenews)",
       "title": "台灣美光桃園工會絕食抗議 要求桃市府核發關係企業工會成立證書",
@@ -31279,7 +31374,7 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://tyenews.com/2026-12-1438497/",
-      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2237",
