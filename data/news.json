@@ -1,10 +1,47 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T01:22:03.896268+08:00",
-    "record_count": 1781,
+    "generated_at": "2026-12-08T03:30:51.077143+08:00",
+    "record_count": 1785,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2260",
+      "media": "United Daily News 聯合報 (money-channel path of the same article; master news-2239 kept as the non-syndicated primary)",
+      "title": "不滿成立關係企業工會卡關 美光桃園工會理事長市府前絕食抗議",
+      "url": "https://money.udn.com/money/story/5648/9924749",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T20:58:10+08:00",
+      "display_at": "2026-12-07T20:58:10+08:00",
+      "listed_at": "2026-12-08T03:22:00+08:00",
+      "last_checked_at": "2026-12-08T03:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (alternate URL path of the same United Daily News article)",
+      "duplicate_of": "https://udn.com/news/story/7238/9924749"
+    },
+    {
+      "id": "news-2256",
+      "media": "News by OnDevice (single-source rewrite, cites Tom's Hardware)",
+      "title": "Micron Taiwan union leaders begin hunger strike over union recognition",
+      "url": "https://news.ondevice-tools.com/articles/micron-taiwan-union-hunger-strike",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T17:01:15+00:00",
+      "display_at": "2026-12-07T17:01:15+00:00",
+      "listed_at": "2026-12-08T03:22:00+08:00",
+      "last_checked_at": "2026-12-08T03:22:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "AI-newsroom rewrite of single source",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers"
+    },
     {
       "id": "news-2248",
       "media": "Civil Media Times 報新聞",
@@ -22,6 +59,25 @@
       "status": "reported",
       "source_type": "union press release (published full text by media)",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2255",
+      "media": "Chip Dispatch (republication of Tom's Hardware original)",
+      "title": "Micron Taiwan union leaders to stage indefinite hunger strike",
+      "url": "https://chipdispatch.com/articles/micron-taiwan-union-leaders-to-stage-indefinite-hunger-strike",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T16:09:57+00:00",
+      "display_at": "2026-12-07T16:09:57+00:00",
+      "listed_at": "2026-12-08T03:22:00+08:00",
+      "last_checked_at": "2026-12-08T03:22:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "content republication site",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers"
     },
     {
       "id": "news-2234",
@@ -9049,6 +9105,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2261",
+      "media": "中國時報 /cn path (simplified-character variant of the same article; master udn-independent China Times record kept as primary)",
+      "title": "抛震撼弹！美光桃园工会认争分润失利 曝未来3动向",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20261112002320-260405",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-12T11:24:39+08:00",
+      "listed_at": "2026-12-08T03:22:00+08:00",
+      "last_checked_at": "2026-12-08T03:22:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media (character-set/language path variant of the same China Times article)",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261112002320-260405",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-1269",
