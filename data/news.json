@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T01:30:41.813592+08:00",
-    "record_count": 1808,
+    "generated_at": "2026-12-09T05:21:18.216238+08:00",
+    "record_count": 1812,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -1273,6 +1273,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2322",
+      "media": "聯合報 money path copy",
+      "title": "美光與桃園工會第八次協商未達成協議 美光期待下周一工會給回應",
+      "url": "https://money.udn.com/money/story/5612/9920630",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:34:04+08:00",
+      "display_at": "2026-12-04T16:34:04+08:00",
+      "listed_at": "2026-12-09T05:12:00+08:00",
+      "last_checked_at": "2026-12-09T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9920630"
+    },
+    {
       "id": "news-2067",
       "media": "United Daily News (UDN)",
       "title": "美光與桃園工會第八次協商破裂 美光期待下周一工會給回應",
@@ -2243,6 +2261,25 @@
       "duplicate_of": "https://www.mnews.tw/story/mm-20261126-236pol-104419"
     },
     {
+      "id": "news-2321",
+      "media": "自由時報 amp path variant",
+      "title": "控公司主管施壓 美光桃園工會呼籲回歸勞動三法保障",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5661828",
+      "published_date": "2026-12-03",
+      "published_at": null,
+      "display_at": "2026-12-03T12:00:00+08:00",
+      "listed_at": "2026-12-09T05:12:00+08:00",
+      "last_checked_at": "2026-12-09T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5661828",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2058",
       "media": "自由時報財富自由 (stock.ltn.com.tw)",
       "title": "控公司主管施壓 美光桃園工會呼籲回歸勞動三法保障",
@@ -2373,6 +2410,24 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://newsdig.tbs.co.jp/articles/-/3129907"
+    },
+    {
+      "id": "news-2318",
+      "media": "TSS-TV (The Telebroadcasting Shin-Hiroshima)",
+      "title": "【続報】半導体大手マイクロン広島工場「薬品がかかった」男女２人がやけど、９人が気分不良 有毒な液体「フッ化水素酸」かかる 広島・東広島市",
+      "url": "https://www.tss-tv.co.jp/tssnews/000037077.html",
+      "published_date": "2026-12-02",
+      "published_at": "2026-12-02T15:47:00+09:00",
+      "display_at": "2026-12-02T15:47:00+09:00",
+      "listed_at": "2026-12-09T05:12:00+08:00",
+      "last_checked_at": "2026-12-09T05:12:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-2298",
@@ -4412,6 +4467,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2320",
+      "media": "China Times Simplified-Chinese path copy (cn/realtimenews)",
+      "title": "美光劳资争议有进展！工会同意12／2提案 下周第3次调解",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20261126005082-260405",
+      "published_date": "2026-11-26",
+      "published_at": null,
+      "display_at": "2026-11-26T12:00:00+08:00",
+      "listed_at": "2026-12-09T05:12:00+08:00",
+      "last_checked_at": "2026-12-09T05:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261126005082-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1907",
