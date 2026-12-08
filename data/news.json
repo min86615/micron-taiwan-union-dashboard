@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T07:30:37.008028+08:00",
-    "record_count": 1791,
+    "generated_at": "2026-12-08T09:30:02.164505+08:00",
+    "record_count": 1792,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2270",
+      "media": "joho-todai.com",
+      "title": "Micron台湾・桃園の労組、企業横断の組合設立を求め無期限のハンガーストライキを開始",
+      "url": "https://joho-todai.com/micron-taiwan-taoyuan-labor-union-indefinite-hunger-strike/",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T00:13:00+00:00",
+      "display_at": "2026-12-08T00:13:00+00:00",
+      "listed_at": "2026-12-08T09:30:00+08:00",
+      "last_checked_at": "2026-12-08T09:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2260",
       "media": "United Daily News 聯合報 (money-channel path of the same article; master news-2239 kept as the non-syndicated primary)",
