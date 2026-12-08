@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T09:30:02.164505+08:00",
-    "record_count": 1792,
+    "generated_at": "2026-12-08T13:24:23.942744+08:00",
+    "record_count": 1795,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -10338,6 +10338,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2279",
+      "media": "Yahoo!新聞 TW (copy of 公視新聞 PTS master)",
+      "title": "彭博：美光勞資糾紛未解 擬暫緩桃園千億擴廠計畫",
+      "url": "https://tw.news.yahoo.com/%E5%BD%AD%E5%8D%9A-%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%B3%BE%E7%B4%9B%E6%9C%AA%E8%A7%A3-%E6%93%AC%E6%9A%AB%E7%B7%A9%E6%A1%83%E5%9C%92%E5%8D%83%E5%84%84%E6%93%B4%E5%BB%A0%E8%A8%88%E7%95%AB-061337476.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-06T14:13:00+08:00",
+      "listed_at": "2026-12-08T13:45:00+08:00",
+      "last_checked_at": "2026-12-08T13:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.pts.org.tw/article/834566",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-1002",
       "media": "PTS / 公視新聞 PNN",
       "title": "彭博：美光勞資糾紛未解 擬暫緩桃園千億擴廠計畫",
@@ -16278,6 +16297,26 @@
       "duplicate_of": "https://www.freemalaysiatoday.com/category/business/2026/10/22/handful-of-micron-workers-strike-in-taiwan"
     },
     {
+      "id": "news-2278",
+      "media": "Yahoo!新聞 TW (copy of 公視新聞 PTS master)",
+      "title": "美光勞資協商兩地不同調 台中簽協議、桃園發動罷工",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E5%85%A9%E5%9C%B0%E4%B8%8D%E5%90%8C%E8%AA%BF-%E5%8F%B0%E4%B8%AD%E7%B0%BD%E5%8D%94%E8%AD%B0-%E6%A1%83%E5%9C%92%E7%99%BC%E5%8B%95%E7%BD%B7%E5%B7%A5-053905388.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-10-22T13:39:05+08:00",
+      "listed_at": "2026-12-08T13:45:00+08:00",
+      "last_checked_at": "2026-12-08T13:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.pts.org.tw/article/832461",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-0658",
       "media": "PTS 公視新聞網",
       "title": "美光勞資協商兩地不同調 台中簽協議、桃園發動罷工",
@@ -18453,6 +18492,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2281",
+      "media": "マイナビニュース TECH+",
+      "title": "Micron、台湾で2番目となる先端パッケージング工場を稼働　HBMは2027年分まで完売",
+      "url": "https://news.mynavi.jp/techplus/article/20261021-5166878/",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-08T13:45:00+08:00",
+      "last_checked_at": "2026-12-08T13:45:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2051",
