@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T15:29:14.736979+08:00",
+    "generated_at": "2026-12-08T15:30:07.758405+08:00",
     "record_count": 1798,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
@@ -227,7 +227,7 @@
     {
       "id": "news-2288",
       "media": "Hakka Television",
-      "title": "申请送件无果 美光工会明起无限期绝食",
+      "title": "申請送件無果 美光工會明起無限期絕食",
       "url": "https://www.hakkatv.org.tw/news-detail/1796617840446149",
       "published_date": "2026-12-07",
       "published_at": null,
@@ -236,7 +236,7 @@
       "last_checked_at": "2026-12-08T15:45:00+08:00",
       "language": "TW",
       "topics": [
-        "美光產業"
+        "工會／勞資"
       ],
       "status": "reported",
       "source_type": "media",
@@ -246,7 +246,7 @@
     {
       "id": "news-2286",
       "media": "Events in Focus (focus event media)",
-      "title": "美光罢工》绝食讨工会证书 桃市府：待经济部回覆",
+      "title": "美光罷工》絕食討工會證書 桃市府：待經濟部回覆",
       "url": "https://www.eventsinfocus.org/index.php/news/7148600",
       "published_date": "2026-12-07",
       "published_at": null,
@@ -255,7 +255,8 @@
       "last_checked_at": "2026-12-08T15:45:00+08:00",
       "language": "TW",
       "topics": [
-        "美光產業"
+        "工會／勞資",
+        "罷工"
       ],
       "status": "reported",
       "source_type": "media",
@@ -1530,7 +1531,7 @@
     {
       "id": "news-2287",
       "media": "Hakka Television",
-      "title": "美光劳资争议协商无共识 12/18第4次调解",
+      "title": "美光勞資爭議協商無共識 12/18第4次調解",
       "url": "https://www.hakkatv.org.tw/news-detail/1796380306700358",
       "published_date": "2026-12-04",
       "published_at": null,
@@ -1539,7 +1540,8 @@
       "last_checked_at": "2026-12-08T15:45:00+08:00",
       "language": "TW",
       "topics": [
-        "美光產業"
+        "工會／勞資",
+        "勞資調解"
       ],
       "status": "reported",
       "source_type": "media",
