@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T15:30:07.758405+08:00",
-    "record_count": 1798,
+    "generated_at": "2026-12-08T17:22:35.239231+08:00",
+    "record_count": 1802,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -96,6 +96,25 @@
       ],
       "status": "syndicated",
       "source_type": "content republication site",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers"
+    },
+    {
+      "id": "news-2292",
+      "media": "Yahoo (Source: Tom's Hardware, copy of master news-2249)",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall — city hasn't recognized new cross-site union despite profit-share agreement with workers",
+      "url": "https://www.yahoo.com/news/world/articles/micron-taiwan-union-leaders-launch-155859091.html",
+      "published_date": "2026-12-07",
+      "published_at": "2026-12-07T15:58:00+00:00",
+      "display_at": "2026-12-07T15:58:00+00:00",
+      "listed_at": "2026-12-08T17:18:00+08:00",
+      "last_checked_at": "2026-12-08T17:18:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
       "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers"
     },
     {
@@ -9404,6 +9423,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2294",
+      "media": "LINE TODAY mirror of Mirror Daily (鏡報) master",
+      "title": "不簽協議就沒獎金？美光駁桃園工會指控 揭協商中止原因 | 鏡報 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/GgNjwnR",
+      "published_date": "2026-11-12",
+      "published_at": "2026-11-12T10:16:00+00:00",
+      "display_at": "2026-11-12T10:16:00+00:00",
+      "listed_at": "2026-12-08T17:18:00+08:00",
+      "last_checked_at": "2026-12-08T17:18:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mirrordaily.news/story/97375"
     },
     {
       "id": "news-1331",
@@ -24764,6 +24802,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2293",
+      "media": "LINE TODAY mirror of ETtoday master (news-2088 group)",
+      "title": "美光桃園廠勞資談判破局！ 工會宣布推動罷工投票 | ETtoday新聞雲 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/j7pynN2",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-09-22T07:31:00+08:00",
+      "listed_at": "2026-12-08T17:18:00+08:00",
+      "last_checked_at": "2026-12-08T17:18:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://finance.ettoday.net/news/3241685",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-0340",
       "media": "ETtoday財經雲",
       "title": "美光桃園廠勞資談判破局！工會宣布推動罷工投票",
@@ -31584,6 +31642,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2295",
+      "media": "LTN amp path variant of recorded paper-edition master (news-2264 group)",
+      "title": "籌組工會送件41天未核證 台灣美光工會代表絕食抗議",
+      "url": "https://news.ltn.com.tw/amp/news/Taoyuan/paper/1781470",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T17:18:00+08:00",
+      "last_checked_at": "2026-12-08T17:18:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/paper/1781470",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2264",
