@@ -1,10 +1,48 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T21:36:00.234976+08:00",
-    "record_count": 1805,
+    "generated_at": "2026-12-08T23:22:01.589843+08:00",
+    "record_count": 1808,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2305",
+      "media": "自由時報 (LTN)",
+      "title": "美光桃園工會絕食期間 爆2公司突改董事長、董事資料",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667031",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T21:09:17+08:00",
+      "display_at": "2026-12-08T21:09:17+08:00",
+      "listed_at": "2026-12-08T23:12:00+08:00",
+      "last_checked_at": "2026-12-08T23:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2307",
+      "media": "Fudzilla",
+      "title": "Micron union leaders go on hunger strike",
+      "url": "https://fudzilla.com/micron-union-leaders-go-on-hunger-strike",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "display_at": "2026-12-08T12:00:00+08:00",
+      "listed_at": "2026-12-08T23:12:00+08:00",
+      "last_checked_at": "2026-12-08T23:12:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2304",
       "media": "TechNews 科技新報",
@@ -31699,6 +31737,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2306",
+      "media": "Domino Theory",
+      "title": "Micron Union Leaders Stage Hunger Strike in Taiwan",
+      "url": "https://dominotheory.com/micron-union-leaders-in-taiwan-stage-hunger-strike",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-08T23:12:00+08:00",
+      "last_checked_at": "2026-12-08T23:12:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2295",
