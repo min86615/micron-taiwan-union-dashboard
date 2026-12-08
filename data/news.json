@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-08T19:33:40.127432+08:00",
-    "record_count": 1804,
+    "generated_at": "2026-12-08T21:36:00.234976+08:00",
+    "record_count": 1805,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2304",
+      "media": "TechNews 科技新報",
+      "title": "跨廠工會遲未獲准，美光工會幹部在桃園市府前絕食抗議",
+      "url": "https://technews.tw/2026/12/08/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "display_at": "2026-12-08T12:00:00+08:00",
+      "listed_at": "2026-12-08T21:12:00+08:00",
+      "last_checked_at": "2026-12-08T21:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2300",
       "media": "China Times (中時)",
