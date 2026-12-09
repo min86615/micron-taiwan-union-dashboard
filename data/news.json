@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T17:44:51.099923+08:00",
-    "record_count": 1828,
+    "generated_at": "2026-12-09T19:20:14.560493+08:00",
+    "record_count": 1831,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2347",
+      "media": "中時新聞網",
+      "title": "疑美光突換負責人阻組工會！資方：全球組織調整升遷",
+      "url": "https://www.chinatimes.com/realtimenews/20261209003706-260402",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T16:41:00+08:00",
+      "display_at": "2026-12-09T16:41:00+08:00",
+      "listed_at": "2026-12-09T19:15:00+08:00",
+      "last_checked_at": "2026-12-09T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2337",
       "media": "三立新聞網 SETN",
@@ -17,7 +35,7 @@
       "last_checked_at": "2026-12-09T17:35:00+08:00",
       "language": "TW",
       "topics": [
-        "工會／勞資"
+        "美光產業"
       ],
       "status": "reported",
       "source_type": "media",
@@ -40,6 +58,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2348",
+      "media": "Yahoo奇新聞（轉載桃園電子報）",
+      "title": "台灣美光關係企業工會成立卡關 桃園工會質疑資方敏感時機調整人事",
+      "url": "https://n.yam.com/Article/20261209252489",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-09T19:15:00+08:00",
+      "last_checked_at": "2026-12-09T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy)",
+      "duplicate_of": "https://tyenews.com/2026-12-1439247/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2349",
+      "media": "Yahoo奇新聞（轉載商傳媒）",
+      "title": "美光工會幹部啟動絕食抗爭 要求政府核准跨廠聯合工會",
+      "url": "https://n.yam.com/Article/20261209354750",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-09T19:15:00+08:00",
+      "last_checked_at": "2026-12-09T19:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy)",
+      "duplicate_of": "https://sunmedia.tw/news/Industry-information/1796769819",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2338",
