@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T13:19:03.220177+08:00",
-    "record_count": 1817,
+    "generated_at": "2026-12-09T15:39:05.447139+08:00",
+    "record_count": 1822,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2330",
+      "media": "PTS News 公視新聞 PNN",
+      "title": "美光桃園工會絕食第3日 控2公司突改董事名單",
+      "url": "https://news.pts.org.tw/article/839259",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T13:28:00+08:00",
+      "display_at": "2026-12-09T13:28:00+08:00",
+      "listed_at": "2026-12-09T15:35:00+08:00",
+      "last_checked_at": "2026-12-09T15:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2326",
       "media": "Newtalk新聞",
@@ -76,6 +94,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2331",
+      "media": "Taiwan News",
+      "title": "Micron workers in Taoyuan stage hunger strike over union certification delay",
+      "url": "https://www.taiwannews.com.tw/en/news/6486151",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "display_at": "2026-12-08T12:00:00+08:00",
+      "listed_at": "2026-12-09T15:35:00+08:00",
+      "last_checked_at": "2026-12-09T15:35:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源提供時間但未標示時區；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2307",
@@ -708,6 +746,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2332",
+      "media": "LINE TODAY (Mirror Media syndication)",
+      "title": "美光勞資爭議／抗議升級！美光工會12/7無限期絕食",
+      "url": "https://today.line.me/tw/v3/article/8nj6JxR",
+      "published_date": "2026-12-05",
+      "published_at": "2026-12-05T12:08:00+08:00",
+      "display_at": "2026-12-05T12:08:00+08:00",
+      "listed_at": "2026-12-09T15:35:00+08:00",
+      "last_checked_at": "2026-12-09T15:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "syndication platform",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261205-236pol-194620"
     },
     {
       "id": "news-2181",
@@ -2275,6 +2331,24 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2333",
+      "media": "LINE TODAY (Mirror Media syndication)",
+      "title": "美光與桃園工會協調未果 工會下週一發動絕食抗議",
+      "url": "https://today.line.me/tw/v3/article/aG7ZLq6",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T09:32:00+08:00",
+      "display_at": "2026-12-04T09:32:00+08:00",
+      "listed_at": "2026-12-09T15:35:00+08:00",
+      "last_checked_at": "2026-12-09T15:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "syndication platform",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261204-180fin-172157"
     },
     {
       "id": "news-2026",
@@ -31527,6 +31601,25 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2335",
+      "media": "47NEWS / Kyodo News (共同通信)",
+      "title": "マイクロン、広島工場拡張　AI向けメモリー生産強化",
+      "url": "https://www.47news.jp/14573666.html",
+      "published_date": "2026-07-04",
+      "published_at": null,
+      "display_at": "2026-07-04T12:00:00+08:00",
+      "listed_at": "2026-12-09T15:35:00+08:00",
+      "last_checked_at": "2026-12-09T15:35:00+08:00",
+      "language": "JP",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "wire service",
+      "duplicate_of": null,
+      "display_time_note": "來源提供時間但未標示時區；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1047",
