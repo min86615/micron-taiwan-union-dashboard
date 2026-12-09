@@ -1,10 +1,46 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T19:20:14.560493+08:00",
-    "record_count": 1831,
+    "generated_at": "2026-12-09T23:09:36.454318+08:00",
+    "record_count": 1839,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2352",
+      "media": "自由時報自由財經",
+      "title": "美光勞資爭議變調！工會幹部遭肉搜恐嚇 中檢4波行動11人交保",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5668045",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T18:25:07+08:00",
+      "display_at": "2026-12-09T18:25:07+08:00",
+      "listed_at": "2026-12-09T21:22:00+08:00",
+      "last_checked_at": "2026-12-09T21:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2351",
+      "media": "自由時報自由財經",
+      "title": "工會質疑公司換董事規避籌組企業工會 美光稱因應全球組織重整",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667961",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T17:09:18+08:00",
+      "display_at": "2026-12-09T17:09:18+08:00",
+      "listed_at": "2026-12-09T21:20:00+08:00",
+      "last_checked_at": "2026-12-09T21:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2347",
       "media": "中時新聞網",
@@ -58,6 +94,82 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2358",
+      "media": "鏡週刊（鏡報轉載）",
+      "title": "美光工會一邊絕食、兩家公司一邊換董事！工會憂跨廠工會成立遭封殺",
+      "url": "https://mirrormedia.mg/external/mirrordaily_102817",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-09T21:24:00+08:00",
+      "last_checked_at": "2026-12-09T21:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy)",
+      "duplicate_of": "https://www.mirrordaily.news/story/102817",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2353",
+      "media": "鏡週刊 Mirror Media",
+      "title": "美光勞資爭議／絕食逾55小時：輪班日夜顛倒讓我習慣空腹",
+      "url": "https://mirrormedia.mg/story/20261209-236pol-144523",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-09T21:24:00+08:00",
+      "last_checked_at": "2026-12-09T21:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2356",
+      "media": "新浪财经（EETOP译自 Tom's Hardware）",
+      "title": "突发！美光工会领袖无限期绝食",
+      "url": "https://finance.sina.com.cn/cj/2026-12-09/doc-inkcnwnr2736043.shtml",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-09T21:24:00+08:00",
+      "last_checked_at": "2026-12-09T21:24:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media (translated copy)",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2357",
+      "media": "商傳媒（鏡報轉載）",
+      "title": "美光工會一邊絕食、兩家公司一邊換董事！工會憂跨廠工會成立遭封殺",
+      "url": "https://mnews.tw/external/mirrordaily102817",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-09T21:24:00+08:00",
+      "last_checked_at": "2026-12-09T21:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy)",
+      "duplicate_of": "https://www.mirrordaily.news/story/102817",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2348",
@@ -134,6 +246,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2354",
+      "media": "Yahoo奇新聞（鏡週刊转载）",
+      "title": "美光勞資爭議／絕食逾55小時：日夜顛倒讓我習慣空腹",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0-%E7%B5%95%E9%A3%9F%E9%80%BE55%E5%B0%8F%E6%99%82-%E6%97%A5%E5%A4%9C%E9%A1%9B%E5%80%92%E8%AE%93%E6%88%91%E7%BF%92%E6%85%A3%E7%A9%BA%E8%85%B9-070400225.html",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T07:04:00+00:00",
+      "display_at": "2026-12-09T07:04:00+00:00",
+      "listed_at": "2026-12-09T21:24:00+08:00",
+      "last_checked_at": "2026-12-09T21:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy)",
+      "duplicate_of": "https://mirrormedia.mg/story/20261209-236pol-144523"
+    },
+    {
       "id": "news-2328",
       "media": "鏡報 Mirror Daily",
       "title": "美光工會一邊絕食、兩家公司一邊換董事！工會憂跨廠工會成立遭封殺",
@@ -149,6 +279,24 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2355",
+      "media": "Yahoo奇新聞（桃園電子報全文轉載，原始URL待補）",
+      "title": "台灣美光關係企業工會成立卡關 桃園工會質疑資方敏感時機調整人事",
+      "url": "https://news.yahoo.com/%E5%8F%B0%E7%81%A3%E7%BE%8E%E5%85%89%E9%97%9C%E4%BF%82%E4%BC%81%E6%A5%AD%E5%B7%A5%E6%9C%83%E6%88%90%E7%AB%8B%E5%8D%A1%E9%97%9C-%E6%A1%83%E5%9C%92%E5%B7%A5%E6%8C%9C%E8%B3%AA%E7%96%91%E8%B3%87%E6%96%B9%E6%95%8F%E6%84%9F%E6%99%82%E6%A9%9F%E8%AA%BF%E6%95%B4%E4%BA%BA%E4%BA%8B-064700061.html",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T06:47:00+00:00",
+      "display_at": "2026-12-09T06:47:00+00:00",
+      "listed_at": "2026-12-09T21:24:00+08:00",
+      "last_checked_at": "2026-12-09T21:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media (full-text syndication of Tyenews)",
       "duplicate_of": null
     },
     {
