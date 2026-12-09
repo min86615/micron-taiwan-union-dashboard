@@ -1,10 +1,64 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T07:25:16.954305+08:00",
-    "record_count": 1813,
+    "generated_at": "2026-12-09T13:19:03.220177+08:00",
+    "record_count": 1817,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2326",
+      "media": "Newtalk新聞",
+      "title": "美光桃園工會絕食「兩公司突變更董事資料」 發聲明質疑政府當資方當打手",
+      "url": "https://newtalk.tw/news/view/2026-12-09/1076022",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T10:05:27+08:00",
+      "display_at": "2026-12-09T10:05:27+08:00",
+      "listed_at": "2026-12-09T11:25:00+08:00",
+      "last_checked_at": "2026-12-09T11:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2328",
+      "media": "鏡報 Mirror Daily",
+      "title": "美光工會一邊絕食、兩家公司一邊換董事！工會憂跨廠工會成立遭封殺",
+      "url": "https://www.mirrordaily.news/story/102817",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T06:55:00+08:00",
+      "display_at": "2026-12-09T06:55:00+08:00",
+      "listed_at": "2026-12-09T13:20:00+08:00",
+      "last_checked_at": "2026-12-09T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2329",
+      "media": "自由時報 LTN 財富自由 (stock.ltn.com.tw)",
+      "title": "美光桃園工會絕食期間 爆2公司突改董事長、董事資料｜財富自由",
+      "url": "https://stock.ltn.com.tw/article/mc7dycwftzph",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T21:15:00+08:00",
+      "display_at": "2026-12-08T21:15:00+08:00",
+      "listed_at": "2026-12-09T13:20:00+08:00",
+      "last_checked_at": "2026-12-09T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5667031"
+    },
     {
       "id": "news-2305",
       "media": "自由時報 (LTN)",
@@ -31830,6 +31884,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2327",
+      "media": "北桃園有線電視 (NTYC)",
+      "title": "美光工會籌組卡關 工會幹部絕食抗議",
+      "url": "https://ntyc.kbro.com.tw/K09/about-news-detail_6_0_636_563665.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-09T11:25:00+08:00",
+      "last_checked_at": "2026-12-09T11:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2306",
