@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T15:39:05.447139+08:00",
-    "record_count": 1822,
+    "generated_at": "2026-12-09T17:41:08.499408+08:00",
+    "record_count": 1828,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2337",
+      "media": "三立新聞網 SETN",
+      "title": "美光工運涉內鬥恐嚇！群組對話嗆「怕被分屍」下場慘了…11人列被告",
+      "url": "https://setn.com/news/1952171",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T16:30:00+08:00",
+      "display_at": "2026-12-09T16:30:00+08:00",
+      "listed_at": "2026-12-09T17:35:00+08:00",
+      "last_checked_at": "2026-12-09T17:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2330",
       "media": "PTS News 公視新聞 PNN",
@@ -22,6 +40,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2338",
+      "media": "Yahoo!新聞（Newtalk 轉載）",
+      "title": "美光桃園工會絕食「兩公司突變更董事資料」 發聲明質疑政府當資方當打手",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%B5%95%E9%A3%9F-%E5%85%A9%E5%85%AC%E5%8F%B8%E7%AA%81%E8%AE%8A%E6%9B%B4%E8%91%A3%E4%BA%8B%E8%B3%87%E6%96%99-%E7%99%BC%E8%81%B2%E6%98%8E%E8%B3%AA%E7%96%91%E6%94%BF%E5%BA%9C%E7%95%B6%E8%B3%87%E6%96%B9%E7%95%B6%E6%89%93%E6%89%8B-021647661.html",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T10:05:27+08:00",
+      "display_at": "2026-12-09T10:05:27+08:00",
+      "listed_at": "2026-12-09T17:35:00+08:00",
+      "last_checked_at": "2026-12-09T17:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-09/1076022"
     },
     {
       "id": "news-2326",
@@ -6209,6 +6245,25 @@
       "status": "reported",
       "source_type": "news",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2341",
+      "media": "鏡報 MNews (Mirror Media, AMP variant)",
+      "title": "美光工運變調／美光桃園勞資爭議露曙光！今下午開調解會 張善政：謹慎樂觀",
+      "url": "https://mnews.tw/story/amp/mm-20261117edi035",
+      "published_date": "2026-11-17",
+      "published_at": "2026-11-17T15:00:00+08:00",
+      "display_at": "2026-11-17T15:00:00+08:00",
+      "listed_at": "2026-12-09T17:35:00+08:00",
+      "last_checked_at": "2026-12-09T17:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mnews.tw/story/mm-20261117edi035"
     },
     {
       "id": "news-1456",
@@ -16287,6 +16342,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2342",
+      "media": "PChome 新聞（中央社記者 cna_business 轉載）",
+      "title": "美光回應工會訴求獎酬升級 增季度分潤獎金結構調薪",
+      "url": "https://news.pchome.com.tw/finance/cna_business/20261022/index-17926612186786422003.html",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T17:24:00+08:00",
+      "display_at": "2026-10-22T17:24:00+08:00",
+      "listed_at": "2026-12-09T17:35:00+08:00",
+      "last_checked_at": "2026-12-09T17:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202610220264.aspx"
+    },
+    {
       "id": "news-1030",
       "media": "經濟日報 UDN（amp 鏡像，CNA 稿）",
       "title": "美光回應工會訴求獎酬升級 增季度分潤獎金結構調薪",
@@ -20817,6 +20891,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2340",
+      "media": "鉅亨網（cnYES 行動版路徑變體）",
+      "title": "台灣美光罷工危機升溫！台中桃園兩廠工會同步動員 22日迎關鍵調解",
+      "url": "https://gfemobile.cnyes.com/news/id/6634036",
+      "published_date": "2026-10-20",
+      "published_at": "2026-10-20T11:14:48+08:00",
+      "display_at": "2026-10-20T11:14:48+08:00",
+      "listed_at": "2026-12-09T17:35:00+08:00",
+      "last_checked_at": "2026-12-09T17:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://m.cnyes.com/news/id/6634036"
     },
     {
       "id": "news-0517",
@@ -31977,6 +32071,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2339",
+      "media": "Liberty Times (LTN) 自由時報（path variant of paper-edition master）",
+      "title": "籌組工會送件41天未核證 台灣美光工會代表絕食抗議",
+      "url": "https://news.ltn.com.tw/news/Taoyuan/paper/1781470",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-09T17:35:00+08:00",
+      "last_checked_at": "2026-12-09T17:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/paper/1781470",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2327",
