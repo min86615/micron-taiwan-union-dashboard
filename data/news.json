@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-09T23:09:36.454318+08:00",
-    "record_count": 1839,
+    "generated_at": "2026-12-10T07:21:22.703018+08:00",
+    "record_count": 1840,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -94,6 +94,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2362",
+      "media": "MSN（發行者標示 Newtalk新聞／新頭殼）",
+      "title": "美光桃園工會絕食「兩公司突變更董事資料」發聲明質疑政府當資方當打手",
+      "url": "https://www.msn.com/zh-tw/money/topstories/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%B5%95%E9%A3%9F-%E5%85%A9%E5%85%AC%E5%8F%B8%E7%AA%81%E8%AE%8A%E6%9B%B4%E8%91%A3%E4%BA%8B%E8%B3%87%E6%96%99-%E7%99%BD%E8%81%B2%E6%98%8E%E8%B3%AA%E7%96%91%E6%94%BF%E5%BA%9C%E7%95%B6%E8%B3%87%E6%96%B9%E7%95%B6%E6%89%93%E6%89%8B/ar-AA2j9RGa",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-10T07:30:00+08:00",
+      "last_checked_at": "2026-12-10T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (platform copy of Newtalk master)",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-09/1076022",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2358",
