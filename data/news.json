@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T01:26:46.987651+08:00",
-    "record_count": 1865,
+    "generated_at": "2026-12-11T03:19:57.860666+08:00",
+    "record_count": 1868,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -420,6 +420,25 @@
       "status": "reported",
       "source_type": "media (independent outlet)",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2405",
+      "media": "LINE TODAY mirror copy of Sun Media 商傳媒",
+      "title": "美光工會幹部啟動絕食抗爭 要求政府核准跨廠聯合工會",
+      "url": "https://today.line.me/tw/v3/article/RB2LMae",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-11T03:20:00+08:00",
+      "last_checked_at": "2026-12-11T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "mirror_copy",
+      "duplicate_of": "https://sunmedia.tw/news/Industry-information/1796769819",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2362",
@@ -1031,6 +1050,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2404",
+      "media": "mnews.tw (mirror copy of Taoyuan Electronic News 桃園電子報)",
+      "title": "台灣美光桃園工會絕食抗議 要求桃市府核發關係企業工會成立證書",
+      "url": "https://mnews.tw/external/tyenews_1438497",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-11T03:20:00+08:00",
+      "last_checked_at": "2026-12-11T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "mirror_copy",
+      "duplicate_of": "https://tyenews.com/2026-12-1437838/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2288",
@@ -32694,6 +32732,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2403",
+      "media": "Mirror Daily / Mirror Media (鏡報)",
+      "title": "美光勞資爭議／桃園員工自救會赴勞動部遞陳情書 盼新制早日適用、勞資盡速達共識",
+      "url": "https://mirrordaily.news/story/103229",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-11T03:20:00+08:00",
+      "last_checked_at": "2026-12-11T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2397",
