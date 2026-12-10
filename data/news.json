@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T19:40:19.393110+08:00",
-    "record_count": 1854,
+    "generated_at": "2026-12-10T21:27:55.360052+08:00",
+    "record_count": 1857,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -21,6 +21,24 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2389",
+      "media": "鏡報（Mirror Media）via LINE TODAY",
+      "title": "《獨家》不再沉默！美光桃園半數基層組自救會：「進口袋的薪水才是真的」",
+      "url": "https://today.line.me/tw/v3/article/MLG61xM",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T18:00:00+08:00",
+      "display_at": "2026-12-10T18:00:00+08:00",
+      "listed_at": "2026-12-10T21:30:00+08:00",
+      "last_checked_at": "2026-12-10T21:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media (publisher exclusive article as listed on LINE TODAY)",
       "duplicate_of": null
     },
     {
@@ -166,6 +184,44 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261210002606-260410"
+    },
+    {
+      "id": "news-2390",
+      "media": "經濟日報 UDN（轉載中央社）",
+      "title": "工會質疑拖延美光關係企業認定 經部：持股架構繁複需釐清",
+      "url": "https://udn.com/news/story/7238/9932673",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "display_at": "2026-12-10T12:00:00+08:00",
+      "listed_at": "2026-12-10T21:30:00+08:00",
+      "last_checked_at": "2026-12-10T21:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (platform copy of CNA wire master)",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612100260.aspx",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2391",
+      "media": "工商時報（中時集團）",
+      "title": "美光組工會遭批「已讀不回」經濟部：持股架構繁複需時間",
+      "url": "https://www.ctee.com.tw/news/20261210701966-430503",
+      "published_date": "2026-12-10",
+      "published_at": null,
+      "display_at": "2026-12-10T12:00:00+08:00",
+      "listed_at": "2026-12-10T21:30:00+08:00",
+      "last_checked_at": "2026-12-10T21:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (same-bylage group copy)",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261210003785-260410",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2369",
