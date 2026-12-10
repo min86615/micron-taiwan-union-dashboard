@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T07:21:22.703018+08:00",
-    "record_count": 1840,
+    "generated_at": "2026-12-10T09:23:02.166751+08:00",
+    "record_count": 1842,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -328,6 +328,24 @@
       "display_at": "2026-12-08T21:15:00+08:00",
       "listed_at": "2026-12-09T13:20:00+08:00",
       "last_checked_at": "2026-12-09T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5667031"
+    },
+    {
+      "id": "news-2366",
+      "media": "自由時報自由財經 (LTN AMP copy)",
+      "title": "美光桃園工會絕食期間 爆2公司突改董事長、董事資料",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5667031",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T21:09:17+08:00",
+      "display_at": "2026-12-08T21:09:17+08:00",
+      "listed_at": "2026-12-10T09:16:00+08:00",
+      "last_checked_at": "2026-12-10T09:16:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -32294,6 +32312,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2367",
+      "media": "知新聞 Knews",
+      "title": "台灣美光高層大洗牌！盧東暉升任資深副總裁衝全球擴產 張玉琳、鍾聯彬兼任兩大台廠董座",
+      "url": "https://www.knews.com.tw/news/87BBADDCCF9939EBD1B3877A5140698F",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-10T09:16:00+08:00",
+      "last_checked_at": "2026-12-10T09:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2339",
