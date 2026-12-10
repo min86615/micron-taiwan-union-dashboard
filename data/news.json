@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T21:27:55.360052+08:00",
-    "record_count": 1857,
+    "generated_at": "2026-12-10T23:14:23.202267+08:00",
+    "record_count": 1860,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -242,6 +242,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2394",
+      "media": "經濟日報/UDN",
+      "title": "美光勞資爭議延燒…員工群組涉恐嚇、外洩個資 中檢4波約談11人交保",
+      "url": "https://udn.com/news/story/7321/9930687",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T22:26:50+08:00",
+      "display_at": "2026-12-09T22:26:50+08:00",
+      "listed_at": "2026-12-10T23:24:00+08:00",
+      "last_checked_at": "2026-12-10T23:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media (independent outlet)",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2352",
       "media": "自由時報自由財經",
       "title": "美光勞資爭議變調！工會幹部遭肉搜恐嚇 中檢4波行動11人交保",
@@ -329,6 +347,24 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2393",
+      "media": "TVBS 財經/地方",
+      "title": "美光台中廠爆妨害自由、洩個資！檢搜索約談 11被告交保金曝",
+      "url": "https://news.tvbs.com.tw/local/4063189",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T13:21:11+00:00",
+      "display_at": "2026-12-09T13:21:11+00:00",
+      "listed_at": "2026-12-10T23:22:00+08:00",
+      "last_checked_at": "2026-12-10T23:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media (independent outlet)",
       "duplicate_of": null
     },
     {
@@ -498,6 +534,24 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2392",
+      "media": "品傳媒（商傳媒/Sunmedia）",
+      "title": "美光工會幹部啟動絕食抗爭 要求政府核准跨廠聯合工會",
+      "url": "https://pinnews.com.tw/archives/156498",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T09:19:54+08:00",
+      "display_at": "2026-12-09T09:19:54+08:00",
+      "listed_at": "2026-12-10T23:20:00+08:00",
+      "last_checked_at": "2026-12-10T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media (independent outlet)",
       "duplicate_of": null
     },
     {
