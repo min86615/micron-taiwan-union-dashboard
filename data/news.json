@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T09:23:02.166751+08:00",
-    "record_count": 1842,
+    "generated_at": "2026-12-10T11:22:39.915913+08:00",
+    "record_count": 1844,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2369",
+      "media": "中時新聞網",
+      "title": "美光勞資爭議升級！員工群組涉「恐嚇分屍」 外洩個資11人交保",
+      "url": "https://www.chinatimes.com/realtimenews/20261209005078-260402",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T23:10:00+08:00",
+      "display_at": "2026-12-09T23:10:00+08:00",
+      "listed_at": "2026-12-10T11:12:00+08:00",
+      "last_checked_at": "2026-12-10T11:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2352",
       "media": "自由時報自由財經",
@@ -2027,6 +2045,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2370",
+      "media": "Tien News 天新聞",
+      "title": "美光新工會登記案 桃市府3度發函積極釐清法律疑義",
+      "url": "https://tyenews.com/2026/12/1437672",
+      "published_date": "2026-12-04",
+      "published_at": null,
+      "display_at": "2026-12-04T12:00:00+08:00",
+      "listed_at": "2026-12-10T11:12:00+08:00",
+      "last_checked_at": "2026-12-10T11:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://tyenews.com/2026-12-1437672/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2325",
