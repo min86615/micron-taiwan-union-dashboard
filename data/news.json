@@ -1,10 +1,64 @@
 {
   "summary": {
-    "generated_at": "2026-12-10T17:24:17.673412+08:00",
-    "record_count": 1849,
+    "generated_at": "2026-12-10T19:40:19.393110+08:00",
+    "record_count": 1854,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2385",
+      "media": "NOWnews 今日新聞",
+      "title": "桃園、台中美光是否為關係企業審1個月 經濟部：無故意拖延",
+      "url": "https://www.nownews.com/news/6899760",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T18:09:30+08:00",
+      "display_at": "2026-12-10T18:09:30+08:00",
+      "listed_at": "2026-12-10T19:30:00+08:00",
+      "last_checked_at": "2026-12-10T19:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2383",
+      "media": "三立新聞網 SETN",
+      "title": "美光桃園廠勞資僵局延燒！基層組自救會赴勞動部陳情 盼新制早日拍板",
+      "url": "https://www.setn.com/news/1952863",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T18:00:00+08:00",
+      "display_at": "2026-12-10T18:00:00+08:00",
+      "listed_at": "2026-12-10T19:30:00+08:00",
+      "last_checked_at": "2026-12-10T19:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2384",
+      "media": "中央社 CNA",
+      "title": "工會質疑拖延美光關係企業認定 經部：持股架構繁複需釐清",
+      "url": "https://www.cna.com.tw/news/afe/202612100260.aspx",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T17:49:00+08:00",
+      "display_at": "2026-12-10T17:49:00+08:00",
+      "listed_at": "2026-12-10T19:30:00+08:00",
+      "last_checked_at": "2026-12-10T19:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2374",
       "media": "Newtalk 新頭殼",
@@ -33,6 +87,24 @@
       "display_at": "2026-12-10T16:23:19+08:00",
       "listed_at": "2026-12-10T17:21:00+08:00",
       "last_checked_at": "2026-12-10T17:21:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2386",
+      "media": "Newtalk 新頭殼",
+      "title": "美光、森崴、大連化工爆勞資爭議 工會怒轟經濟部回應千篇一律",
+      "url": "https://newtalk.tw/news/view/2026-12-10/1076336",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T15:11:18+08:00",
+      "display_at": "2026-12-10T15:11:18+08:00",
+      "listed_at": "2026-12-10T19:30:00+08:00",
+      "last_checked_at": "2026-12-10T19:30:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -76,6 +148,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2387",
+      "media": "工商時報（中時集團）",
+      "title": "美光、大連爆勞資糾紛 工會今赴經濟部抗議「已讀不回」",
+      "url": "https://www.ctee.com.tw/news/20261210701347-430503",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T12:40:00+08:00",
+      "display_at": "2026-12-10T12:40:00+08:00",
+      "listed_at": "2026-12-10T19:30:00+08:00",
+      "last_checked_at": "2026-12-10T19:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261210002606-260410"
     },
     {
       "id": "news-2369",
