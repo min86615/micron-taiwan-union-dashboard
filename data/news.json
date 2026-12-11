@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T23:14:05.398936+08:00",
-    "record_count": 1890,
+    "generated_at": "2026-12-12T01:18:31.446690+08:00",
+    "record_count": 1892,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -42,6 +42,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2441",
+      "media": "Yahoo News TW mirror (source line: 中時新聞網)",
+      "title": "美光工會絕食破102小時 批經濟部「已讀未回」903小時",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%B5%95%E9%A3%9F%E7%A0%B4102%E5%B0%8F%E6%99%82-%E6%89%B9%E7%B6%93%E6%BF%9F%E9%83%A8-%E5%B7%B2%E8%AE%80%E6%9C%AA%E5%9B%9E-903%E5%B0%8F%E6%99%82-091128416.html",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T17:06:28+08:00",
+      "display_at": "2026-12-11T17:06:28+08:00",
+      "listed_at": "2026-12-12T01:12:00+08:00",
+      "last_checked_at": "2026-12-12T01:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211003545-260405"
+    },
+    {
       "id": "news-2435",
       "media": "中國時報",
       "title": "美光工會絕食破102小時 批經濟部「已讀未回」903小時",
@@ -76,6 +94,24 @@
       "status": "syndicated",
       "source_type": "media (same-rewire copy, China Times newsroom)",
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211003545-260405"
+    },
+    {
+      "id": "news-2442",
+      "media": "Yahoo News TW mirror (source line: 自由時報)",
+      "title": "美光桃園工會絕食抗議第5天 籲桃市府速發工會證書",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%B5%95%E9%A3%9F%E6%8A%97%E8%AD%B0%E7%AC%AC5%E5%A4%A9-%E7%B1%B2%E6%A1%83%E5%B8%82%E5%BA%9C%E9%80%9F%E7%99%BC%E5%B7%A5%E6%9C%83%E8%AD%89%E6%9B%B8-083846589.html",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T16:38:46+08:00",
+      "display_at": "2026-12-11T16:38:46+08:00",
+      "listed_at": "2026-12-12T01:16:00+08:00",
+      "last_checked_at": "2026-12-12T01:16:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5670139"
     },
     {
       "id": "news-2434",
