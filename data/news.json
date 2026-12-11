@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T19:24:57.329554+08:00",
-    "record_count": 1889,
+    "generated_at": "2026-12-11T23:14:05.398936+08:00",
+    "record_count": 1890,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -58,6 +58,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2440",
+      "media": "工商時報 (CTEE, 中時新聞網報系)",
+      "title": "美光工會絕食破102小時 批經濟部「已讀未回」903小時",
+      "url": "https://www.ctee.com.tw/news/20261211701645-431401",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T17:06:00+08:00",
+      "display_at": "2026-12-11T17:06:00+08:00",
+      "listed_at": "2026-12-11T23:35:00+08:00",
+      "last_checked_at": "2026-12-11T23:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (same-rewire copy, China Times newsroom)",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211003545-260405"
     },
     {
       "id": "news-2434",
