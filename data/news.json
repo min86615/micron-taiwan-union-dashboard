@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T07:31:07.537948+08:00",
-    "record_count": 1873,
+    "generated_at": "2026-12-11T09:17:59.728143+08:00",
+    "record_count": 1876,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -132,6 +132,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2416",
+      "media": "自由財經 (Liberty Times Finance)",
+      "title": "美光、森崴、大連化工勞資爭議 經濟部分別回應了",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5668998",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T15:39:08+08:00",
+      "display_at": "2026-12-10T15:39:08+08:00",
+      "listed_at": "2026-12-11T09:24:00+08:00",
+      "last_checked_at": "2026-12-11T09:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2386",
       "media": "Newtalk 新頭殼",
       "title": "美光、森崴、大連化工爆勞資爭議 工會怒轟經濟部回應千篇一律",
@@ -237,6 +255,24 @@
       ],
       "status": "syndicated",
       "source_type": "media (syndicated copy)",
+      "duplicate_of": "https://www.mnews.tw/story/mm-20261210edi045"
+    },
+    {
+      "id": "news-2417",
+      "media": "鏡週刊 Mirror Media",
+      "title": "美光勞資爭議／桃園員工自救會赴勞動部遞陳情書 盼新制早日適用、勞資盡速達共識",
+      "url": "https://www.mirrormedia.mg/story/20261210edi045",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T12:00:00+08:00",
+      "display_at": "2026-12-10T12:00:00+08:00",
+      "listed_at": "2026-12-11T09:24:00+08:00",
+      "last_checked_at": "2026-12-11T09:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
       "duplicate_of": "https://www.mnews.tw/story/mm-20261210edi045"
     },
     {
@@ -17630,6 +17666,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2418",
+      "media": "民報 PeopleNews",
+      "title": "搬灌籃高手、進擊的巨人喊話 美光工會：多爭1元全台員工有份",
+      "url": "https://peoplenews.tw/articles/hot-news/63034",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-11T09:24:00+08:00",
+      "last_checked_at": "2026-12-11T09:24:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.peoplenews.tw/articles/economic-news/63034",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1967",
