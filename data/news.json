@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T05:19:40.893455+08:00",
-    "record_count": 1900,
+    "generated_at": "2026-12-12T07:23:26.113454+08:00",
+    "record_count": 1901,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2454",
+      "media": "聯合新聞網 UDN（同一記者同稿縮短版）",
+      "title": "爭議難解 美光桃園工會批政府互踢皮球",
+      "url": "https://udn.com/news/story/7324/9935305",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T00:00:00+08:00",
+      "display_at": "2026-12-12T00:00:00+08:00",
+      "listed_at": "2026-12-12T07:40:00+08:00",
+      "last_checked_at": "2026-12-12T07:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9934874"
+    },
     {
       "id": "news-2432",
       "media": "ETtoday 新聞雲",
