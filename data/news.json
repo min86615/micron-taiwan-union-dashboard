@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T09:17:59.728143+08:00",
-    "record_count": 1876,
+    "generated_at": "2026-12-11T11:20:45.981792+08:00",
+    "record_count": 1878,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2419",
+      "media": "China Times (中時新聞網)",
+      "title": "經部宣稱美光持股複雜 工會：明顯具有從屬關係",
+      "url": "https://www.chinatimes.com/realtimenews/20261211001809-260405",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T10:34:03+08:00",
+      "display_at": "2026-12-11T10:34:03+08:00",
+      "listed_at": "2026-12-11T11:35:00+08:00",
+      "last_checked_at": "2026-12-11T11:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2385",
       "media": "NOWnews 今日新聞",
@@ -255,6 +273,24 @@
       ],
       "status": "syndicated",
       "source_type": "media (syndicated copy)",
+      "duplicate_of": "https://www.mnews.tw/story/mm-20261210edi045"
+    },
+    {
+      "id": "news-2420",
+      "media": "LINE TODAY platform copy of Mirror Media (鏡週刊)",
+      "title": "美光勞資爭議／桃園員工自救會赴勞動部遞陳情書 盼新制早日適用、勞資盡速達共識",
+      "url": "https://today.line.me/tw/v3/article/9mw1Zxq",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T12:00:00+08:00",
+      "display_at": "2026-12-10T12:00:00+08:00",
+      "listed_at": "2026-12-11T11:35:00+08:00",
+      "last_checked_at": "2026-12-11T11:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (platform copy)",
       "duplicate_of": "https://www.mnews.tw/story/mm-20261210edi045"
     },
     {
