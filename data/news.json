@@ -1,10 +1,82 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T17:19:23.988328+08:00",
-    "record_count": 1882,
+    "generated_at": "2026-12-11T19:24:57.329554+08:00",
+    "record_count": 1889,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2432",
+      "media": "ETtoday 新聞雲",
+      "title": "美光工會絕食抗議第5天 市府前陳情籲儘速核發放工會證書",
+      "url": "https://www.ettoday.net/news/20261211/3287310.htm",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T18:01:00+08:00",
+      "display_at": "2026-12-11T18:01:00+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2433",
+      "media": "聯合報",
+      "title": "美光桃園工會幹部絕食抗議逾100小時 桃市府強調立場不變",
+      "url": "https://udn.com/news/story/7240/9934874",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T17:29:44+08:00",
+      "display_at": "2026-12-11T17:29:44+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2435",
+      "media": "中國時報",
+      "title": "美光工會絕食破102小時 批經濟部「已讀未回」903小時",
+      "url": "https://www.chinatimes.com/realtimenews/20261211003545-260405",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T17:06:28+08:00",
+      "display_at": "2026-12-11T17:06:28+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2434",
+      "media": "自由時報經濟新聞",
+      "title": "美光桃園工會絕食抗議第5天 籲桃市府速發工會證書",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670139",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T16:38:46+08:00",
+      "display_at": "2026-12-11T16:38:46+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2421",
       "media": "Newtalk新聞",
@@ -9341,6 +9413,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2436",
+      "media": "中國時報簡体版",
+      "title": "「签保密才给奖金？」 美光澄清：从未要求个别员工签署",
+      "url": "https://www.chinatimes.com/cn/realtimenews/20261112004802-260410",
+      "published_date": "2026-11-12",
+      "published_at": "2026-11-12T19:58:00+08:00",
+      "display_at": "2026-11-12T19:58:00+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media (same-article CN-language version)",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261112004802-260410"
+    },
+    {
       "id": "news-1281",
       "media": "鏡報 Mirror Daily",
       "title": "不簽協議就沒獎金？美光駁桃園工會指控 揭協商中止原因",
@@ -17796,6 +17886,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2439",
+      "media": "docomo topics（Reuters 轉載）",
+      "title": "米マイクロン、27年から全世界で業績連動報酬導入へ 台湾労組の圧力受け",
+      "url": "https://topics.smt.docomo.ne.jp/article/reuters/business/reuters-20261023004",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy of Reuters master)",
+      "duplicate_of": "https://www.reuters.com/technology/micron-introduces-quarterly-employee-bonus-tied-profits-2026-10-22/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2418",
       "media": "民報 PeopleNews",
       "title": "搬灌籃高手、進擊的巨人喊話 美光工會：多爭1元全台員工有份",
@@ -21842,6 +21951,26 @@
       "topics": [
         "工會／勞資",
         "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2437",
+      "media": "鉅亨網",
+      "title": "台灣美光罷工危機升溫！台中桃園兩廠工會同步動員 22日迎關鍵調解",
+      "url": "https://news.cnyes.com/news/id/6634036",
+      "published_date": "2026-10-20",
+      "published_at": "2026-10-20T11:14:48+08:00",
+      "display_at": "2026-10-20T11:14:48+08:00",
+      "listed_at": "2026-12-11T19:25:00+08:00",
+      "last_checked_at": "2026-12-11T19:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
       ],
       "status": "reported",
       "source_type": "media",
