@@ -1,12 +1,12 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T13:42:17.725189+08:00",
+    "generated_at": "2026-12-11T15:34:04.901359+08:00",
     "record_count": 1881,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
     {
-      "id": "news-2422",
+      "id": "news-2421",
       "media": "Newtalk新聞",
       "title": "美光工會絕食逾百小時促發成立證書 審核進度仍卡關",
       "url": "https://newtalk.tw/news/view/2026-12-11/1076465",
@@ -24,7 +24,7 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2423",
+      "id": "news-2422",
       "media": "LINE TODAY (轉載 Newtalk新聞)",
       "title": "美光工會絕食逾百小時促發成立證書 審核進度仍卡關",
       "url": "https://today.line.me/tw/v3/article/PGYklER",
@@ -51,7 +51,7 @@
       "published_at": "2026-12-11T10:34:03+08:00",
       "display_at": "2026-12-11T10:34:03+08:00",
       "listed_at": "2026-12-11T11:35:00+08:00",
-      "last_checked_at": "2026-12-11T11:35:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -195,7 +195,7 @@
       "published_at": "2026-12-10T15:39:08+08:00",
       "display_at": "2026-12-10T15:39:08+08:00",
       "listed_at": "2026-12-11T09:24:00+08:00",
-      "last_checked_at": "2026-12-11T09:24:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -285,7 +285,7 @@
       "published_at": "2026-12-10T12:40:00+08:00",
       "display_at": "2026-12-10T12:40:00+08:00",
       "listed_at": "2026-12-10T19:30:00+08:00",
-      "last_checked_at": "2026-12-10T19:30:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -313,7 +313,7 @@
       "duplicate_of": "https://www.mnews.tw/story/mm-20261210edi045"
     },
     {
-      "id": "news-2420",
+      "id": "news-2428",
       "media": "LINE TODAY platform copy of Mirror Media (鏡週刊)",
       "title": "美光勞資爭議／桃園員工自救會赴勞動部遞陳情書 盼新制早日適用、勞資盡速達共識",
       "url": "https://today.line.me/tw/v3/article/9mw1Zxq",
@@ -321,7 +321,7 @@
       "published_at": "2026-12-10T12:00:00+08:00",
       "display_at": "2026-12-10T12:00:00+08:00",
       "listed_at": "2026-12-11T11:35:00+08:00",
-      "last_checked_at": "2026-12-11T11:35:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -460,7 +460,7 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2424",
+      "id": "news-2423",
       "media": "鏡報 Mirror Daily",
       "title": "美光工會絕食抗議、質疑兩家公司突換董座　公司揭原因：盧東暉升任全球資深副總裁",
       "url": "https://mirrordaily.news/story/103042",
@@ -602,6 +602,25 @@
       "status": "reported",
       "source_type": "media (independent outlet)",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2427",
+      "media": "Yahoo!新聞（鏡週刊 mirror）",
+      "title": "美光勞資爭議／絕食逾55小時：輪班日夜顛倒讓我習慣空腹",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0-%E7%B5%95%E9%A3%9F%E9%80%BE55%E5%B0%8F%E6%99%82-%E6%97%A5%E5%A4%9C%E9%A1%9B%E5%80%92%E8%AE%93%E6%88%91%E7%BF%92%E6%85%A3%E7%A9%BA%E8%85%B9-070400225.html",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-11T15:00:00+08:00",
+      "last_checked_at": "2026-12-11T15:00:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrormedia.mg/story/20261209-236pol-144523",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2408",
@@ -1171,7 +1190,7 @@
       "published_at": "2026-12-07T14:14:00+08:00",
       "display_at": "2026-12-07T14:14:00+08:00",
       "listed_at": "2026-12-07T17:21:24+08:00",
-      "last_checked_at": "2026-12-07T17:21:24+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -2676,7 +2695,7 @@
       "published_at": null,
       "display_at": "2026-12-04T12:00:00+08:00",
       "listed_at": "2026-12-08T15:45:00+08:00",
-      "last_checked_at": "2026-12-08T15:45:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資",
@@ -17767,7 +17786,7 @@
       "published_at": null,
       "display_at": "2026-10-22T12:00:00+08:00",
       "listed_at": "2026-12-11T09:24:00+08:00",
-      "last_checked_at": "2026-12-11T09:24:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -33210,7 +33229,7 @@
       "published_at": null,
       "display_at": null,
       "listed_at": "2026-12-08T01:21:24+08:00",
-      "last_checked_at": "2026-12-08T01:21:24+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
       "language": "EN",
       "topics": [
         "工會／勞資",
@@ -33604,26 +33623,6 @@
       "language": "TW",
       "topics": [
         "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
-    },
-    {
-      "id": "news-1854",
-      "media": "Tech Frontier (techfrontier.jp, JP industry analysis)",
-      "title": "Micron台湾でのスト投票、AIブーム下のメモリ供給を試す",
-      "url": "https://techfrontier.jp/jp/a/micron-taiwan-strike-vote-tests-memory-supply-ai-boom-2608.html",
-      "published_date": null,
-      "published_at": null,
-      "display_at": null,
-      "listed_at": "2026-11-30T03:25:00+08:00",
-      "last_checked_at": "2026-11-30T03:25:00+08:00",
-      "language": "JP",
-      "topics": [
-        "罷工",
-        "記憶體／HBM"
       ],
       "status": "reported",
       "source_type": "media",
