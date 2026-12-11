@@ -1,10 +1,47 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T11:20:45.981792+08:00",
-    "record_count": 1878,
+    "generated_at": "2026-12-11T13:42:17.725189+08:00",
+    "record_count": 1881,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2422",
+      "media": "Newtalk新聞",
+      "title": "美光工會絕食逾百小時促發成立證書 審核進度仍卡關",
+      "url": "https://newtalk.tw/news/view/2026-12-11/1076465",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T11:06:00+08:00",
+      "display_at": "2026-12-11T11:06:00+08:00",
+      "listed_at": "2026-12-11T13:40:00+08:00",
+      "last_checked_at": "2026-12-11T13:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2423",
+      "media": "LINE TODAY (轉載 Newtalk新聞)",
+      "title": "美光工會絕食逾百小時促發成立證書 審核進度仍卡關",
+      "url": "https://today.line.me/tw/v3/article/PGYklER",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-11T11:06:00+08:00",
+      "listed_at": "2026-12-11T13:40:00+08:00",
+      "last_checked_at": "2026-12-11T13:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (syndicated copy)",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-11/1076465",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
     {
       "id": "news-2419",
       "media": "China Times (中時新聞網)",
@@ -420,6 +457,24 @@
       ],
       "status": "reported",
       "source_type": "media (independent outlet)",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2424",
+      "media": "鏡報 Mirror Daily",
+      "title": "美光工會絕食抗議、質疑兩家公司突換董座　公司揭原因：盧東暉升任全球資深副總裁",
+      "url": "https://mirrordaily.news/story/103042",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T20:25:00+08:00",
+      "display_at": "2026-12-09T20:25:00+08:00",
+      "listed_at": "2026-12-11T13:40:00+08:00",
+      "last_checked_at": "2026-12-11T13:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
       "duplicate_of": null
     },
     {
