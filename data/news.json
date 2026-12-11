@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-11T15:34:04.901359+08:00",
-    "record_count": 1881,
+    "generated_at": "2026-12-11T17:19:23.988328+08:00",
+    "record_count": 1882,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -59,6 +59,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2429",
+      "media": "工商時報 (CTEE, 中時新聞網報系)",
+      "title": "經部宣稱美光持股複雜 工會：明顯具有從屬關係",
+      "url": "https://www.ctee.com.tw/news/20261211700852-431401",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T10:34:00+08:00",
+      "display_at": "2026-12-11T10:34:00+08:00",
+      "listed_at": "2026-12-11T17:30:00+08:00",
+      "last_checked_at": "2026-12-11T17:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211001809-260405"
     },
     {
       "id": "news-2385",
