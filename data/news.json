@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T03:18:39.389607+08:00",
-    "record_count": 1894,
+    "generated_at": "2026-12-12T05:19:40.893455+08:00",
+    "record_count": 1900,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -22,6 +22,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2450",
+      "media": "經濟日報 UDN money（同報系，同一文章 ID）",
+      "title": "美光桃園工會幹部絕食抗議逾100小時 桃市府強調立場不變",
+      "url": "https://money.udn.com/money/story/7307/9934874",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T17:29:44+08:00",
+      "display_at": "2026-12-11T17:29:44+08:00",
+      "listed_at": "2026-12-12T05:12:00+08:00",
+      "last_checked_at": "2026-12-12T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9934874"
     },
     {
       "id": "news-2433",
@@ -205,6 +223,24 @@
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211001809-260405"
     },
     {
+      "id": "news-2452",
+      "media": "NOWnews AMP（平台 AMP 副本，來源：NOWnews 主紀錄）",
+      "title": "桃園、台中美光是否為關係企業審1個月 經濟部：無故意拖延",
+      "url": "https://nownews.com/amp/news/6899760",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T18:09:30+08:00",
+      "display_at": "2026-12-10T18:09:30+08:00",
+      "listed_at": "2026-12-12T05:12:00+08:00",
+      "last_checked_at": "2026-12-12T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.nownews.com/news/6899760"
+    },
+    {
       "id": "news-2385",
       "media": "NOWnews 今日新聞",
       "title": "桃園、台中美光是否為關係企業審1個月 經濟部：無故意拖延",
@@ -275,6 +311,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2451",
+      "media": "經濟日報 UDN money（轉載中央社）",
+      "title": "工會質疑拖延美光關係企業認定 經部：持股架構繁複需釐清",
+      "url": "https://money.udn.com/money/story/7307/9932673",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T17:49:00+08:00",
+      "display_at": "2026-12-10T17:49:00+08:00",
+      "listed_at": "2026-12-12T05:12:00+08:00",
+      "last_checked_at": "2026-12-12T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612100260.aspx"
     },
     {
       "id": "news-2384",
@@ -1098,6 +1152,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2447",
+      "media": "LINE TODAY（平台转载，来源：科技新报）",
+      "title": "跨廠工會遲未獲准，美光工會幹部在桃園市府前絕食抗議",
+      "url": "https://today.line.me/tw/v3/article/WBO3B2Q",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T14:10:00+08:00",
+      "display_at": "2026-12-08T14:10:00+08:00",
+      "listed_at": "2026-12-12T05:12:00+08:00",
+      "last_checked_at": "2026-12-12T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "platform_aggregator",
+      "duplicate_of": "https://finance.technews.tw/2026-12-08/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall"
     },
     {
       "id": "news-2413",
@@ -19480,6 +19552,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2449",
+      "media": "恩奇新聞 anuenews（鉅亨網子站，转载中央社系主稿）",
+      "title": "美光桃園工會今起罷工24小時 公司：持續溝通並誠信協商",
+      "url": "https://anuenews.cnyes.com/news/id/6635643",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T03:37:25+00:00",
+      "display_at": "2026-10-22T03:37:25+00:00",
+      "listed_at": "2026-12-12T05:12:00+08:00",
+      "last_checked_at": "2026-12-12T05:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6635643"
+    },
+    {
       "id": "news-0573",
       "media": "鉅亨網",
       "title": "美光桃園工會今起罷工24小時 公司：持續溝通並誠信協商",
@@ -33247,6 +33338,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2448",
+      "media": "MSN（en-US，平台转载，来源：Tom's Hardware）",
+      "title": "Micron Taiwan union leaders launch indefinite hunger strike targeting Taoyuan City Hall",
+      "url": "https://msn.com/en-us/news/other/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall/ar-AA2j2W5x",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-12T05:12:00+08:00",
+      "last_checked_at": "2026-12-12T05:12:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "platform_aggregator",
+      "duplicate_of": "https://tomshardware.com/pc-components/dram/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall-city-hasnt-recognized-new-cross-site-union-despite-profit-share-agreement-with-workers",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2397",
