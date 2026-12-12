@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T19:32:51.492345+08:00",
-    "record_count": 1912,
+    "generated_at": "2026-12-12T23:14:31.176214+08:00",
+    "record_count": 1913,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2480",
+      "media": "自由時報財經新聞",
+      "title": "美光勞資戰鬧僵、工會絕食逼協商 胡采蘋重話質疑：桃產總到底想要什麼？",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670705",
+      "published_date": "2026-12-12",
+      "published_at": "2026-12-12T11:58:37+08:00",
+      "display_at": "2026-12-12T11:58:37+08:00",
+      "listed_at": "2026-12-12T23:30:00+08:00",
+      "last_checked_at": "2026-12-12T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media (opinion/commentary reporting a Facebook post by 胡采蘋; no original reporting or new labor facts)",
+      "duplicate_of": null
+    },
     {
       "id": "news-2454",
       "media": "聯合新聞網 UDN（同一記者同稿縮短版）",
