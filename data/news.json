@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T07:23:26.113454+08:00",
-    "record_count": 1901,
+    "generated_at": "2026-12-12T09:15:30.081325+08:00",
+    "record_count": 1902,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -130,6 +130,24 @@
       "status": "syndicated",
       "source_type": "media (same-rewire copy, China Times newsroom)",
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211003545-260405"
+    },
+    {
+      "id": "news-2458",
+      "media": "自由時報（經濟日報網 stock.ltn.com.tw，同稿副本）",
+      "title": "美光桃園工會絕食抗議第5天 籲桃市府速發工會證書",
+      "url": "https://stock.ltn.com.tw/article/yet5d2q5rtw5",
+      "published_date": "2026-12-11",
+      "published_at": "2026-12-11T16:38:46+08:00",
+      "display_at": "2026-12-11T16:38:46+08:00",
+      "listed_at": "2026-12-12T09:30:00+08:00",
+      "last_checked_at": "2026-12-12T09:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5670139"
     },
     {
       "id": "news-2442",
