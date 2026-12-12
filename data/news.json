@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T15:14:53.045963+08:00",
-    "record_count": 1907,
+    "generated_at": "2026-12-12T15:20:32.523479+08:00",
+    "record_count": 1908,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -31999,6 +31999,27 @@
       "status": "reported",
       "source_type": "original_source",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2468",
+      "media": "FutuNews (Futubull flash; machine-translated, third-party software)",
+      "title": "Micron Technology Taiwan Union: They will initiate a strike unless reforms to the bonus system are agreed upon.",
+      "url": "https://news.futunn.com/en/flash/20701500/micron-technology-taiwan-union-they-will-initiate-a-strike-unless",
+      "published_date": "2026-09-01",
+      "published_at": null,
+      "display_at": "2026-09-01T12:00:00+08:00",
+      "listed_at": "2026-12-12T15:35:00+08:00",
+      "last_checked_at": "2026-12-12T15:35:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated (machine-translated flash copy)",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/microns-taiwan-unions-threaten-strike-over-bonus-dispute-2026-09-01",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2465",
