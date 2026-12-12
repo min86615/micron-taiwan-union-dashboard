@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T09:15:30.081325+08:00",
-    "record_count": 1902,
+    "generated_at": "2026-12-12T11:38:58.070878+08:00",
+    "record_count": 1904,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -184,6 +184,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2461",
+      "media": "記者爆料網（合作媒體，綜合報導）",
+      "title": "美光工會絕食破百小時！控經濟部已讀不回903小時",
+      "url": "https://tcpttw.com/article/0a3c9d4f-4c94-48c7-8d5c-f5709aa12b9c",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "display_at": "2026-12-11T12:00:00+08:00",
+      "listed_at": "2026-12-12T11:22:00+08:00",
+      "last_checked_at": "2026-12-12T11:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2421",
@@ -2676,6 +2695,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2462",
+      "media": "Yahoo奇新聞（中央社 CNA 稿件轉載）",
+      "title": "美光：盼桃園工會12/7前回覆獎酬方案 確認首季獎金",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89-%E7%9B%BC%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%8312-7%E5%89%8D%E5%9B%9E%E8%A6%86%E7%8D%8E%E9%85%AC%E6%96%B9%E6%A1%88-%E7%A2%BA%E8%AA%8D%E9%A6%96%E5%AD%A3%E7%8D%8E%E9%87%91-082324538.html",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:23:00+08:00",
+      "display_at": "2026-12-04T16:23:00+08:00",
+      "listed_at": "2026-12-12T11:26:00+08:00",
+      "last_checked_at": "2026-12-12T11:26:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media (syndicated copy)",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612040181.aspx"
     },
     {
       "id": "news-2062",
