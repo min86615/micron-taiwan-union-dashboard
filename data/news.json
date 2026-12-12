@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-12T11:38:58.070878+08:00",
-    "record_count": 1904,
+    "generated_at": "2026-12-12T15:14:53.045963+08:00",
+    "record_count": 1907,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -20302,6 +20302,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2466",
+      "media": "The Standard (HK) / Reuters",
+      "title": "Micron, Taiwan union sign deal, withdraw from mediation",
+      "url": "https://www.thestandard.com.hk/china/article/346078/Micron-Taiwan-union-sign-deal-withdraw-from-mediation",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-12T15:20:00+08:00",
+      "last_checked_at": "2026-12-12T15:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-says-it-has-reached-agreement-with-taiwan-union-2026-10-21/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2281",
       "media": "マイナビニュース TECH+",
       "title": "Micron、台湾で2番目となる先端パッケージング工場を稼働　HBMは2027年分まで完売",
@@ -31981,6 +32001,27 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2465",
+      "media": "MarketScreener / Reuters",
+      "title": "Micron's Taiwan unions threaten strike over bonus dispute",
+      "url": "https://www.marketscreener.com/news/micron-s-taiwan-unions-threaten-strike-over-bonus-dispute-ce7858dddf88f626",
+      "published_date": "2026-09-01",
+      "published_at": null,
+      "display_at": "2026-09-01T12:00:00+08:00",
+      "listed_at": "2026-12-12T15:20:00+08:00",
+      "last_checked_at": "2026-12-12T15:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/microns-taiwan-unions-threaten-strike-over-bonus-dispute-2026-09-01",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1736",
       "media": "Futu News flash (news.futunn.com, Futu)",
       "title": "美光科技中国台湾工会：除非同意对奖金制度进行改革，否则他们将发起罢工",
@@ -33034,6 +33075,25 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2467",
+      "media": "UPI / Asia Today (translated)",
+      "title": "Japan backs Micron AI memory push in Hiroshima",
+      "url": "https://www.upi.com/Top_News/World-News/2026-07-05/japan-hiroshima-micron-hbm-semiconductors/8401783301679/",
+      "published_date": "2026-07-05",
+      "published_at": null,
+      "display_at": "2026-07-05T12:00:00+08:00",
+      "listed_at": "2026-12-12T15:20:00+08:00",
+      "last_checked_at": "2026-12-12T15:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media (translated independent piece)",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
