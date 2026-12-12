@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-13T01:18:01.804680+08:00",
-    "record_count": 1915,
+    "generated_at": "2026-12-13T04:00:50.982304+08:00",
+    "record_count": 1916,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -33604,6 +33604,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2487",
+      "media": "自由時報（amp 路徑變體，paper 版原文）",
+      "title": "籌組工會送件41天未核證 台灣美光工會代表絕食抗議",
+      "url": "https://news.ltn.com.tw/amp/news/life/paper/1781470",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-13T03:45:00+08:00",
+      "last_checked_at": "2026-12-13T03:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (amp path variant of recorded paper-edition master news-2264)",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/paper/1781470",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2472",
