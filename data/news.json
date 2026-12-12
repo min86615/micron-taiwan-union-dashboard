@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-13T04:00:50.982304+08:00",
-    "record_count": 1916,
+    "generated_at": "2026-12-13T07:21:15.872686+08:00",
+    "record_count": 1917,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -19467,6 +19467,25 @@
       "display_at": "2026-10-22T11:51:00+08:00",
       "listed_at": "2026-10-22T17:09:27+08:00",
       "last_checked_at": "2026-10-22T17:09:27+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2488",
+      "media": "TVBS新聞網（科技）",
+      "title": "半夜開會、12hrs輪班！美光桃園工會怒吼「血汗換利潤」 今發動罷工",
+      "url": "https://news.tvbs.com.tw/tech/4039563",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T11:49:25+08:00",
+      "display_at": "2026-10-22T11:49:25+08:00",
+      "listed_at": "2026-12-13T07:12:00+08:00",
+      "last_checked_at": "2026-12-13T07:12:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資",
