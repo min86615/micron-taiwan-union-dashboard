@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-13T07:34:18.234341+08:00",
-    "record_count": 1918,
+    "generated_at": "2026-12-13T15:37:58.893907+08:00",
+    "record_count": 1920,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -1336,6 +1336,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2493",
+      "media": "太報 via LINE TODAY mirror",
+      "title": "美光桃園工會絕食邁入第30小時！台中代表北上聲援",
+      "url": "https://today.line.me/tw/v3/article/WBO305L",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "display_at": "2026-12-08T12:00:00+08:00",
+      "listed_at": "2026-12-13T15:15:00+08:00",
+      "last_checked_at": "2026-12-13T15:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.taisounds.com/news/content/76/314190",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2492",
+      "media": "太報 TaiSounds",
+      "title": "美光桃園工會絕食邁入第30小時！台中代表北上聲援",
+      "url": "https://www.taisounds.com/news/content/76/314190",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "display_at": "2026-12-08T12:00:00+08:00",
+      "listed_at": "2026-12-13T15:15:00+08:00",
+      "last_checked_at": "2026-12-13T15:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2445",
