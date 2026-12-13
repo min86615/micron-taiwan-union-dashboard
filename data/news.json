@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T03:48:37.077844+08:00",
-    "record_count": 1923,
+    "generated_at": "2026-12-14T07:17:16.757257+08:00",
+    "record_count": 1925,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -2697,6 +2697,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2522",
+      "media": "Liberty Times Finance / 自由財經",
+      "title": "美光桃園工會調解破局 7日起桃市府前無限期絕食",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5663155/print",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:42:42+08:00",
+      "display_at": "2026-12-04T16:42:42+08:00",
+      "listed_at": "2026-12-14T07:22:00+08:00",
+      "last_checked_at": "2026-12-14T07:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5663155"
     },
     {
       "id": "news-2203",
@@ -15710,6 +15729,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2523",
+      "media": "NOWnews",
+      "title": "美光工會質疑勞資協議效力！勞動部：可循司法民事訴訟途徑處理",
+      "url": "https://nownews.com/amp/news/6887319",
+      "published_date": "2026-10-28",
+      "published_at": "2026-10-28T16:39:35+08:00",
+      "display_at": "2026-10-28T16:39:35+08:00",
+      "listed_at": "2026-12-14T07:22:00+08:00",
+      "last_checked_at": "2026-12-14T07:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.nownews.com/news/6887319"
     },
     {
       "id": "news-0678",
