@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T13:52:43.455603+08:00",
-    "record_count": 1930,
+    "generated_at": "2026-12-14T15:28:30.820163+08:00",
+    "record_count": 1932,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2538",
+      "media": "經濟日報 UDN（轉載中央社）",
+      "title": "美光桃園工會結束絕食行動 12/18 勞資調解會議",
+      "url": "https://money.udn.com/money/story/5612/9938846",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T12:22:13+08:00",
+      "display_at": "2026-12-14T12:22:13+08:00",
+      "listed_at": "2026-12-14T15:25:00+08:00",
+      "last_checked_at": "2026-12-14T15:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx"
+    },
     {
       "id": "news-2527",
       "media": "中央通訊社 CNA",
@@ -23,6 +42,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2539",
+      "media": "公民行動影音紀錄資料庫 CivilMedia（社運發電機，刊登社運團體新聞稿）",
+      "title": "【新聞稿】美光勞資協商四大問題！桃園工會絕食行動宣告結束，全力準備18日調解",
+      "url": "https://www.civilmedia.tw/archives/142596",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "display_at": "2026-12-14T12:00:00+08:00",
+      "listed_at": "2026-12-14T15:30:00+08:00",
+      "last_checked_at": "2026-12-14T15:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media (union press release published on an open civil-society platform)",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2535",
