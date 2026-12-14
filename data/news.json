@@ -1,10 +1,66 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T09:20:34.412871+08:00",
-    "record_count": 1927,
+    "generated_at": "2026-12-14T13:52:43.455603+08:00",
+    "record_count": 1930,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2527",
+      "media": "中央通訊社 CNA",
+      "title": "美光桃園工會結束絕食行動 12/18勞資調解會議",
+      "url": "https://www.cna.com.tw/news/afe/202612140081.aspx",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T12:14:00+08:00",
+      "display_at": "2026-12-14T12:14:00+08:00",
+      "listed_at": "2026-12-14T13:30:00+08:00",
+      "last_checked_at": "2026-12-14T13:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2535",
+      "media": "中央廣播電臺 RFO（经 LINE 官方 publisher 渠道核驗全文）",
+      "title": "美光工會結束168小時絕食 控勞資協商四大問題盼18日達成共識",
+      "url": "https://today.line.me/tw/v3/article/j79BwoD",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T11:32:00+08:00",
+      "display_at": "2026-12-14T11:32:00+08:00",
+      "listed_at": "2026-12-14T13:36:00+08:00",
+      "last_checked_at": "2026-12-14T13:36:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2528",
+      "media": "Newtalk 新新聞",
+      "title": "絕食168小時未獲政府回應 美光桃園工會宣告結束絕食、備戰周五調解會",
+      "url": "https://newtalk.tw/news/view/2026-12-14/1076846",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T03:46:05+00:00",
+      "display_at": "2026-12-14T03:46:05+00:00",
+      "listed_at": "2026-12-14T13:25:00+08:00",
+      "last_checked_at": "2026-12-14T13:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2480",
       "media": "自由時報財經新聞",
