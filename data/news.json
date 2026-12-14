@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T07:17:16.757257+08:00",
-    "record_count": 1925,
+    "generated_at": "2026-12-14T09:20:34.412871+08:00",
+    "record_count": 1927,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -7392,6 +7392,25 @@
       "topics": [
         "工會／勞資",
         "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2525",
+      "media": "克新聞 Knews (TW)",
+      "title": "不滿9幹部私簽協議！美光員工北上政院陳情 要求公開全文否則作廢",
+      "url": "https://www.knews.com.tw/news/06E295150E801661ABD9B374FD14ED2F",
+      "published_date": "2026-11-18",
+      "published_at": null,
+      "display_at": "2026-11-18T12:00:00+08:00",
+      "listed_at": "2026-12-14T09:20:00+08:00",
+      "last_checked_at": "2026-12-14T09:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
       ],
       "status": "reported",
       "source_type": "media",
@@ -32260,6 +32279,27 @@
       "status": "reported",
       "source_type": "original_source",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2526",
+      "media": "FutuNews (Futubull flash HK; machine-translated, third-party software)",
+      "title": "美光科技在臺灣的工會表示，除非這家美國芯片製造商同意調整獎金方案，否則他們將走向罷工。（Futu flash 機器翻譯）",
+      "url": "https://news.futunn.com/hk/flash/20701492/micron-technology-s-workers-unions-in-taiwan-say-they-are",
+      "published_date": "2026-09-01",
+      "published_at": null,
+      "display_at": "2026-09-01T12:00:00+08:00",
+      "listed_at": "2026-12-14T09:22:00+08:00",
+      "last_checked_at": "2026-12-14T09:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/microns-taiwan-unions-threaten-strike-over-bonus-dispute-2026-09-01",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2468",
