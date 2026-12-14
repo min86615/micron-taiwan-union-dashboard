@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T15:28:30.820163+08:00",
-    "record_count": 1932,
+    "generated_at": "2026-12-14T17:22:05.359741+08:00",
+    "record_count": 1933,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -23,6 +23,26 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx"
+    },
+    {
+      "id": "news-2540",
+      "media": "Yahoo股市（tw.stock.yahoo.com 鏡像轉載页，来源中央社 CNA）",
+      "title": "美光桃園工會結束絕食行動 12/18勞資調解會議",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%B5%90%E6%9D%9F%E7%B5%95%E9%A3%9F%E8%A1%8C%E5%8B%95-12-18%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E6%9C%83%E8%AD%B0-041511607.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-14T12:14:00+08:00",
+      "listed_at": "2026-12-14T17:20:00+08:00",
+      "last_checked_at": "2026-12-14T17:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "platform mirror copy",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2527",
