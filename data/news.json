@@ -1,10 +1,66 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T17:22:05.359741+08:00",
-    "record_count": 1933,
+    "generated_at": "2026-12-14T21:28:51.757468+08:00",
+    "record_count": 1941,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2549",
+      "media": "中國時報 China Times（旺得富/中時即時）",
+      "title": "98.2％反對率有盲點？內部揭台中美光僅37％員工投不同意",
+      "url": "https://www.chinatimes.com/realtimenews/20261214003029-260405",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T14:52:00+08:00",
+      "display_at": "2026-12-14T14:52:00+08:00",
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2544",
+      "media": "公視新聞 PNN",
+      "title": "美光桃園工會結束絕食抗爭 勞資爭議調解會12/18進行",
+      "url": "https://news.pts.org.tw/article/839915",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T12:35:09+08:00",
+      "display_at": "2026-12-14T12:35:09+08:00",
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2545",
+      "media": "經濟日報 UDN（轉載中央社）",
+      "title": "美光桃園工會結束絕食行動 12月18日勞資調解會議",
+      "url": "https://udn.com/news/story/7241/9938846",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T12:22:13+08:00",
+      "display_at": "2026-12-14T12:22:13+08:00",
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx"
+    },
     {
       "id": "news-2538",
       "media": "經濟日報 UDN（轉載中央社）",
@@ -62,6 +118,65 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2548",
+      "media": "中央社 CNA（全球晚間新聞影音，節目集數頁）",
+      "title": "2026/12/14 中央社全球晚間新聞（含「美光工會結束絕食 18日迎接勞資調解」條目）",
+      "url": "https://www.cna.com.tw/video/globalview/4357883",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "display_at": "2026-12-14T12:00:00+08:00",
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media (video bulletin)",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2551",
+      "media": "Yahoo News mirror（404 at origin this round: path resolves to Yahoo landing page）",
+      "title": "美光工會結束168小時絕食 備戰12/18調解",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%B5%90%E6%9D%91168%E5%B0%8F%E6%99%82%E7%B5%95%E9%A3%9F-%E5%82%99%E6%88%B012-18%E8%AA%BF%E8%A7%A3-034100062.html",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "display_at": "2026-12-14T12:00:00+08:00",
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator mirror (discovery only; original is Mirror Media news-2550)",
+      "duplicate_of": "https://mirrormedia.mg/story/20261214-236pol-112925",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2550",
+      "media": "LINE TODAY（聚合，來源：太報 TBC）",
+      "title": "美光工會宣告絕食結束 4822名台中員工反對工會片面簽署方案",
+      "url": "https://today.line.me/tw/v3/article/DRqoMDp",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "display_at": "2026-12-14T12:00:00+08:00",
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator (discovery only; original is 太報/TBC article)",
+      "duplicate_of": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E5%AE%A3%E5%91%8A%E7%B5%95%E9%A3%9F%E7%B5%90%E6%9D%9F-4822%E5%90%8D%E5%8F%B0%E4%B8%AD%E5%93%A1%E5%B7%A5%E5%8F%8D%E5%B0%8D%E5%B7%A5%E6%9C%83%E7%89%87%E9%9D%A2%E7%B0%BD%E7%BD%B2%E6%96%B9%E6%A1%88-041119512.html",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2539",
@@ -33909,6 +34024,46 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2546",
+      "media": "鏡週刊 Mirror Media",
+      "title": "美光工會結束168小時絕食 備戰12/18調解",
+      "url": "https://mirrormedia.mg/story/20261214-236pol-112925",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2547",
+      "media": "中央社 CNA（影音，YouTube 嵌入）",
+      "title": "美光桃園工會宣布結束絕食 備戰12/18舉行勞資調解會議",
+      "url": "https://www.cna.com.tw/video/news/4357877",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-14T21:25:00+08:00",
+      "last_checked_at": "2026-12-14T21:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media (video)",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2517",
