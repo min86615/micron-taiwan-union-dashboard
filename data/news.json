@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-15T01:37:03.281478+08:00",
-    "record_count": 1946,
+    "generated_at": "2026-12-15T07:27:26.315411+08:00",
+    "record_count": 1947,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -174,6 +174,25 @@
       "status": "syndicated",
       "source_type": "aggregator_mirror",
       "duplicate_of": "https://taisounds.com/news/content/76/315123"
+    },
+    {
+      "id": "news-2558",
+      "media": "中國時報 China Times（同一文章 ID 的財經頻道 URL 變體）",
+      "title": "98.2％反對率有盲點？內部揭台中美光僅37％員工投不同意",
+      "url": "https://chinatimes.com/realtimenews/20261214003029-260410",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "display_at": "2026-12-14T12:00:00+08:00",
+      "listed_at": "2026-12-15T07:45:00+08:00",
+      "last_checked_at": "2026-12-15T07:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media（同稿副本／同一主文 URL 變體）",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261214003029-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2548",
