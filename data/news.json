@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-14T21:28:51.757468+08:00",
-    "record_count": 1941,
+    "generated_at": "2026-12-15T01:27:23.469961+08:00",
+    "record_count": 1945,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -79,6 +79,26 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx"
+    },
+    {
+      "id": "news-2554",
+      "media": "EBC Focus 財經（轉稿，來源：中央社）",
+      "title": "美光桃園工會絕食168小時喊停！ 12／18將與公司調解",
+      "url": "https://fnc.ebc.net.tw/fncnews/headline/224683",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-14T12:14:00+08:00",
+      "listed_at": "2026-12-15T01:15:00+08:00",
+      "last_checked_at": "2026-12-15T01:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media（轉稿副本）",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2540",
@@ -217,6 +237,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2553",
+      "media": "Liberty Times（自由時報，原文本輪已直接核驗）",
+      "title": "美光勞資爭議！逾98％反對台中黑箱方案 工會持續絕食籲桃市府核發證書",
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5672017",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T10:43:29+08:00",
+      "display_at": "2026-12-14T10:43:29+08:00",
+      "listed_at": "2026-12-15T01:15:00+08:00",
+      "last_checked_at": "2026-12-15T01:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media（原文）",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2528",
       "media": "Newtalk 新新聞",
       "title": "絕食168小時未獲政府回應 美光桃園工會宣告結束絕食、備戰周五調解會",
@@ -306,6 +344,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2557",
+      "media": "聯合新聞網 UDN（同一記者同稿縮短版）",
+      "title": "爭議難解 美光桃園工會批政府互踢皮球",
+      "url": "https://udn.com/news/story/7240/9935305",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-11T17:29:44+08:00",
+      "listed_at": "2026-12-15T01:16:00+08:00",
+      "last_checked_at": "2026-12-15T01:16:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media（同稿副本）",
+      "duplicate_of": "https://udn.com/news/story/7240/9934874",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2510",
@@ -34024,6 +34081,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2552",
+      "media": "太報 TaiSounds（原文本輪已直接核驗）",
+      "title": "美光工會宣告絕食結束 4822名台中員工反對工會片面簽署方案",
+      "url": "https://taisounds.com/news/content/76/315123",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-15T01:15:00+08:00",
+      "last_checked_at": "2026-12-15T01:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media（原文）",
+      "duplicate_of": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E5%AE%A3%E5%91%8A%E7%B5%95%E9%A3%9F%E7%B5%90%E6%9D%98-4822%E5%90%8D%E5%8F%B0%E4%B8%AD%E5%91%A1%E5%B7%A5%E6%9C%83%E7%89%87%E9%9D%A2%E7%B0%BD%E7%BD%B2%E6%96%B9%E6%A1%88-041119512.html",
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2546",
