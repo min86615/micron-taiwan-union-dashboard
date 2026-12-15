@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-15T11:22:27.397680+08:00",
-    "record_count": 1950,
+    "generated_at": "2026-12-15T13:16:20.782320+08:00",
+    "record_count": 1951,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -34175,6 +34175,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2564",
+      "media": "ETtoday 財經雲",
+      "title": "美光桃園廠僵局！員工吐露五大憂慮傳退會電話打不通 盼別拿飯碗當賭注",
+      "url": "https://finance.ettoday.net/news/3287077",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-15T13:14:00+08:00",
+      "last_checked_at": "2026-12-15T13:14:00+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2562",
