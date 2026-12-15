@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T01:33:17.739381+08:00",
+    "generated_at": "2026-12-16T01:34:43.701723+08:00",
     "record_count": 1960,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
@@ -26,7 +26,7 @@
     },
     {
       "id": "news-2573",
-      "media": "工商時報（聯合報系；同稿主紀錄＝中時 news-2553）",
+      "media": "工商時報 ctee.com.tw",
       "title": "98.2%反對率有盲點？內部揭台中美光僅37%員工投不同意",
       "url": "https://ctee.com.tw/news/20261214701552-430503",
       "published_date": "2026-12-14",
