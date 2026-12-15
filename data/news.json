@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-15T07:27:26.315411+08:00",
-    "record_count": 1947,
+    "generated_at": "2026-12-15T11:22:27.397680+08:00",
+    "record_count": 1950,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2561",
+      "media": "Yahoo奇摩新聞顯示頁（原始發布者為報新聞 contentplatform.info；n.yam 為顯示端，無既有主紀錄，不臆造主紀錄）",
+      "title": "美光桃園工會絕食168小時喊停 台中意向投票4822票反對10月協議 12月18日第4次調解",
+      "url": "https://n.yam.com/Article/20261215493251",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T09:17:00+08:00",
+      "display_at": "2026-12-15T09:17:00+08:00",
+      "listed_at": "2026-12-15T11:04:00+08:00",
+      "last_checked_at": "2026-12-15T11:04:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2549",
       "media": "中國時報 China Times（旺得富/中時即時）",
@@ -5576,6 +5595,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2563",
+      "media": "Tseng Law Firm legal column",
+      "title": "Micron's Taiwan mediation continues. When does a union proposal become an agreement?",
+      "url": "https://tseng-law.com/en/columns/issues/micron-taoyuan-mediation-union-vote-agreement",
+      "published_date": "2026-11-27",
+      "published_at": null,
+      "display_at": "2026-11-27T12:00:00+08:00",
+      "listed_at": "2026-12-15T11:06:00+08:00",
+      "last_checked_at": "2026-12-15T11:06:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1998",
@@ -34136,6 +34175,25 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2562",
+      "media": "ETtoday 財經",
+      "title": "美光勞資爭議變調？胡采蘋轟工會為「另起爐灶」絕食：景氣反轉恐害慘基層",
+      "url": "https://finance.ettoday.net/news/3287623",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-15T11:06:00+08:00",
+      "last_checked_at": "2026-12-15T11:06:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2546",
