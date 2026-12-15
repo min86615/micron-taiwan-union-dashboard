@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T01:31:59.547416+08:00",
-    "record_count": 1959,
+    "generated_at": "2026-12-16T01:33:17.739381+08:00",
+    "record_count": 1960,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -3522,6 +3522,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2574",
+      "media": "Yahoo News mirror (copy of PNN master)",
+      "title": "美光勞資爭議3度協調 工會修正10點內容",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%B5%90%E6%9D%9F168%E5%B0%8F%E6%99%82%E7%B5%95%E9%A3%9F-%E6%8E%A7%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E5%9B%9B%E5%A4%A7%E5%95%8F%E9%A1%8C%E7%9B%BC18%E6%97%A5%E9%81%94%E6%88%90%E5%85%B1%E8%AD%98-063718861.html",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T14:37:18+08:00",
+      "display_at": "2026-12-04T14:37:18+08:00",
+      "listed_at": "2026-12-16T01:38:00+08:00",
+      "last_checked_at": "2026-12-16T01:38:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_mirror",
+      "duplicate_of": "https://news.pts.org.tw/article/838589"
     },
     {
       "id": "news-2060",
