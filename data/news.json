@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T01:34:43.701723+08:00",
+    "generated_at": "2026-12-16T01:43:11.871207+08:00",
     "record_count": 1960,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
@@ -22085,7 +22085,7 @@
       "published_at": "2026-10-21T10:33:00+08:00",
       "display_at": "2026-10-21T10:33:00+08:00",
       "listed_at": "2026-10-30T17:10:00+08:00",
-      "last_checked_at": "2026-11-01T07:08:15+08:00",
+      "last_checked_at": "2026-12-16T01:48:00+08:00",
       "language": "EN",
       "topics": [
         "工會／勞資",
@@ -22104,7 +22104,7 @@
       "published_at": "2026-10-21T10:33:00+08:00",
       "display_at": "2026-10-21T10:33:00+08:00",
       "listed_at": "2026-10-21T21:12:29+08:00",
-      "last_checked_at": "2026-11-01T13:12:09.748837+08:00",
+      "last_checked_at": "2026-12-16T01:48:00+08:00",
       "language": "EN",
       "topics": [
         "工會／勞資",
