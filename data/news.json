@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T01:43:11.871207+08:00",
-    "record_count": 1960,
+    "generated_at": "2026-12-16T03:53:11.012484+08:00",
+    "record_count": 1961,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2575",
+      "media": "Next Apple 新聞（news.nextapple.com）",
+      "title": "美光勞資戰延燒百日！台中閉門簽約掀分歧 從分潤到勞權爭議一次看懂",
+      "url": "https://news.nextapple.com/finance/20261216/7A44D6C295CC356C5E8E085478D833EB",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "display_at": "2026-12-16T12:00:00+08:00",
+      "listed_at": "2026-12-16T03:48:00+08:00",
+      "last_checked_at": "2026-12-16T03:48:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2561",
       "media": "Yahoo奇摩新聞顯示頁（原始發布者為報新聞 contentplatform.info；n.yam 為顯示端，無既有主紀錄，不臆造主紀錄）",
