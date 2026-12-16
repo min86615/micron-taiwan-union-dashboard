@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T11:30:06.816116+08:00",
+    "generated_at": "2026-12-16T17:20:20.817068+08:00",
     "record_count": 1964,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
@@ -18841,7 +18841,7 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2589",
+      "id": "news-2588",
       "media": "中國時報（China Times, cn mirror)",
       "title": "桃园今罢工 台湾美光董事长出面协商",
       "url": "https://www.chinatimes.com/cn/newspapers/20261022000572-260110",
@@ -23867,7 +23867,7 @@
       "duplicate_of": null
     },
     {
-      "id": "news-2600",
+      "id": "news-2599",
       "media": "Asia Daily (TW)",
       "title": "美光台灣工會計畫10月22日罷工，員工要求分配15%營業利益",
       "url": "https://tw.asiadaily.org/news/15910",
@@ -23887,7 +23887,7 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-2596",
+      "id": "news-2595",
       "media": "Zaikei (amp; source: TechTimes)",
       "title": "マイクロン台湾で労使対立 サンディスク・SKハイニックス株も下落",
       "url": "https://zaikei.co.jp/amp/article/20261010/873082.html",
@@ -24009,7 +24009,7 @@
       "published_at": null,
       "display_at": "2026-10-09T12:00:00+08:00",
       "listed_at": "2026-11-04T17:22:51.900720+08:00",
-      "last_checked_at": "2026-11-04T17:22:51.900720+08:00",
+      "last_checked_at": "2026-12-16T17:28:00+08:00",
       "language": "EN",
       "topics": [
         "工會／勞資",
@@ -30528,7 +30528,7 @@
       "duplicate_of": "https://www.reuters.com/world/asia-pacific/microns-taiwan-workers-get-rewards-worth-up-68-months-pay-2026-09-11"
     },
     {
-      "id": "news-2592",
+      "id": "news-2591",
       "media": "NOWnews",
       "title": "罷工拆彈！台灣美光可獲100萬元感謝獎金、產線最高領68個月",
       "url": "https://www.nownews.com/news/6874135",
