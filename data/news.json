@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T02:11:25.259806+08:00",
-    "record_count": 1973,
+    "generated_at": "2026-12-17T03:19:08.108835+08:00",
+    "record_count": 1976,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -18,6 +18,25 @@
       "language": "TW",
       "topics": [
         "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2615",
+      "media": "鏡週刊 Mirror Media",
+      "title": "獨家／「最大的獎，是拿到季獎金過年」美光桃園515人自救會 12/17上調解桌",
+      "url": "https://mnews.tw/story/mm-20261216edi045",
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-16T13:00:00+08:00",
+      "display_at": "2026-12-16T13:00:00+08:00",
+      "listed_at": "2026-12-17T03:20:00+08:00",
+      "last_checked_at": "2026-12-17T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
         "勞資調解"
       ],
       "status": "reported",
@@ -20531,6 +20550,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2619",
+      "media": "經濟日報 / United Daily News",
+      "title": "美光桃園廠今罷工 24hr",
+      "url": "https://money.udn.com/money/story/5612/9829639",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T02:30:57+08:00",
+      "display_at": "2026-10-22T02:30:57+08:00",
+      "listed_at": "2026-12-17T03:30:00+08:00",
+      "last_checked_at": "2026-12-17T03:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-0554",
       "media": "Economic Daily / UDN",
       "title": "美光桃園廠22日罷工24hr",
@@ -24284,6 +24321,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2616",
+      "media": "TrendForce",
+      "title": "[News] Micron Taiwan's Taoyuan Union Secures Right to Strike With 88.3% Support; Taichung Mediation Set for Oct. 22",
+      "url": "https://trendforce.com/news/2026-10-08/news-micron-taiwans-taoyuan-union-secures-right-to-strike-with-88-3-support-taichung-mediation-set-for-oct-22",
+      "published_date": "2026-10-08",
+      "published_at": null,
+      "display_at": "2026-10-08T12:00:00+08:00",
+      "listed_at": "2026-12-17T03:25:00+08:00",
+      "last_checked_at": "2026-12-17T03:25:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1996",
