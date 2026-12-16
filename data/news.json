@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T03:19:08.108835+08:00",
-    "record_count": 1976,
+    "generated_at": "2026-12-17T05:25:36.028710+08:00",
+    "record_count": 1982,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -23,6 +23,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2620",
+      "media": "LINE TODAY (鏡週刊 copy)",
+      "title": "獨家／「最大的獎，是拿到季獎金過年」美光桃園515人自救會 12/17上調解桌",
+      "url": "https://today.line.me/tw/v3/article/rmYkz8k",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-16T13:00:00+08:00",
+      "listed_at": "2026-12-17T05:20:00+08:00",
+      "last_checked_at": "2026-12-17T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator copy",
+      "duplicate_of": "https://mnews.tw/story/mm-20261216edi045",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2615",
@@ -98,6 +118,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2626",
+      "media": "Yahoo 新聞 (報新聞 copy)",
+      "title": "美光桃園工會絕食168小時喊停 台中意向投票4822票反對10月協議 12月18日第4次調解",
+      "url": "https://ripple.yam.com/Article/20261215493251",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-15T09:17:00+08:00",
+      "listed_at": "2026-12-17T05:20:00+08:00",
+      "last_checked_at": "2026-12-17T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator copy",
+      "duplicate_of": "https://n.yam.com/Article/20261215493251",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2561",
@@ -210,6 +250,26 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx"
+    },
+    {
+      "id": "news-2621",
+      "media": "MSN (CNA wire copy)",
+      "title": "美光桃園工會結束絕食行動 12/18勞資調解會議",
+      "url": "https://www.msn.com/zh-tw/money/topstories/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%B5%90%E6%9D%9F%E7%B5%95%E9%A3%9F%E8%A1%8C%E5%8B%95-1218%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E6%9C%83%E8%AD%B0/ar-AA2jun7R",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-14T12:14:00+08:00",
+      "listed_at": "2026-12-17T05:20:00+08:00",
+      "last_checked_at": "2026-12-17T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator copy",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2554",
@@ -642,6 +702,25 @@
       "duplicate_of": "https://www.chinatimes.com/realtimenews/20261211003545-260405"
     },
     {
+      "id": "news-2627",
+      "media": "自由時報 AMP 版",
+      "title": "美光桃園工會絕食抗議第5天 籲桃市府速發工會證書",
+      "url": "https://ec.ltn.com.tw/amp/article/breakingnews/5670139",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-11T16:38:46+08:00",
+      "listed_at": "2026-12-17T05:20:00+08:00",
+      "last_checked_at": "2026-12-17T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "amp copy",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5670139",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-2458",
       "media": "自由時報（經濟日報網 stock.ltn.com.tw，同稿副本）",
       "title": "美光桃園工會絕食抗議第5天 籲桃市府速發工會證書",
@@ -694,6 +773,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2629",
+      "media": "自由時報 印刷版 (print)",
+      "title": "美光桃園工會絕食抗議第5天 籲桃市府速發工會證書",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5670139/print",
+      "published_date": "2026-12-11",
+      "published_at": null,
+      "display_at": "2026-12-11T12:00:00+08:00",
+      "listed_at": "2026-12-17T05:20:00+08:00",
+      "last_checked_at": "2026-12-17T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "print copy",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5670139",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2481",
@@ -2237,6 +2335,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2628",
+      "media": "自由時報 印刷版 (print)",
+      "title": "不滿美光關係企業工會成立證書41天仍未核發 工會幹部桃市府前絕食抗爭",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5665323/print",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-17T05:20:00+08:00",
+      "last_checked_at": "2026-12-17T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "print copy",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5665323",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2404",
