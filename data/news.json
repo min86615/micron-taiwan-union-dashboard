@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T21:34:56.746993+08:00",
-    "record_count": 1965,
+    "generated_at": "2026-12-17T02:11:25.259806+08:00",
+    "record_count": 1973,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -23,6 +23,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2611",
+      "media": "ETtoday 财经新闻",
+      "title": "見台中廠無強制加班！美光桃園逾五百人自救會嘆：感覺被工會騙了",
+      "url": "https://finance.ettoday.net/news/3289918",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "display_at": "2026-12-16T12:00:00+08:00",
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2575",
@@ -1646,6 +1665,24 @@
       "status": "reported",
       "source_type": "media (independent outlet)",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2606",
+      "media": "LIFE生活網（轉載商傳媒）",
+      "title": "美光工會幹部啟動絕食抗爭 要求政府核准跨廠聯合工會",
+      "url": "https://life.tw/article/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%B5%95%E9%A3%9F%E6%8A%97%E7%88%AD-%E8%A6%81%E6%B1%82%E6%94%BF%E5%BA%9C%E6%A0%B8%E5%87%86%E8%B7%A8%E5%BB%80%E8%81%AF%E5%90%88%E5%B7%A5%E6%9C%83-3255426",
+      "published_date": "2026-12-09",
+      "published_at": "2026-12-09T09:19:00+08:00",
+      "display_at": "2026-12-09T09:19:00+08:00",
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media (aggregator copy)",
+      "duplicate_of": "https://sunmedia.tw/news/Industry-information/1796769819"
     },
     {
       "id": "news-2354",
@@ -18878,6 +18915,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2608",
+      "media": "联合早报 (Lianhe Zaobao)",
+      "title": "美光桃园厂员工发动24小时罢工 要求提高利润分红",
+      "url": "https://www.zaobao.com/news/china/story20261022-9876814",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.zaobao.com.sg/news/china/story20261022-9876814",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
+    {
       "id": "news-2588",
       "media": "中國時報（China Times, cn mirror)",
       "title": "桃园今罢工 台湾美光董事长出面协商",
@@ -20397,6 +20453,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2610",
+      "media": "宽新闻 (Knews)",
+      "title": "美光桃園工會今早9點罷工24小時！痛批資方未提分潤數字 公司喊話續溝通",
+      "url": "https://knews.com.tw/news/8210305584249DD5142438AEDEF09FDD",
+      "published_date": "2026-10-22",
+      "published_at": "2026-10-22T06:58:00+08:00",
+      "display_at": "2026-10-22T06:58:00+08:00",
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.knews.com.tw/news/8210305584249DD5142438AEDEF09FDD"
     },
     {
       "id": "news-0855",
@@ -22264,6 +22339,24 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-union-taiwan-launch-strike-bonus-dispute-escalates-2026-10-20/"
+    },
+    {
+      "id": "news-2607",
+      "media": "東森新聞 (EBC)",
+      "title": "美光桃園廠宣布10/22罷工1天 官方回應了",
+      "url": "https://fnc.ebc.net.tw/fncnews/headline/221176",
+      "published_date": "2026-10-20",
+      "published_at": "2026-10-20T22:12:00+08:00",
+      "display_at": "2026-10-20T22:12:00+08:00",
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-0918",
@@ -34401,6 +34494,64 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2609",
+      "media": "网易新闻 (NetEase)",
+      "title": "美光与台湾台中工会达成劳资协议 桃园厂工会罢工计划仍存变数",
+      "url": "https://m.163.com/news/article/L9PR2RHS0511BLFD.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2612",
+      "media": "The Silicon Ledger",
+      "title": "Micron Taiwan union leaders begin indefinite hunger strike over recognition, not wages",
+      "url": "https://thesiliconledger.com/industry/micron-taiwan-union-leaders-begin-indefinite-hunger-strike-over-recognition-not-wages",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-17T01:40:00+08:00",
+      "last_checked_at": "2026-12-17T01:40:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2605",
+      "media": "news.futunn.com",
+      "title": "Morgan Stanley: Micron HBM prices may rise nearly 100% after early-2027 long-term contract renegotiation",
+      "url": "https://news.futunn.com/post/1007552198/morgan-stanley-micron-s-hbm-prices-may-rise-by-nearly",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-16T23:22:00+08:00",
+      "last_checked_at": "2026-12-16T23:22:00+08:00",
+      "language": "SC",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "aggregator",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2571",
