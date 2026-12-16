@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-16T03:53:11.012484+08:00",
-    "record_count": 1961,
+    "generated_at": "2026-12-16T11:30:06.816116+08:00",
+    "record_count": 1964,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -212,24 +212,6 @@
       "status": "reported",
       "source_type": "media（原文）",
       "duplicate_of": null
-    },
-    {
-      "id": "news-2537",
-      "media": "Tai Sounds / TBC（Yahoo mirror 副本；原文已核驗）",
-      "title": "美光工會宣告絕食結束 4822名台中員工反對工會片面簽署方案",
-      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E5%AE%A3%E5%91%8A%E7%B5%95%E9%A3%9F%E7%B5%90%E6%9D%9F-4822%E5%90%8D%E5%8F%B0%E4%B8%AD%E5%93%A1%E5%B7%A5%E5%8F%8D%E5%B0%8D%E5%B7%A5%E6%9C%83%E7%89%87%E9%9D%A2%E7%B0%BD%E7%BD%B2%E6%96%B9%E6%A1%88-041119512.html",
-      "published_date": "2026-12-14",
-      "published_at": "2026-12-14T12:11:00+08:00",
-      "display_at": "2026-12-14T12:11:00+08:00",
-      "listed_at": "2026-12-14T13:36:00+08:00",
-      "last_checked_at": "2026-12-14T13:36:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "aggregator_mirror",
-      "duplicate_of": "https://taisounds.com/news/content/76/315123"
     },
     {
       "id": "news-2558",
@@ -18859,6 +18841,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2589",
+      "media": "中國時報（China Times, cn mirror)",
+      "title": "桃园今罢工 台湾美光董事长出面协商",
+      "url": "https://www.chinatimes.com/cn/newspapers/20261022000572-260110",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-16T11:24:27+08:00",
+      "last_checked_at": "2026-12-16T11:24:27+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "news article",
+      "duplicate_of": "https://www.chinatimes.com/newspapers/20261022000572-260110",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2439",
       "media": "docomo topics（Reuters 轉載）",
       "title": "米マイクロン、27年から全世界で業績連動報酬導入へ 台湾労組の圧力受け",
@@ -23863,6 +23864,44 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2600",
+      "media": "Asia Daily (TW)",
+      "title": "美光台灣工會計畫10月22日罷工，員工要求分配15%營業利益",
+      "url": "https://tw.asiadaily.org/news/15910",
+      "published_date": "2026-10-11",
+      "published_at": null,
+      "display_at": "2026-10-11T12:00:00+08:00",
+      "listed_at": "2026-12-16T11:24:27+08:00",
+      "last_checked_at": "2026-12-16T11:24:27+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "news article",
+      "duplicate_of": "https://jp.asiadaily.org/news/15910/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2596",
+      "media": "Zaikei (amp; source: TechTimes)",
+      "title": "マイクロン台湾で労使対立 サンディスク・SKハイニックス株も下落",
+      "url": "https://zaikei.co.jp/amp/article/20261010/873082.html",
+      "published_date": "2026-10-10",
+      "published_at": "2026-10-10T23:18:00+09:00",
+      "display_at": "2026-10-10T23:18:00+09:00",
+      "listed_at": "2026-12-16T11:24:27+08:00",
+      "last_checked_at": "2026-12-16T11:24:27+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "news article",
       "duplicate_of": null
     },
     {
@@ -30487,6 +30526,26 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.reuters.com/world/asia-pacific/microns-taiwan-workers-get-rewards-worth-up-68-months-pay-2026-09-11"
+    },
+    {
+      "id": "news-2592",
+      "media": "NOWnews",
+      "title": "罷工拆彈！台灣美光可獲100萬元感謝獎金、產線最高領68個月",
+      "url": "https://www.nownews.com/news/6874135",
+      "published_date": "2026-09-11",
+      "published_at": null,
+      "display_at": "2026-09-11T12:00:00+08:00",
+      "listed_at": "2026-12-16T11:24:27+08:00",
+      "last_checked_at": "2026-12-16T11:24:27+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "news article",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1689",
