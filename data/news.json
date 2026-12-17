@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T05:25:36.028710+08:00",
-    "record_count": 1982,
+    "generated_at": "2026-12-17T09:22:22.650358+08:00",
+    "record_count": 1984,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -114,6 +114,26 @@
       "language": "TW",
       "topics": [
         "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2631",
+      "media": "NNA Global Navi (株式会社NNA, Singapore)",
+      "title": "マイクロン桃園労組、ハンスト終了＝18日調停",
+      "url": "https://nnaglobalnavi.com/?p=37292",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "display_at": "2026-12-15T15:00:00+00:00",
+      "listed_at": "2026-12-17T09:15:00+08:00",
+      "last_checked_at": "2026-12-17T09:15:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
       ],
       "status": "reported",
       "source_type": "media",
@@ -2079,6 +2099,25 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2632",
+      "media": "joho-todai.com (EN language version of same article)",
+      "title": "Micron's Taoyuan Union Begins Indefinite Hunger Strike Seeking Recognition of a Cross-Company Union",
+      "url": "https://joho-todai.com/en/micron-taiwan-taoyuan-labor-union-indefinite-hunger-strike/",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T00:13:00+00:00",
+      "display_at": "2026-12-08T00:13:00+00:00",
+      "listed_at": "2026-12-17T09:15:00+08:00",
+      "last_checked_at": "2026-12-17T09:15:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "same-article language copy",
+      "duplicate_of": "https://joho-todai.com/micron-taiwan-taoyuan-labor-union-indefinite-hunger-strike/"
     },
     {
       "id": "news-2270",
