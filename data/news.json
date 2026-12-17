@@ -1,10 +1,84 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T19:25:26.285116+08:00",
-    "record_count": 1999,
+    "generated_at": "2026-12-17T21:29:10.332019+08:00",
+    "record_count": 2004,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2658",
+      "media": "經濟日報 UDN",
+      "title": "美光職災、勞資爭議頻傳仍獲國家職安衛生獎 勞動部：扣分後分數仍高",
+      "url": "https://udn.com/news/story/7269/9946895",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T19:06:00+08:00",
+      "display_at": "2026-12-17T19:06:00+08:00",
+      "listed_at": "2026-12-17T21:08:00+08:00",
+      "last_checked_at": "2026-12-17T21:08:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2655",
+      "media": "三立新聞網 SETN（財經中心）",
+      "title": "美光桃園自救會調解達成協議 515人適用新獎酬「趕上第一季季獎金」",
+      "url": "https://setn.com/news/1957492",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T19:00:00+08:00",
+      "display_at": "2026-12-17T19:00:00+08:00",
+      "listed_at": "2026-12-17T21:05:00+08:00",
+      "last_checked_at": "2026-12-17T21:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2656",
+      "media": "中央社 CNA",
+      "title": "台灣美光獲國家職安衛獎遭質疑 勞動部：桃園廠勞資爭議已扣分",
+      "url": "https://www.cna.com.tw/news/ahel/202612170224.aspx",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T16:50:00+08:00",
+      "display_at": "2026-12-17T16:50:00+08:00",
+      "listed_at": "2026-12-17T21:08:00+08:00",
+      "last_checked_at": "2026-12-17T21:08:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2657",
+      "media": "中國時報",
+      "title": "美光職災釀死、勞資爭議未歇 勞動部今頒國家職安獎惹議",
+      "url": "https://www.chinatimes.com/realtimenews/20261217003883-260405",
+      "published_date": "2026-12-17",
+      "published_at": null,
+      "display_at": "2026-12-17T12:00:00+08:00",
+      "listed_at": "2026-12-17T21:08:00+08:00",
+      "last_checked_at": "2026-12-17T21:08:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2636",
       "media": "三立 iNEWS (SETN inews mirror copy)",
@@ -34996,6 +35070,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2659",
+      "media": "MSN（Mirror Media 同稿轉載）",
+      "title": "美光工會結束168小時絕食 備戰12/18調解",
+      "url": "https://www.msn.com/zh-tw/news/other/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E7%B5%90%E6%9D%9F168%E5%B0%8F%E6%97%B6%E7%B5%95%E9%A3%9F-%E5%82%95%E6%88%B01218%E8%AA%BF%E8%A7%A3/ar-AA2juaUk",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-17T21:12:00+08:00",
+      "last_checked_at": "2026-12-17T21:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated copy (MSN redistribution of Mirror Media master)",
+      "duplicate_of": "https://mirrormedia.mg/story/20261214-236pol-112925",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2638",
