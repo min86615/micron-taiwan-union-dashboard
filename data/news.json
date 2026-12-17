@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T11:19:21.537135+08:00",
-    "record_count": 1985,
+    "generated_at": "2026-12-17T13:31:09.173146+08:00",
+    "record_count": 1992,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2636",
+      "media": "三立 iNEWS (SETN inews mirror copy)",
+      "title": "美光案園廠工會爭議 515人自救會明上調解桌 基層夹：群組發聲就遭霸凌",
+      "url": "https://inews.setn.com/news/1956769",
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-16T18:00:00+08:00",
+      "display_at": "2026-12-16T18:00:00+08:00",
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://setn.com/news/1956769"
+    },
     {
       "id": "news-2604",
       "media": "三立新聽网 SETN",
@@ -120,6 +139,24 @@
       "status": "syndicated",
       "source_type": "syndicated mirror",
       "duplicate_of": "https://nnaglobalnavi.com/?p=37292"
+    },
+    {
+      "id": "news-2637",
+      "media": "Yahoo News TW mirror of PeopleNews (民新聞領取)",
+      "title": "圖覣美光風暴 勞資爭議燒3個月 自救會喊話洲際棒球場見",
+      "url": "https://news.yahoo.com/%E5%9C%96%E8%A7%A3%E7%BE%8E%E5%85%89%E9%A2%A8%E6%9A%B4-%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0%E7%87%923%E5%80%8B%E6%9C%88-%E8%87%AA%E6%95%91%E6%9C%83%E5%96%8A%E8%A9%B1%E6%B4%B2%E9%9A%9B%E6%A3%92%E7%90%83%E5%A0%B4%E8%A6%8B-092634716.html",
+      "published_date": "2026-12-15",
+      "published_at": "2026-12-15T17:26:34+08:00",
+      "display_at": "2026-12-15T17:26:34+08:00",
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.peoplenews.tw/articles/economic-news/73535"
     },
     {
       "id": "news-2569",
@@ -387,6 +424,25 @@
       "status": "reported",
       "source_type": "media（原文）",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2641",
+      "media": "公民行動影音紀錄資料庫 CivilMedia（社運發電機，刊登台灣美光關係企業工會籁備會新聞稿）",
+      "title": "【新聞稿】真正美光台中會员民意展現！ 超過98%反對1021台中黑箱方案",
+      "url": "https://www.civilmedia.tw/archives/142618",
+      "published_date": "2026-12-14",
+      "published_at": null,
+      "display_at": "2026-12-14T12:00:00+08:00",
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "union press release (primary source)",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2558",
@@ -1287,6 +1343,24 @@
       "status": "syndicated",
       "source_type": "media (syndicated copy)",
       "duplicate_of": "https://www.mnews.tw/story/mm-20261210edi045"
+    },
+    {
+      "id": "news-2640",
+      "media": "鏡週刊 Mirror Media",
+      "title": "獨家／不再沉默！美光案園半數基層組自救會：「進口袋的薪水才是真的」",
+      "url": "https://www.mnews.tw/story/mm-20261210edi046",
+      "published_date": "2026-12-10",
+      "published_at": "2026-12-10T12:00:00+08:00",
+      "display_at": "2026-12-10T12:00:00+08:00",
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "TW",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-2428",
@@ -3587,6 +3661,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2639",
+      "media": "中國時報（社會頁道轉載，同一主文）",
+      "title": "工會提前離席未達成協議 美光祭出總薪酬最高6百萬獎酬方案",
+      "url": "https://www.chinatimes.com/realtimenews/20261204003322-260405",
+      "published_date": "2026-12-04",
+      "published_at": "2026-12-04T16:06:37+08:00",
+      "display_at": "2026-12-04T16:06:37+08:00",
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261204003322-260410"
     },
     {
       "id": "news-2081",
@@ -29062,6 +29155,27 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2642",
+      "media": "Taiwan News",
+      "title": "Micron Taiwan union threatens strike over profit-sharing plan",
+      "url": "https://www.taiwannews.com.tw/news/6440963",
+      "published_date": "2026-09-16",
+      "published_at": null,
+      "display_at": "2026-09-16T12:00:00+08:00",
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-0850",
       "media": "Aju News Japan (亜洲日報)",
       "title": "マイクロン、台湾の労働組合が営業利益の15%を成果給として要求",
@@ -34728,6 +34842,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2638",
+      "media": "鏡週刊 Mirror Weekly (mnews.tw copy of mirrormedia master)",
+      "title": "美光工會絓束168小時絕食 備戰12/18調解",
+      "url": "https://mnews.tw/story/mm-20261214-236pol-112925",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-17T13:31:08+08:00",
+      "last_checked_at": "2026-12-17T13:31:08+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrormedia.mg/story/20261214-236pol-112925",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2609",
