@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T09:22:22.650358+08:00",
-    "record_count": 1984,
+    "generated_at": "2026-12-17T11:19:21.537135+08:00",
+    "record_count": 1985,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -100,6 +100,26 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2634",
+      "media": "Yahoo!ニュース Japan mirror of NNA (株式会社NNA) distribution",
+      "title": "【台湾】マイクロン桃園労組、ハンスト終了＝18日調停（NNA）",
+      "url": "https://news.yahoo.co.jp/articles/f184542c8b9cc807b36ba1d19dc4d16da142b2a2",
+      "published_date": "2026-12-16",
+      "published_at": "2026-12-16T11:30:00+09:00",
+      "display_at": "2026-12-16T11:30:00+09:00",
+      "listed_at": "2026-12-17T11:30:00+08:00",
+      "last_checked_at": "2026-12-17T11:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated mirror",
+      "duplicate_of": "https://nnaglobalnavi.com/?p=37292"
     },
     {
       "id": "news-2569",
