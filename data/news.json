@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T13:52:40.659731+08:00",
-    "record_count": 1994,
+    "generated_at": "2026-12-17T16:01:49.469423+08:00",
+    "record_count": 1998,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -81,6 +81,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2635",
+      "media": "チバテレ＋プラス (Chiba TV +Plus) redistribution of NNA アジア経済ニュース",
+      "title": "【台湾】マイクロン桃園労組、ハンスト終了＝18日調停［ＩＴ］",
+      "url": "https://www.chiba-tv.com/plus/detail/2026122324825",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "display_at": "2026-12-16T12:00:00+08:00",
+      "listed_at": "2026-12-17T11:30:00+08:00",
+      "last_checked_at": "2026-12-17T11:30:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated mirror",
+      "duplicate_of": "https://nnaglobalnavi.com/?p=37292",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2611",
@@ -1654,6 +1675,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2648",
+      "media": "動新聞 mnews.tw (Mirror Media syndication)",
+      "title": "美光勞資爭議／絕食逾55小時：輪班日夜顛倒讓我習慣空腹",
+      "url": "https://mnews.tw/story/mm-20261209-236pol-144523",
+      "published_date": "2026-12-09",
+      "published_at": null,
+      "display_at": "2026-12-09T12:00:00+08:00",
+      "listed_at": "2026-12-17T15:35:00+08:00",
+      "last_checked_at": "2026-12-17T15:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrormedia.mg/story/20261209-236pol-144523",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2427",
       "media": "Yahoo!新聞（鏡週刊 mirror）",
       "title": "美光勞資爭議／絕食逾55小時：輪班日夜顛倒讓我習慣空腹",
@@ -2468,6 +2508,44 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2646",
+      "media": "鏡週刊 Mirror Media",
+      "title": "美光勞資爭議／林哲瑞：一個輪班工程師的絕食抗議",
+      "url": "https://www.mirrormedia.mg/story/20261207-236pol-175603",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-17T15:35:00+08:00",
+      "last_checked_at": "2026-12-17T15:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2647",
+      "media": "動新聞 mnews.tw (Mirror Media syndication)",
+      "title": "美光勞資爭議／林哲瑞：一個輪班工程師的絕食抗議",
+      "url": "https://mnews.tw/story/mm-20261207-236pol-175603",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-17T15:35:00+08:00",
+      "last_checked_at": "2026-12-17T15:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261207-236pol-175603",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2628",
