@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-17T23:25:47.996052+08:00",
-    "record_count": 2005,
+    "generated_at": "2026-12-18T05:46:27.883505+08:00",
+    "record_count": 2007,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2665",
+      "media": "FTNN 新聞網（ftnn.com.tw）",
+      "title": "快訊／等到了！季獎金終於有著落 美光桃園515人自救會達成協議",
+      "url": "https://www.ftnn.com.tw/news/606153",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T22:00:00+08:00",
+      "display_at": "2026-12-17T22:00:00+08:00",
+      "listed_at": "2026-12-18T05:30:00+08:00",
+      "last_checked_at": "2026-12-18T05:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2658",
       "media": "經濟日報 UDN",
@@ -270,6 +288,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2653",
+      "media": "auone portal（au Webポータル）re-distribution of NNA アジア経済ニュース",
+      "title": "【台湾】マイクロン桃園労組、ハンスト終了＝18日調停［ＩＴ］",
+      "url": "https://article.auone.jp/7873aa48-ebad-400a-a319-3d49dae961b7",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-15T15:00:00+00:00",
+      "listed_at": "2026-12-17T19:15:00+08:00",
+      "last_checked_at": "2026-12-17T19:15:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_redistribution",
+      "duplicate_of": "https://nnaglobalnavi.com/?p=37292",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2631",
