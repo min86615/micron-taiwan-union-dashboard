@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T03:27:29.473553+08:00",
-    "record_count": 2053,
+    "generated_at": "2026-12-19T07:35:33.334195+08:00",
+    "record_count": 2059,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -100,6 +100,25 @@
       "duplicate_of": "https://setn.com/news/1957837"
     },
     {
+      "id": "news-2743",
+      "media": "FTNN 新聞網",
+      "title": "美光桃園工會4度調解破局！卡在「和平義務條款」 工會設攤協助會員退會",
+      "url": "https://www.ftnn.com.tw/news/606437",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T17:41:00+08:00",
+      "display_at": "2026-12-18T17:41:00+08:00",
+      "listed_at": "2026-12-19T07:35:26+08:00",
+      "last_checked_at": "2026-12-19T07:35:26+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
       "id": "news-2729",
       "media": "聯合報 (UDN news-channel path variant)",
       "title": "美光桃園廠勞資爭議不成立 工會籲大家退會",
@@ -153,6 +172,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202612180167.aspx"
+    },
+    {
+      "id": "news-2742",
+      "media": "聯合報 (UDN, money-channel path variant)",
+      "title": "勞資爭議調解破局 美光公司回應出爐",
+      "url": "https://money.udn.com/money/story/5612/9948882",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T16:34:10+08:00",
+      "display_at": "2026-12-18T16:34:10+08:00",
+      "listed_at": "2026-12-19T07:35:26+08:00",
+      "last_checked_at": "2026-12-19T07:35:26+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9948882"
     },
     {
       "id": "news-2713",
@@ -212,6 +250,24 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2741",
+      "media": "工商時報 (CTEE)",
+      "title": "不會魚死網破！美光桃園工會籲會員退會：不願出賣權益",
+      "url": "https://www.ctee.com.tw/news/20261218701478-431401",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T15:12:00+08:00",
+      "display_at": "2026-12-18T15:12:00+08:00",
+      "listed_at": "2026-12-19T07:35:26+08:00",
+      "last_checked_at": "2026-12-19T07:35:26+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261218003232-260405"
+    },
+    {
       "id": "news-2700",
       "media": "中國時報（Chinatimes）",
       "title": "不會魚死網破！美光桃園工會籲會員退會：不願出賣權益",
@@ -246,6 +302,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2744",
+      "media": "LINE TODAY 顯示頁 (Source: 鏡報 Mirror Daily)",
+      "title": "美光勞資協商四度未果！桃園工會震撼宣布：呼籲所有會員退會 改以個人身分爭取獎金",
+      "url": "https://today.line.me/tw/v3/article/5yOB9Nv",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T15:04:00+08:00",
+      "display_at": "2026-12-18T15:04:00+08:00",
+      "listed_at": "2026-12-19T07:35:26+08:00",
+      "last_checked_at": "2026-12-19T07:35:26+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_display_page",
+      "duplicate_of": "https://www.mirrordaily.news/story/104781"
     },
     {
       "id": "news-2695",
@@ -304,6 +379,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2740",
+      "media": "工商時報 (CTEE)",
+      "title": "美光勞資協商破局！第4次調解不成立 工會仍握罷工權",
+      "url": "https://www.ctee.com.tw/news/20261218701460-431401",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T15:00:00+08:00",
+      "display_at": "2026-12-18T15:00:00+08:00",
+      "listed_at": "2026-12-19T07:35:26+08:00",
+      "last_checked_at": "2026-12-19T07:35:26+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261218003188-260405"
     },
     {
       "id": "news-2714",
@@ -401,6 +496,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2745",
+      "media": "LINE TODAY 顯示頁 (Source: 太報 Taisounds)",
+      "title": "遺憾！美光桃園勞資調解仍未達共識 最大癥結在此",
+      "url": "https://today.line.me/tw/v3/article/MLGQz8a",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T07:35:26+08:00",
+      "last_checked_at": "2026-12-19T07:35:26+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_display_page",
+      "duplicate_of": "https://news.yahoo.com/%E9%81%BA%E6%86%BE-%E7%BE%8E%E5%85%99%E6%A1%83%E5%9C%92%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E4%BB%8D%E6%9C%AA%E9%81%94%E5%85%B1%E8%AD%98-%E6%9C%80%E5%A4%A7%E7%99%A5%E7%B5%90%E5%9C%A8%E6%AD%A4-063359730.html",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2728",
