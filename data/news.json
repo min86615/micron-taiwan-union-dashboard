@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-18T09:26:06.371694+08:00",
-    "record_count": 2017,
+    "generated_at": "2026-12-18T13:21:03.797496+08:00",
+    "record_count": 2018,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -19622,6 +19622,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2688",
+      "media": "StreetInsider（Reuters 同稿）",
+      "title": "Micron unveils global profit-linked bonus plan after Taiwan union pressure",
+      "url": "https://www.streetinsider.com/General+News/Micron+unveils+global+profit-linked+bonus+plan+after+Taiwan+union+pressure/27217956.html",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-18T13:20:00+08:00",
+      "last_checked_at": "2026-12-18T13:20:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "syndicated copy (StreetInsider reproduction of Reuters wire text)",
+      "duplicate_of": "https://www.reuters.com/technology/micron-introduces-quarterly-employee-bonus-tied-profits-2026-10-22/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2608",
