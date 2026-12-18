@@ -1,10 +1,50 @@
 {
   "summary": {
-    "generated_at": "2026-12-18T13:21:03.797496+08:00",
-    "record_count": 2018,
+    "generated_at": "2026-12-18T15:33:12.969873+08:00",
+    "record_count": 2023,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2690",
+      "media": "Storm Media 風media",
+      "title": "美光桃園勞資調解仍未達協議！美光：工會已接受薪酬方案，卡在和平義務條款",
+      "url": "https://storm.mg/article/11192244",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T14:45:00+08:00",
+      "display_at": "2026-12-18T14:45:00+08:00",
+      "listed_at": "2026-12-18T15:40:00+08:00",
+      "last_checked_at": "2026-12-18T15:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2692",
+      "media": "中國時報（時報資訊）",
+      "title": "《科技》美光勞資調解再卡關！薪酬方案獲接受 和平義務條款破局",
+      "url": "https://chinatimes.com/realtimenews/20261218003149-260410",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T14:40:01+08:00",
+      "display_at": "2026-12-18T14:40:01+08:00",
+      "listed_at": "2026-12-18T15:40:00+08:00",
+      "last_checked_at": "2026-12-18T15:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2665",
       "media": "FTNN 新聞網（ftnn.com.tw）",
@@ -35340,6 +35380,66 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2694",
+      "media": "知新聞 Knews",
+      "title": "美光桃園515名員工自救簽新獎酬 最高領逾60個月+百萬獎金！工會批資方威逼利誘",
+      "url": "https://knews.com.tw/news/DDA9FADAC8F1659789EB98F1EC49808B",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-18T15:40:00+08:00",
+      "last_checked_at": "2026-12-18T15:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2693",
+      "media": "太報 Taisounds（Yahoo mirror 頁面；Source 頁內明示太報）",
+      "title": "遺憾！美光桃園勞資調解仍未達共識 最大癥結在此",
+      "url": "https://news.yahoo.com/%E9%81%BA%E6%86%BE-%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E4%BB%8D%E6%9C%AA%E9%81%94%E5%85%B1%E8%AD%98-%E6%9C%80%E5%A4%A7%E7%99%A5%E7%B5%90%E5%9C%A8%E6%AD%A4-063359730.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-18T15:40:00+08:00",
+      "last_checked_at": "2026-12-18T15:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media（Taisounds original carried on Yahoo mirror page; Taisounds original URL for this piece not in DB, so mirror page stands as this content group master）",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2691",
+      "media": "三立iNEWS SETN",
+      "title": "快訊／美光財報後 工會調解結果曝",
+      "url": "https://inews.setn.com/news/1957895",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-18T15:40:00+08:00",
+      "last_checked_at": "2026-12-18T15:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2659",
