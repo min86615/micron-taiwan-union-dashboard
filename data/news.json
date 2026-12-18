@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-18T21:37:08.097836+08:00",
-    "record_count": 2044,
+    "generated_at": "2026-12-19T01:28:44.550822+08:00",
+    "record_count": 2051,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2721",
+      "media": "聯合報 (UDN news)",
+      "title": "美光桃園廠勞資協商破局告終",
+      "url": "https://udn.com/news/story/7324/9949425",
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "display_at": "2026-12-19T00:00:00+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2699",
       "media": "自由時報（Liberty Times）",
@@ -82,6 +100,25 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2722",
+      "media": "東森新聞（授權轉載中央社）",
+      "title": "與桃園工會調解未達成協議 美光：願持續對話",
+      "url": "https://news.ebc.net.tw/news/business/586308",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T16:45:00+08:00",
+      "display_at": "2026-12-18T16:45:00+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612180167.aspx"
+    },
+    {
       "id": "news-2713",
       "media": "聯合報（UDN news）",
       "title": "勞資爭議調解破局 美光公司回應出爐",
@@ -91,6 +128,44 @@
       "display_at": "2026-12-18T16:34:10+08:00",
       "listed_at": "2026-12-18T21:30:00+08:00",
       "last_checked_at": "2026-12-18T21:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2725",
+      "media": "經濟日報（聯合報系，UDN money）",
+      "title": "美光桃園廠勞資爭議再陷僵局…公司：調解破局深感遺憾 營運一切正常",
+      "url": "https://udn.com/news/story/7240/9948877",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T16:31:55+08:00",
+      "display_at": "2026-12-18T16:31:55+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2724",
+      "media": "自由時報經濟（ Liberty Times Finance）",
+      "title": "與桃園工會勞資調解未達協議 美光：持開放態度願持續對話",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5676991",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T16:02:46+08:00",
+      "display_at": "2026-12-18T16:02:46+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資",
@@ -154,6 +229,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2723",
+      "media": "經濟日報（聯合報系，UDN money）",
+      "title": "與桃園工會調解未達成協議 美光：願持續對話",
+      "url": "https://money.udn.com/money/story/5612/9948641",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T15:01:05+08:00",
+      "display_at": "2026-12-18T15:01:05+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612180167.aspx"
     },
     {
       "id": "news-2708",
@@ -271,6 +365,45 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2728",
+      "media": "聯合報 (UDN news channel path variant of money.udn master)",
+      "title": "未再約第5次 美光桃園廠勞資爭議協商破局",
+      "url": "https://udn.com/news/story/7240/9948668",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5648/9948668",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2720",
+      "media": "LINE TODAY 顯示頁 (Source: Newtalk新聞)",
+      "title": "歷經4次調解、1次協商仍破局！美光桃園工會寧「剪破漁網」助退會",
+      "url": "https://today.line.me/tw/v3/article/3NXjK2y",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_display_page",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-18/1077729",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2709",
