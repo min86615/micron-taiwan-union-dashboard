@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T01:28:44.550822+08:00",
-    "record_count": 2051,
+    "generated_at": "2026-12-19T03:27:29.473553+08:00",
+    "record_count": 2053,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2730",
+      "media": "聯合報 (UDN news-channel path variant)",
+      "title": "美光桃園廠勞資協商破局告終",
+      "url": "https://udn.com/news/story/7240/9949425",
+      "published_date": "2026-12-19",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "display_at": "2026-12-19T00:00:00+08:00",
+      "listed_at": "2026-12-19T03:22:00+08:00",
+      "last_checked_at": "2026-12-19T03:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7324/9949425"
+    },
     {
       "id": "news-2721",
       "media": "聯合報 (UDN news)",
@@ -80,6 +98,24 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://setn.com/news/1957837"
+    },
+    {
+      "id": "news-2729",
+      "media": "聯合報 (UDN news-channel path variant)",
+      "title": "美光桃園廠勞資爭議不成立 工會籲大家退會",
+      "url": "https://udn.com/news/story/7240/9948980",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T17:11:34+08:00",
+      "display_at": "2026-12-18T17:11:34+08:00",
+      "listed_at": "2026-12-19T03:22:00+08:00",
+      "last_checked_at": "2026-12-19T03:22:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9948980"
     },
     {
       "id": "news-2712",
