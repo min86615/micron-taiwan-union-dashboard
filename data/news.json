@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T15:24:25.768533+08:00",
-    "record_count": 2066,
+    "generated_at": "2026-12-19T17:29:57.728331+08:00",
+    "record_count": 2071,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -33,6 +33,24 @@
       "display_at": "2026-12-19T00:00:00+08:00",
       "listed_at": "2026-12-19T01:20:00+08:00",
       "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2767",
+      "media": "鏡週刊 Mirror Media",
+      "title": "美光勞資爭議／美光桃園工會態度急轉彎引誠信爭議",
+      "url": "https://www.mirrormedia.mg/story/20261219edi016",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T21:42:00+08:00",
+      "display_at": "2026-12-18T21:42:00+08:00",
+      "listed_at": "2026-12-19T17:15:00+08:00",
+      "last_checked_at": "2026-12-19T17:15:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
@@ -263,6 +281,24 @@
       "topics": [
         "工會／勞資",
         "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2766",
+      "media": "太報 TaiSounds（原始文章，本輪直接抽取全文）",
+      "title": "美光桃園工會呼籲會員退會！理事長引蔡康永金句　籲以自救會方式爭取權益",
+      "url": "https://www.taisounds.com/news/content/76/316040",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T15:31:00+08:00",
+      "display_at": "2026-12-18T15:31:00+08:00",
+      "listed_at": "2026-12-19T17:12:00+08:00",
+      "last_checked_at": "2026-12-19T17:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
       ],
       "status": "reported",
       "source_type": "media",
@@ -515,6 +551,46 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2769",
+      "media": "Yahoo新聞 (distribution copy of 自由時報/LTN)",
+      "title": "美光桃園工會4度調解破局 籲會員「退會」循自救會模式拿獎金",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%834%E5%BA%A6%E8%AA%BF%E8%A7%A3%E7%A0%B4%E5%B1%80-%E7%B1%B2%E6%9C%83%E5%93%A1-%E9%80%80%E6%9C%83-%E5%BE%AA%E8%87%AA%E6%95%91%E6%9C%83%E6%A8%A1%E5%BC%8F%E6%8B%BF%E7%8D%8E%E9%87%91-104133056.html",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T17:06:00+08:00",
+      "last_checked_at": "2026-12-19T17:06:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/breakingnews/5677228",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2770",
+      "media": "Yahoo新聞 (distribution copy of 太報 TaiSounds)",
+      "title": "美光桃園工會呼籲會員退會！理事長引蔡康永金句 籲以自救會方式爭取權益",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E5%91%BC%E7%B1%B2%E6%9C%83%E5%93%A1%E9%80%80%E6%97%9C-%E7%90%86%E4%BA%8B%E9%95%B7%E5%BC%95%E8%94%A1%E5%BA%B7%E6%B0%B8%E9%87%91%E5%8F%A5-%E7%B1%B2%E4%BB%A5%E5%80%8B%E4%BA%BA%E6%88%96%E8%87%AA%E6%95%91%E6%9C%83%E6%96%B9%E5%BC%8F%E7%88%AD%E5%8F%96%E6%AC%8A%E7%9B%8A-073107931.html",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T17:06:00+08:00",
+      "last_checked_at": "2026-12-19T17:06:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.taisounds.com/news/content/76/316040",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2764",
@@ -795,6 +871,43 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://mirrormedia.mg/story/20261217edi070"
+    },
+    {
+      "id": "news-2760",
+      "media": "鏡週刊 Mirror Media（原始文章）",
+      "title": "獨家／沒地點、沒時間、沒表單！美光桃園工會會員退會卡關 基層無奈求助無門",
+      "url": "https://www.mirrormedia.mg/story/20261218edi033",
+      "published_date": "2026-12-17",
+      "published_at": "2026-12-17T21:20:00+08:00",
+      "display_at": "2026-12-17T21:20:00+08:00",
+      "listed_at": "2026-12-19T13:10:00+08:00",
+      "last_checked_at": "2026-12-19T13:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
+    {
+      "id": "news-2761",
+      "media": "LINE TODAY 顯示頁（Source: 鏡週刊 Mirror Media）",
+      "title": "美光勞資爭議／美光桃園工會態度急轉彎引誠信爭議",
+      "url": "https://today.line.me/tw/v3/article/qo3QyVy",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-17T21:20:00+08:00",
+      "listed_at": "2026-12-19T13:05:00+08:00",
+      "last_checked_at": "2026-12-19T13:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_display_page",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261218edi033",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2658",
@@ -36151,41 +36264,23 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-2760",
-      "media": "鏡週刊 Mirror Media（原始文章）",
-      "title": "獨家／沒地點、沒時間、沒表單！美光桃園工會會員退會卡關 基層無奈求助無門",
-      "url": "https://www.mirrormedia.mg/story/20261218edi033",
+      "id": "news-2768",
+      "media": "鏡週刊 mirror page（文｜三立新聞網）",
+      "title": "快訊／美光財報後 工會調解結果曝",
+      "url": "https://www.mirrormedia.mg/external/setn_1957895",
       "published_date": null,
       "published_at": null,
       "display_at": null,
-      "listed_at": "2026-12-19T13:10:00+08:00",
-      "last_checked_at": "2026-12-19T13:10:00+08:00",
+      "listed_at": "2026-12-19T17:14:00+08:00",
+      "last_checked_at": "2026-12-19T17:14:00+08:00",
       "language": "TW",
       "topics": [
-        "工會／勞資"
-      ],
-      "status": "reported",
-      "source_type": "media",
-      "duplicate_of": null,
-      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
-    },
-    {
-      "id": "news-2761",
-      "media": "LINE TODAY 顯示頁（Source: 鏡週刊 Mirror Media）",
-      "title": "美光勞資爭議／美光桃園工會態度急轉彎引誠信爭議",
-      "url": "https://today.line.me/tw/v3/article/qo3QyVy",
-      "published_date": null,
-      "published_at": null,
-      "display_at": null,
-      "listed_at": "2026-12-19T13:05:00+08:00",
-      "last_checked_at": "2026-12-19T13:05:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
+        "工會／勞資",
+        "勞資調解"
       ],
       "status": "syndicated",
-      "source_type": "aggregator_display_page",
-      "duplicate_of": "https://www.mirrormedia.mg/story/20261218edi033",
+      "source_type": "aggregator",
+      "duplicate_of": "https://inews.setn.com/news/1957895",
       "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
