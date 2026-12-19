@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T11:27:17.724608+08:00",
-    "record_count": 2062,
+    "generated_at": "2026-12-19T13:20:13.746033+08:00",
+    "record_count": 2064,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -36108,6 +36108,44 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2760",
+      "media": "鏡週刊 Mirror Media（原始文章）",
+      "title": "獨家／沒地點、沒時間、沒表單！美光桃園工會會員退會卡關 基層無奈求助無門",
+      "url": "https://www.mirrormedia.mg/story/20261218edi033",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-19T13:10:00+08:00",
+      "last_checked_at": "2026-12-19T13:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-2761",
+      "media": "LINE TODAY 顯示頁（Source: 鏡週刊 Mirror Media）",
+      "title": "美光勞資爭議／美光桃園工會態度急轉彎引誠信爭議",
+      "url": "https://today.line.me/tw/v3/article/qo3QyVy",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-19T13:05:00+08:00",
+      "last_checked_at": "2026-12-19T13:05:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_display_page",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261218edi033",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2704",
