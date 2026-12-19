@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T13:20:13.746033+08:00",
-    "record_count": 2064,
+    "generated_at": "2026-12-19T15:24:25.768533+08:00",
+    "record_count": 2066,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -515,6 +515,47 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2764",
+      "media": "自由時報 (Liberty Times, AMP path variant)",
+      "title": "美光桃園工會4度調解破局 籲會員「退會」循自救會模式拿獎金",
+      "url": "https://news.ltn.com.tw/amp/news/life/breakingnews/5677228",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T15:45:00+08:00",
+      "last_checked_at": "2026-12-19T15:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/breakingnews/5677228",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2763",
+      "media": "Yahoo新聞 TW mirror of Newtalk新聞",
+      "title": "歷經4次調解、1次協商仍破局！美光桃園工會寧「剪破漁網」助退會",
+      "url": "https://news.yahoo.com/%E6%AD%B7%E7%B6%934%E6%AC%A1%E8%AA%A1%E8%A7%A3-1%E6%AC%A1%E5%8D%94%E5%95%86%E4%BB%8D%E7%A0%B4%E5%B1%80-%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E5%AF%A7-%E5%89%AA%E7%A0%B4%E6%BC%81%E7%B6%B2-%E5%8A%A9%E9%80%80%E6%9C%83-074913813.html",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T15:45:00+08:00",
+      "last_checked_at": "2026-12-19T15:45:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-18/1077729",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2754",
