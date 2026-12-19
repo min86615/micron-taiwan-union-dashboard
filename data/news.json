@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T17:31:54.057446+08:00",
-    "record_count": 2071,
+    "generated_at": "2026-12-19T23:19:33.442209+08:00",
+    "record_count": 2075,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -209,6 +209,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202612180167.aspx"
+    },
+    {
+      "id": "news-2781",
+      "media": "聯合報（UDN）",
+      "title": "勞資爭議調解破局 美光公司回應出爐",
+      "url": "https://money.udn.com/money/story/7240/9948882",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T16:34:10+08:00",
+      "display_at": "2026-12-18T16:34:10+08:00",
+      "listed_at": "2026-12-19T23:20:00+08:00",
+      "last_checked_at": "2026-12-19T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "original_media",
+      "duplicate_of": null
     },
     {
       "id": "news-2742",
@@ -570,6 +589,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2780",
+      "media": "太報 TaiSounds",
+      "title": "遺憾！美光桃園勞資調解仍未達共識 最大癥結在此",
+      "url": "https://taisounds.com/news/content/76/316023",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T23:20:00+08:00",
+      "last_checked_at": "2026-12-19T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "original_media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2769",
@@ -3643,6 +3682,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2778",
+      "media": "聯合報（UDN）",
+      "title": "不滿成立關係企業工會卡關 美光桃園工會理事長市府前絕食抗議",
+      "url": "https://udn.com/news/story/7240/9924749",
+      "published_date": "2026-12-07",
+      "published_at": null,
+      "display_at": "2026-12-07T12:00:00+08:00",
+      "listed_at": "2026-12-19T23:20:00+08:00",
+      "last_checked_at": "2026-12-19T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "original_media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2646",
@@ -36128,6 +36186,25 @@
       ],
       "status": "reported",
       "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2784",
+      "media": "中國時報",
+      "title": "華航美光工會靜坐5小時終盼到鄭文燦表態",
+      "url": "https://chinatimes.com/realtimenews/20171219005405-260405",
+      "published_date": "2017-12-19",
+      "published_at": null,
+      "display_at": "2017-12-19T12:00:00+08:00",
+      "listed_at": "2026-12-19T23:20:00+08:00",
+      "last_checked_at": "2026-12-19T23:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "original_media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
