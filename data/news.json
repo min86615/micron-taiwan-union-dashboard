@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T23:19:33.442209+08:00",
-    "record_count": 2075,
+    "generated_at": "2026-12-20T01:22:40.151231+08:00",
+    "record_count": 2077,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2789",
+      "media": "世界新聞網 World Journal（聯合報系）",
+      "title": "美光桃園廠勞資協商4度破局 工會喊退會自救",
+      "url": "https://worldjournal.com/wj/story/121221/9950211",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-19T00:00:00+08:00",
+      "listed_at": "2026-12-20T01:10:00+08:00",
+      "last_checked_at": "2026-12-20T01:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "news_site",
+      "duplicate_of": "https://udn.com/news/story/7324/9949425",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
+    },
     {
       "id": "news-2730",
       "media": "聯合報 (UDN news-channel path variant)",
@@ -154,6 +173,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2790",
+      "media": "聯合報 (UDN, AMP display variant)",
+      "title": "美光桃園廠勞資爭議不成立 工會籲大家退會",
+      "url": "https://udn.com/news/amp/story/7240/9948980",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-18T17:11:34+08:00",
+      "listed_at": "2026-12-20T01:20:00+08:00",
+      "last_checked_at": "2026-12-20T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "news_site",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9948980",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2729",
