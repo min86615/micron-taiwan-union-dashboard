@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T01:22:40.151231+08:00",
-    "record_count": 2077,
+    "generated_at": "2026-12-20T05:26:04.102676+08:00",
+    "record_count": 2078,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -627,6 +627,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2791",
+      "media": "Yahoo News mirror (Source: 中時新聞網)",
+      "title": "美光勞資協商破局！第4次調解不成立 工會仍握罷工權",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E5%8D%94%E5%95%86%E7%A0%B4%E5%B1%80-%E7%AC%AC4%E6%AC%A1%E8%AA%BF%E8%A7%A3%E4%B8%8D%E6%88%90%E7%AB%8B-%E5%B7%A5%E6%9C%83%E4%BB%8D%E6%8F%A1%E7%BD%B7%E5%B7%A5%E6%AC%8A-070505244.html",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-20T05:35:00+08:00",
+      "last_checked_at": "2026-12-20T05:35:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_display_page",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261218003188-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2780",
