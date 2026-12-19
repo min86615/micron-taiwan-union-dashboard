@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T09:28:59.224897+08:00",
-    "record_count": 2060,
+    "generated_at": "2026-12-19T11:27:17.724608+08:00",
+    "record_count": 2062,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -515,6 +515,47 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2754",
+      "media": "自由時報 (Liberty Times, Taoyuan-section path variant)",
+      "title": "美光桃園工會4度調解破局 籲會員「退會」循自救會模式拿獎金",
+      "url": "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5677228",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T11:20:00+08:00",
+      "last_checked_at": "2026-12-19T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (path variant of master record)",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/breakingnews/5677228",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2753",
+      "media": "經濟日報 money-channel AMP path variant",
+      "title": "與桃園工會調解未達成協議 美光：願持續對話",
+      "url": "https://money.udn.com/money/amp/story/5612/9948641",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-19T11:20:00+08:00",
+      "last_checked_at": "2026-12-19T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (path variant of master record)",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612180167.aspx",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2745",
