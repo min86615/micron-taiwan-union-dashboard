@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-19T07:35:33.334195+08:00",
-    "record_count": 2059,
+    "generated_at": "2026-12-19T09:28:59.224897+08:00",
+    "record_count": 2060,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -210,6 +210,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2748",
+      "media": "經濟日報（聯合報系，UDN money 頻道路徑變體）",
+      "title": "美光桃園廠勞資爭議再陷僵局 公司：調解破局深感遺憾 營運一切正常",
+      "url": "https://money.udn.com/money/story/5612/9948877",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T16:31:55+08:00",
+      "display_at": "2026-12-18T16:31:55+08:00",
+      "listed_at": "2026-12-19T09:20:00+08:00",
+      "last_checked_at": "2026-12-19T09:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://udn.com/news/story/7240/9948877"
     },
     {
       "id": "news-2725",
