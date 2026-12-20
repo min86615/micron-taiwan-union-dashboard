@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-21T01:30:54.867414+08:00",
-    "record_count": 2117,
+    "generated_at": "2026-12-21T01:42:49.531895+08:00",
+    "record_count": 2118,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -12689,6 +12689,25 @@
       "status": "reported",
       "source_type": "original_reporter",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2858",
+      "media": "The Standard (HK)",
+      "title": "Taiwan union ends bonus talks with Micron after 'defeat'",
+      "url": "https://thestandard.com.hk/china/article/348292/Taiwan-union-ends-bonus-talks-with-Micron-after-defeat",
+      "published_date": "2026-11-12",
+      "published_at": "2026-11-12T14:15:00+08:00",
+      "display_at": "2026-11-12T14:15:00+08:00",
+      "listed_at": "2026-12-20T23:12:00+08:00",
+      "last_checked_at": "2026-12-20T23:32:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.france24.com/en/live-news/20261112-taiwan-union-ends-bonus-talks-with-micron-after-defeat"
     },
     {
       "id": "news-1315",
