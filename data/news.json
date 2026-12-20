@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T09:14:59.141148+08:00",
-    "record_count": 2079,
+    "generated_at": "2026-12-20T11:45:58.353298+08:00",
+    "record_count": 2080,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -453,6 +453,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2796",
+      "media": "經濟日報（聯合報系，UDN money）",
+      "title": "未再約第5次！美光桃園廠勞資爭議協商破局",
+      "url": "https://money.udn.com/money/story/5612/9948668",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T15:08:31+08:00",
+      "display_at": "2026-12-18T15:08:31+08:00",
+      "listed_at": null,
+      "last_checked_at": "2026-12-20T11:50:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5648/9948668"
     },
     {
       "id": "news-2744",
