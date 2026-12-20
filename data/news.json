@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T15:15:21.600351+08:00",
-    "record_count": 2081,
+    "generated_at": "2026-12-20T17:22:59.795022+08:00",
+    "record_count": 2082,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -24,6 +24,24 @@
       "source_type": "original_media",
       "duplicate_of": null,
       "updated_date_note": "資料更新 2026/12/20 08:22（台灣時間）"
+    },
+    {
+      "id": "news-2800",
+      "media": "Crypto Briefing (independent rewrite citing etnews as original)",
+      "title": "Micron slows hiring at Hiroshima fab as housing and labor strain the region",
+      "url": "https://cryptobriefing.com/micron-slows-hiring-hiroshima-fab",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-19T23:10:00-05:00",
+      "display_at": "2026-12-19T23:10:00-05:00",
+      "listed_at": "2026-12-20T17:35:00+08:00",
+      "last_checked_at": "2026-12-20T17:35:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
     },
     {
       "id": "news-2799",
