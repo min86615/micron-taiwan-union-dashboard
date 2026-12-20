@@ -1,10 +1,30 @@
 {
   "summary": {
-    "generated_at": "2026-12-21T01:42:49.531895+08:00",
-    "record_count": 2118,
+    "generated_at": "2026-12-21T03:35:26.289183+08:00",
+    "record_count": 2122,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2866",
+      "media": "報新聞 ripple.yam.com 網域別名（same article as n.yam.com）",
+      "title": "美光桃園勞資第4次調解不成立 卡在和平義務條款 工會呼籲會員退會改走個人調解",
+      "url": "https://ripple.yam.com/Article/20261220830488",
+      "published_date": "2026-12-20",
+      "published_at": null,
+      "display_at": "2026-12-20T12:00:00+08:00",
+      "listed_at": "2026-12-21T03:20:00+08:00",
+      "last_checked_at": "2026-12-21T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://n.yam.com/Article/20261220830488",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
     {
       "id": "news-2794",
       "media": "報新聞（yam.com / contentplatform.info）",
@@ -702,6 +722,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2865",
+      "media": "UDN（聯合報系）7238 管道變體",
+      "title": "美光桃園廠勞資爭議不成立 工會籲大家退會",
+      "url": "https://udn.com/news/story/7238/9948980",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-21T03:20:00+08:00",
+      "last_checked_at": "2026-12-21T03:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9948980",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2864",
@@ -3484,6 +3523,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2871",
+      "media": "TechNews 科技新報（date-format path variant of recorded master）",
+      "title": "跨廠工會遲未獲准，美光工會幹部在桃園市府前絕食抗議",
+      "url": "https://finance.technews.tw/2026/12/08/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall",
+      "published_date": "2026-12-08",
+      "published_at": null,
+      "display_at": "2026-12-08T12:00:00+08:00",
+      "listed_at": "2026-12-21T03:21:00+08:00",
+      "last_checked_at": "2026-12-21T03:21:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://finance.technews.tw/2026-12-08/micron-taiwan-union-leaders-launch-indefinite-hunger-strike-targeting-taoyuan-city-hall",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2493",
@@ -20797,6 +20855,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2867",
+      "media": "Yahoo!ファイナンス mirror page（finance.yahoo.co.jp，ロイター配信）",
+      "title": "米マイクロン、27年から全世界で業績連動報酬導入へ 台湾労組の圧力受け",
+      "url": "https://finance.yahoo.co.jp/news/detail/45c316509b0e662d4ebfbdc0939713540e59131c",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-21T03:20:00+08:00",
+      "last_checked_at": "2026-12-21T03:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.reuters.com/technology/micron-introduces-quarterly-employee-bonus-tied-profits-2026-10-22/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2688",
