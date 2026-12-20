@@ -1,10 +1,30 @@
 {
   "summary": {
-    "generated_at": "2026-12-20T05:26:04.102676+08:00",
-    "record_count": 2078,
+    "generated_at": "2026-12-20T09:14:59.141148+08:00",
+    "record_count": 2079,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2794",
+      "media": "報新聞（yam.com / contentplatform.info）",
+      "title": "美光桃園勞資第4次調解不成立 卡在和平義務條款 工會呼籲會員退會改走個人調解",
+      "url": "https://n.yam.com/Article/20261220830488",
+      "published_date": "2026-12-20",
+      "published_at": "2026-12-20T08:19:00+08:00",
+      "display_at": "2026-12-20T08:19:00+08:00",
+      "listed_at": "2026-12-20T09:15:00+08:00",
+      "last_checked_at": "2026-12-20T09:15:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "original_media",
+      "duplicate_of": null,
+      "updated_date_note": "資料更新 2026/12/20 08:22（台灣時間）"
+    },
     {
       "id": "news-2789",
       "media": "世界新聞網 World Journal（聯合報系）",
