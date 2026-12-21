@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T05:33:29.195557+08:00",
-    "record_count": 2143,
+    "generated_at": "2026-12-22T07:28:49.442336+08:00",
+    "record_count": 2146,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -780,6 +780,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2914",
+      "media": "MSN (Newtalk copy)",
+      "title": "歷經4次調解、1次協商仍破局！美光桃園工會寧「剪破漁網」助退會",
+      "url": "https://www.msn.com/zh-tw/money/topstories/%E6%AD%B7%E7%B6%934%E6%AC%A1%E8%AA%BF%E8%A7%A3-1%E6%AC%A1%E5%8D%94%E5%95%86%E4%BB%8D%E7%A0%B4%E5%B1%80-%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E5%AF%A7-%E5%89%AA%E7%A0%B4%E6%BC%81%E7%B6%B2-%E5%8A%A9%E9%80%80%E6%9C%83/ar-AA2jPPuh",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-22T07:12:00+08:00",
+      "last_checked_at": "2026-12-22T07:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-18/1077729",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2905",
@@ -1816,6 +1836,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2915",
+      "media": "UDN (copy of CNA)",
+      "title": "美光桃園工會結束絕食行動 12/18勞資調解會議",
+      "url": "https://money.udn.com/money/story/7240/9938846",
+      "published_date": "2026-12-14",
+      "published_at": "2026-12-14T12:22:13+08:00",
+      "display_at": "2026-12-14T12:22:13+08:00",
+      "listed_at": "2026-12-22T07:12:00+08:00",
+      "last_checked_at": "2026-12-22T07:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202612140081.aspx"
     },
     {
       "id": "news-2545",
@@ -33473,7 +33512,7 @@
       ],
       "status": "syndicated",
       "source_type": "media",
-      "duplicate_of": "https://finance.technews.tw/2026-09-11/micron-taiwan-employees-each-receive-a-nt1-million-appreciation-bonus/",
+      "duplicate_of": "https://finance.technews.tw/2026/09/11/micron-taiwan-employees-each-receive-a-nt1-million-appreciation-bonus/",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
@@ -37062,6 +37101,26 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2916",
+      "media": "TEEPR 新聞雲",
+      "title": "美光桃園勞資第4次調解破局！錢談好了，卡在「和平義務條款」",
+      "url": "https://www.teepr.com/1971012/teepr/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E4%BB%8D%E6%9C%AA%E9%81%94%E5%8D%94%E8%AD%B0%EF%BC%81%E7%BE%8E%E5%85%89%EF%BC%9A%E5%B7%A5%E6%9C%83%E5%B7%B2%E6%8E%A5%E5%8F%97",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-22T07:12:00+08:00",
+      "last_checked_at": "2026-12-22T07:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2834",
