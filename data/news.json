@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-21T15:20:06.257099+08:00",
-    "record_count": 2125,
+    "generated_at": "2026-12-22T01:15:24.860613+08:00",
+    "record_count": 2137,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -761,6 +761,47 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2905",
+      "media": "LINE TODAY 轉載鏡面（源文章為自由時報，由記者謝武雄／桃園報導）",
+      "title": "美光桃園工會4度調解破局 籲會員「退會」循自救會模式拿獎金 | 自由電子報 | LINE TODAY",
+      "url": "https://today.line.me/tw/v3/article/aG71k23",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-22T01:20:00+08:00",
+      "last_checked_at": "2026-12-22T01:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://news.ltn.com.tw/news/life/breakingnews/5677228",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2901",
+      "media": "TVBS TECH（同一文章之 tech 子站副本）",
+      "title": "4度調解仍破局、與桃園工會未達協議！美光：願進行對話",
+      "url": "https://tech.tvbs.com.tw/money/4067243",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:11:00+08:00",
+      "last_checked_at": "2026-12-21T19:11:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.tvbs.com.tw/money/4067243",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2865",
@@ -1601,6 +1642,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2907",
+      "media": "NEWSjp（NNA 全文轉載；master 為 NNA Global Navi 頁 news-2633）",
+      "title": "【台湾】マイクロン桃園労組、ハンスト終了＝18日調停［ＩＴ］",
+      "url": "https://news.jp/i/1505616398293663779",
+      "published_date": "2026-12-15",
+      "published_at": null,
+      "display_at": "2026-12-15T12:00:00+08:00",
+      "listed_at": "2026-12-22T01:20:00+08:00",
+      "last_checked_at": "2026-12-22T01:20:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://nnaglobalnavi.com/?p=37292",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2678",
@@ -21011,25 +21073,6 @@
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
-      "id": "news-2418",
-      "media": "民報 PeopleNews",
-      "title": "搬灌籃高手、進擊的巨人喊話 美光工會：多爭1元全台員工有份",
-      "url": "https://peoplenews.tw/articles/hot-news/63034",
-      "published_date": "2026-10-22",
-      "published_at": null,
-      "display_at": "2026-10-22T12:00:00+08:00",
-      "listed_at": "2026-12-11T09:24:00+08:00",
-      "last_checked_at": "2026-12-11T15:45:00+08:00",
-      "language": "TW",
-      "topics": [
-        "工會／勞資"
-      ],
-      "status": "syndicated",
-      "source_type": "media",
-      "duplicate_of": "https://www.peoplenews.tw/articles/economic-news/63034",
-      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
-    },
-    {
       "id": "news-1967",
       "media": "PChome Online 股市 (CNA wire copy)",
       "title": "美光回應工會訴求獎酬升級 增季度分潤獎金結構調薪",
@@ -23244,6 +23287,65 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2883",
+      "media": "中時新聞網 via Yahoo 新聞",
+      "title": "協商破局！台灣美光桃園工會明早啟動「24小時罷工」",
+      "url": "https://tw.news.yahoo.com/%E5%8D%94%E5%95%86%E7%A0%B4%E5%B1%80-%E5%8F%B0%E7%81%A3%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E6%98%8E%E6%97%A9%E5%95%9F%E5%8B%95-24%E5%B0%8F%E6%99%82%E7%BD%B7%E5%B7%A5-140329187.html",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:14:00+08:00",
+      "last_checked_at": "2026-12-21T19:14:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261021004799-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2902",
+      "media": "U.S. News（Reuters 電語轉錄）",
+      "title": "Micron, Taiwan Union Sign Deal to Withdraw From Mediation",
+      "url": "https://money.usnews.com/investing/news/articles/2026-10-21/micron-taiwan-union-sign-deal-withdraw-from-mediation",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:13:00+08:00",
+      "last_checked_at": "2026-12-21T19:13:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "wire_reprint",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-says-it-has-reached-agreement-with-taiwan-union-2026-10-21/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2899",
+      "media": "富途新聞（轉載財聯社）",
+      "title": "美光勞資糾紛峯迴路轉！稱與臺中工會已達成協議",
+      "url": "https://news.futunn.com/hk/post/1001781234",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:12:00+08:00",
+      "last_checked_at": "2026-12-21T19:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.cls.cn/detail/2511036",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2466",
       "media": "The Standard (HK) / Reuters",
       "title": "Micron, Taiwan union sign deal, withdraw from mediation",
@@ -23260,6 +23362,25 @@
       ],
       "status": "syndicated",
       "source_type": "syndicated",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-says-it-has-reached-agreement-with-taiwan-union-2026-10-21/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2418",
+      "media": "民報 PeopleNews",
+      "title": "搬灌籃高手、進擊的巨人喊話 美光工會：多爭1元全台員工有份",
+      "url": "https://peoplenews.tw/articles/hot-news/63034",
+      "published_date": "2026-10-21",
+      "published_at": null,
+      "display_at": "2026-10-21T12:00:00+08:00",
+      "listed_at": "2026-12-11T09:24:00+08:00",
+      "last_checked_at": "2026-12-11T15:45:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "wire_reprint",
       "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-says-it-has-reached-agreement-with-taiwan-union-2026-10-21/",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
@@ -24529,6 +24650,47 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202610200191.aspx"
+    },
+    {
+      "id": "news-2888",
+      "media": "Central Oregon Daily News (BLOX/Reuters wire copy)",
+      "title": "Micron union in Taiwan to launch one-day strike as bonus dispute escalates",
+      "url": "https://www.centraloregondaily.com/news/consumer/micron-union-in-taiwan-to-launch-strike-as-bonus-dispute-escalates/article_ca9fbdce-aa1b-5166-a29c-395b87954f0e.html",
+      "published_date": "2026-10-20",
+      "published_at": null,
+      "display_at": "2026-10-20T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:13:00+08:00",
+      "last_checked_at": "2026-12-21T19:13:00+08:00",
+      "language": "EN",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "wire_reprint",
+      "duplicate_of": "https://www.reuters.com/business/world-at-work/micron-union-taiwan-launch-strike-bonus-dispute-escalates-2026-10-20/",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2884",
+      "media": "鏡報／LINE TODAY",
+      "title": "美光工會宣布22日罷工！怒批董事會開完仍等不到分潤方案",
+      "url": "https://today.line.me/tw/v3/article/vXLoN73",
+      "published_date": "2026-10-20",
+      "published_at": null,
+      "display_at": "2026-10-20T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:10:00+08:00",
+      "last_checked_at": "2026-12-21T19:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.mirrordaily.news/story/92801",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1908",
@@ -26775,6 +26937,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2900",
+      "media": "富途新聞（轉載財聯社）",
+      "title": "美光台湾工会投票决定罢工 内存短缺问题或愈发恶化",
+      "url": "https://news.futunn.com/post/1000704102",
+      "published_date": "2026-10-08",
+      "published_at": "2026-10-08T00:54:00+08:00",
+      "display_at": "2026-10-08T00:54:00+08:00",
+      "listed_at": "2026-12-21T19:12:00+08:00",
+      "last_checked_at": "2026-12-21T19:12:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.cls.cn/detail/2499332"
     },
     {
       "id": "news-2706",
@@ -32176,6 +32356,66 @@
       "status": "syndicated",
       "source_type": "syndicated",
       "duplicate_of": "https://www.reuters.com/world/asia-pacific/microns-taiwan-workers-get-rewards-worth-up-68-months-pay-2026-09-11"
+    },
+    {
+      "id": "news-2885",
+      "media": "鏡週刊／LINE TODAY",
+      "title": "美光釀罷工／工會出面批公司沒有誠信 拆解「薪酬68個月」話術",
+      "url": "https://today.line.me/tw/v3/article/YaRo9BM",
+      "published_date": "2026-09-14",
+      "published_at": null,
+      "display_at": "2026-09-14T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:11:00+08:00",
+      "last_checked_at": "2026-12-21T19:11:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20260914-180fin-164235",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2886",
+      "media": "鏡週刊 Mirror Media via Yahoo 新聞",
+      "title": "美光工會回擊公司以單次獎金帶風向　本週舉辦團結活動",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%B7%A5%E6%9C%83%E5%9B%9E%E6%93%8A%E5%85%AC%E5%8F%B8%E4%BB%A5%E5%96%AE%E6%AC%A1%E7%8D%8E%E9%87%91%E5%B8%B6%E9%A2%A8%E5%90%91-%E6%9C%AC%E9%80%B1%E8%88%89%E8%BE%A6%E5%9C%98%E7%B5%90%E6%B4%BB%E5%8B%95-091100968.html",
+      "published_date": "2026-09-14",
+      "published_at": null,
+      "display_at": "2026-09-14T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:11:00+08:00",
+      "last_checked_at": "2026-12-21T19:11:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20260914-180fin-164235",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2887",
+      "media": "凤凰网大风号「芯智讯」（UGC 平台，無原始獨家資訊）",
+      "title": "史上最高奖金遭拒！美光台湾工会：拟继续罢工",
+      "url": "https://i.ifeng.com/c/8wPsjWV2Nab",
+      "published_date": "2026-09-14",
+      "published_at": null,
+      "display_at": "2026-09-14T12:00:00+08:00",
+      "listed_at": "2026-12-21T19:11:00+08:00",
+      "last_checked_at": "2026-12-21T19:11:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20260914-180fin-164235",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-1066",
