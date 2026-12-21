@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-21T13:27:27.708227+08:00",
-    "record_count": 2124,
+    "generated_at": "2026-12-21T15:20:06.257099+08:00",
+    "record_count": 2125,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2880",
+      "media": "ETtoday 財經",
+      "title": "美光桃園工會退會規定不清？理事長稱「都不是會員」 程序惹議、會員扛風險",
+      "url": "https://finance.ettoday.net/news/3292331",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T13:40:00+08:00",
+      "display_at": "2026-12-21T13:40:00+08:00",
+      "listed_at": "2026-12-21T15:18:00+08:00",
+      "last_checked_at": "2026-12-21T15:18:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2866",
       "media": "報新聞 ripple.yam.com 網域別名（same article as n.yam.com）",
@@ -14,7 +32,7 @@
       "published_at": null,
       "display_at": "2026-12-20T12:00:00+08:00",
       "listed_at": "2026-12-21T03:20:00+08:00",
-      "last_checked_at": "2026-12-21T03:20:00+08:00",
+      "last_checked_at": "2026-12-21T15:15:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資",
@@ -128,7 +146,7 @@
       "published_at": "2026-12-19T00:00:00+08:00",
       "display_at": "2026-12-19T00:00:00+08:00",
       "listed_at": "2026-12-19T01:20:00+08:00",
-      "last_checked_at": "2026-12-19T01:20:00+08:00",
+      "last_checked_at": "2026-12-21T15:14:00+08:00",
       "language": "TW",
       "topics": [
         "工會／勞資"
