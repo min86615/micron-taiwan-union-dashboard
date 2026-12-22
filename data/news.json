@@ -1,10 +1,30 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T11:32:48.904829+08:00",
-    "record_count": 2148,
+    "generated_at": "2026-12-22T15:25:26.359103+08:00",
+    "record_count": 2149,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2923",
+      "media": "中時新聞網 (China Times)",
+      "title": "美光桃園工會調解破局！簡化退會程序、籲勿卡基層獎金",
+      "url": "https://chinatimes.com/realtimenews/20261222002853-260405",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T14:14:09+08:00",
+      "display_at": "2026-12-22T14:14:09+08:00",
+      "listed_at": "2026-12-22T15:25:00+08:00",
+      "last_checked_at": "2026-12-22T15:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2880",
       "media": "ETtoday 財經",
