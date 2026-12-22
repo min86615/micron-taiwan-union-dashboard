@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-22T07:28:49.442336+08:00",
-    "record_count": 2146,
+    "generated_at": "2026-12-22T11:32:48.904829+08:00",
+    "record_count": 2148,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -21035,6 +21035,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-2919",
+      "media": "鉅亨網 gfe-desktop mirror copy (Cnyes)",
+      "title": "美光桃園工會今起罷工24小時 公司：持續溝通並誠信協商",
+      "url": "https://gfe-desktop.cnyes.com/news/id/6635643",
+      "published_date": "2026-10-22",
+      "published_at": null,
+      "display_at": "2026-10-22T12:00:00+08:00",
+      "listed_at": "2026-12-22T11:20:00+08:00",
+      "last_checked_at": "2026-12-22T11:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6635643",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-2867",
       "media": "Yahoo!ファイナンス mirror page（finance.yahoo.co.jp，ロイター配信）",
       "title": "米マイクロン、27年から全世界で業績連動報酬導入へ 台湾労組の圧力受け",
@@ -24727,6 +24747,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.cna.com.tw/news/afe/202610200191.aspx"
+    },
+    {
+      "id": "news-2918",
+      "media": "China Times (cn simplified rendering of the recorded master article)",
+      "title": "美光获利爆发却拒绝合理分红！桃园工会22日声援式罢工",
+      "url": "https://chinatimes.com/cn/realtimenews/20261020002233-260405",
+      "published_date": "2026-10-20",
+      "published_at": null,
+      "display_at": "2026-10-20T12:00:00+08:00",
+      "listed_at": "2026-12-22T11:20:00+08:00",
+      "last_checked_at": "2026-12-22T11:20:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20261020002233-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2888",
