@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-23T01:19:51.185062+08:00",
-    "record_count": 2162,
+    "generated_at": "2026-12-23T03:16:35.026511+08:00",
+    "record_count": 2163,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2953",
+      "media": "鏡週刊 Mirror Media",
+      "title": "「不願出賣會員權益」和平義務未達共識 美光桃園工會開放會員退會",
+      "url": "https://mirrormedia.mg/story/20261222-236pol-164829",
+      "published_date": "2026-12-22",
+      "published_at": "2026-12-22T18:23:00+08:00",
+      "display_at": "2026-12-22T18:23:00+08:00",
+      "listed_at": "2026-12-23T03:25:00+08:00",
+      "last_checked_at": "2026-12-23T03:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "independent",
+      "duplicate_of": null
+    },
     {
       "id": "news-2923",
       "media": "中時新聞網 (China Times)",
