@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-23T03:16:35.026511+08:00",
-    "record_count": 2163,
+    "generated_at": "2026-12-23T07:20:56.243670+08:00",
+    "record_count": 2164,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -856,6 +856,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2956",
+      "media": "中國時報（時報資訊）",
+      "title": "《科技》美光勞資調解再卡關！薪酬方案獲接受 和平義務條款破局",
+      "url": "https://www.chinatimes.com/realtimenews/20261218003149-260405",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-23T07:30:00+08:00",
+      "last_checked_at": "2026-12-23T07:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://chinatimes.com/realtimenews/20261218003149-260410",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2914",
