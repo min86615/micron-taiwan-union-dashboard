@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-23T13:58:34.064298+08:00",
-    "record_count": 2167,
+    "generated_at": "2026-12-23T15:41:34.299995+08:00",
+    "record_count": 2169,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -118,6 +118,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2996",
+      "media": "Yahoo News mirror (Source: 鏡週刊Mirror Media)",
+      "title": "獨家／美光退會亂象橫生 工會遭質疑黑箱作業",
+      "url": "https://news.yahoo.com/%E7%8D%A8%E5%AE%B6-%E7%BE%8E%E5%85%89%E9%80%80%E6%9C%83%E4%BA%82%E8%B1%A1%E6%A9%AB%E7%94%9F-%E5%B7%A5%E6%9C%83%E9%81%AD%E8%B3%AA%E7%96%91%E9%BB%91%E7%AE%B1%E4%BD%9C%E6%A5%AD-040900249.html",
+      "published_date": "2026-12-21",
+      "published_at": "2026-12-21T12:09:00+08:00",
+      "display_at": "2026-12-21T12:09:00+08:00",
+      "listed_at": "2026-12-23T15:30:00+08:00",
+      "last_checked_at": "2026-12-23T15:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.mirrormedia.mg/story/20261221edi050"
     },
     {
       "id": "news-2949",
@@ -401,6 +419,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2997",
+      "media": "經濟日報／聯合報系 (UDN money, 7240-channel path variant)",
+      "title": "美光桃園廠勞資爭議不成立 工會籲大家退會",
+      "url": "https://money.udn.com/money/story/7240/9948980",
+      "published_date": "2026-12-18",
+      "published_at": "2026-12-18T17:11:34+08:00",
+      "display_at": "2026-12-18T17:11:34+08:00",
+      "listed_at": "2026-12-23T15:30:00+08:00",
+      "last_checked_at": "2026-12-23T15:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://money.udn.com/money/story/5612/9948980"
     },
     {
       "id": "news-2790",
