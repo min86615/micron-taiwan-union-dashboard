@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-23T07:20:56.243670+08:00",
-    "record_count": 2164,
+    "generated_at": "2026-12-23T13:58:34.064298+08:00",
+    "record_count": 2167,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -62,6 +62,44 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://chinatimes.com/realtimenews/20261222002853-260405"
+    },
+    {
+      "id": "news-2965",
+      "media": "Yahoo新聞 (distribution copy of Mirror Media)",
+      "title": "「不願出賣會員權益」和平義務未達共識 美光桃園工會開放會員退會",
+      "url": "https://news.yahoo.com/%E4%B8%8D%E9%A1%98%E5%87%BA%E8%B3%A3%E6%9C%83%E5%93%A1%E6%AC%8A%E7%9B%8A-%E5%92%8C%E5%B9%B3%E7%BE%A9%E5%8B%99%E6%9C%AA%E9%81%94%E5%85%B1%E8%AD%98-%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E9%96%8B%E6%94%BE%E6%9C%83%E5%93%A1%E9%80%80%E6%9C%83-102300479.html",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "display_at": "2026-12-22T12:00:00+08:00",
+      "listed_at": "2026-12-23T13:20:00+08:00",
+      "last_checked_at": "2026-12-23T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrormedia.mg/story/20261222-236pol-164829",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-2964",
+      "media": "Mirror Media mirror domain mnews.tw (同稿副本)",
+      "title": "「不願出賣會員權益」和平義務未達共識 美光桃園工會開放會員退會",
+      "url": "https://mnews.tw/story/mm-20261222-236pol-164829",
+      "published_date": "2026-12-22",
+      "published_at": null,
+      "display_at": "2026-12-22T12:00:00+08:00",
+      "listed_at": "2026-12-23T13:20:00+08:00",
+      "last_checked_at": "2026-12-23T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://mirrormedia.mg/story/20261222-236pol-164829",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2880",
@@ -856,6 +894,25 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-2966",
+      "media": "LINE TODAY (distribution copy of 太報 TaiSounds)",
+      "title": "美光桃園工會呼籲會員退會！理事長引蔡康永金句 籲以自救會方式爭取權益",
+      "url": "https://today.line.me/tw/v3/article/PGYnKn0",
+      "published_date": "2026-12-18",
+      "published_at": null,
+      "display_at": "2026-12-18T12:00:00+08:00",
+      "listed_at": "2026-12-23T13:20:00+08:00",
+      "last_checked_at": "2026-12-23T13:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.taisounds.com/news/content/76/316040",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2956",
