@@ -1,10 +1,29 @@
 {
   "summary": {
-    "generated_at": "2026-12-23T15:41:34.299995+08:00",
-    "record_count": 2169,
+    "generated_at": "2026-12-23T19:17:40.918390+08:00",
+    "record_count": 2170,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-2999",
+      "media": "Newtalk News",
+      "title": "調解破局！美光桃園工會停扣12月會費 退會門槛全降",
+      "url": "https://newtalk.tw/news/view/2026-12-23/1078463",
+      "published_date": "2026-12-23",
+      "published_at": "2026-12-23T17:03:00+08:00",
+      "display_at": "2026-12-23T17:03:00+08:00",
+      "listed_at": "2026-12-23T19:10:00+08:00",
+      "last_checked_at": "2026-12-23T19:10:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-2953",
       "media": "鏡週刊 Mirror Media",
