@@ -1,10 +1,28 @@
 {
   "summary": {
-    "generated_at": "2026-12-24T15:48:54.818498+08:00",
-    "record_count": 2172,
+    "generated_at": "2026-12-25T06:03:28.085719+08:00",
+    "record_count": 2176,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
+    {
+      "id": "news-3033",
+      "media": "三立新聞網 SETN",
+      "title": "遞交退工會申請遲未獲審 美光桃園廠員工：尋求司法救濟",
+      "url": "https://setn.com/news/1961092",
+      "published_date": "2026-12-24",
+      "published_at": "2026-12-24T17:00:00+08:00",
+      "display_at": "2026-12-24T17:00:00+08:00",
+      "listed_at": "2026-12-25T05:55:00+08:00",
+      "last_checked_at": "2026-12-25T05:55:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null
+    },
     {
       "id": "news-3026",
       "media": "ETtoday 財經雲",
@@ -1753,6 +1771,27 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-3034",
+      "media": "NNA ASIA",
+      "title": "マイクロン桃園労組、ハンスト終了＝18日調停",
+      "url": "https://www.nna.jp/news/2999072",
+      "published_date": "2026-12-16",
+      "published_at": null,
+      "display_at": "2026-12-16T12:00:00+08:00",
+      "listed_at": "2026-12-25T05:55:00+08:00",
+      "last_checked_at": "2026-12-25T05:55:00+08:00",
+      "language": "JP",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media (original wire; recorded as syndicated copy of existing group master)",
+      "duplicate_of": "https://nnaglobalnavi.com/?p=37292",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2673",
@@ -21725,7 +21764,7 @@
       ],
       "status": "syndicated",
       "source_type": "syndicated_wire",
-      "duplicate_of": "https://news.yahoo.co.jp/articles/92506fe5f09c987bf2e27c505b007239efa0c254",
+      "duplicate_of": "https://www.nna.jp/news/2980394",
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
@@ -37526,6 +37565,44 @@
       "source_type": "wire",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-3030",
+      "media": "未標示",
+      "title": "美光单季净利472亿美元，HBM盈利为何不及普通内存",
+      "url": "https://news.futunn.com/post/1007876530",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-24T17:14:00+08:00",
+      "last_checked_at": "2026-12-24T17:14:00+08:00",
+      "language": "SC",
+      "topics": [
+        "記憶體／HBM"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
+    },
+    {
+      "id": "news-3031",
+      "media": "未標示",
+      "title": "[search-snippet title only, body not verified] Mirror Media piece: Taoyuan union stance flip / credibility dispute",
+      "url": "https://news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E7%88%AD%E8%AD%B0-%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E6%85%8B%E5%BA%A6%E6%80%A5%E8%BD%8E%E5%BD%8E%E5%BC%95%E8%AA%A0%E4%BF%A1%E7%88%AD%E8%AD%B0-024200165.html",
+      "published_date": null,
+      "published_at": null,
+      "display_at": null,
+      "listed_at": "2026-12-24T17:12:00+08:00",
+      "last_checked_at": "2026-12-24T17:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "發布時間未核實（依指示不逐筆驗證，必要時才單筆開 MCP）；不臆造顯示日期，僅以首次追蹤日作列表排序參考。"
     },
     {
       "id": "news-2951",
