@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-25T13:21:02.600605+08:00",
-    "record_count": 2181,
+    "generated_at": "2026-12-25T17:12:49.146266+08:00",
+    "record_count": 2182,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -17137,6 +17137,25 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.bloomberg.com/news/articles/2026-11-05/micron-pauses-work-on-4-5-billion-taiwan-plant-after-labor-spat"
+    },
+    {
+      "id": "news-3044",
+      "media": "Futu (news.futunn.com)",
+      "title": "美光科技因勞資糾紛暫停45億美元臺灣芯片廠建設。",
+      "url": "https://news.futunn.com/hk/flash/1003536157/micron-technology-has-suspended-construction-of-its-4-5-billion",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-11-05T08:54:28.932000+00:00",
+      "listed_at": "2026-12-25T17:26:00+08:00",
+      "last_checked_at": "2026-12-25T17:20:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "aggregator_flash",
+      "duplicate_of": "https://www.bloomberg.com/news/articles/2026-11-05/micron-pauses-work-on-4-5-billion-taiwan-plant-after-labor-spat",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-0957",
