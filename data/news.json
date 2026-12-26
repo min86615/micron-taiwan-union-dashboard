@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-26T21:30:58.114832+08:00",
-    "record_count": 2191,
+    "generated_at": "2026-12-26T23:44:38.930185+08:00",
+    "record_count": 2198,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -9742,6 +9742,26 @@
       "duplicate_of": null
     },
     {
+      "id": "news-3059",
+      "media": "Yahoo News TW display page (mirror of PeopleNews 民報 master)",
+      "title": "美光桃園廠獎金沒了！工會轟協議不合理 今再戰資方",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A0%E7%8D%8E%E9%87%91%E6%B2%92%E4%BA%86-%E5%B7%A5%E6%9C%83%E8%BD%9F%E5%8D%94%E8%AD%B0%E4%B8%8D%E5%90%88%E7%90%86-%E4%BB%8A%E5%86%8D%E6%88%B0%E8%B3%87%E6%96%B9-210000195.html",
+      "published_date": "2026-11-25",
+      "published_at": null,
+      "display_at": "2026-11-25T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.peoplenews.tw/articles/economic-news/69715",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-1729",
       "media": "nippon.com (Jiji Press / JIJI wire content)",
       "title": "Metalworkers' Unions to Demand 15,000-Yen Pay Increases in 2027",
@@ -15455,6 +15475,26 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-3058",
+      "media": "Yahoo News TW display page (mirror of CNA 中央社 master)",
+      "title": "美光：已安排下次調解會議 與桃園工會繼續討論",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89-%E5%B7%B2%E5%AE%89%E6%8E%92%E4%B8%8B%E6%AC%A1%E8%AA%BF%E8%A7%A3%E6%9C%83%E8%AD%B0-%E8%88%87%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%B9%BC%E7%BA%8C%E8%A8%8E%E8%AB%96-124701359.html",
+      "published_date": "2026-11-06",
+      "published_at": null,
+      "display_at": "2026-11-06T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.cna.com.tw/news/afe/202611060324.aspx",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2187",
@@ -31034,6 +31074,48 @@
       "duplicate_of": null
     },
     {
+      "id": "news-3056",
+      "media": "Yahoo News TW display page (mirror of TaiSounds 太報 master)",
+      "title": "美光桃園工會稱「勞資調解破裂」 宣布推動罷工投票",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E6%A1%83%E5%9C%92%E5%B7%A5%E6%9C%83%E7%A8%B1-%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E7%A0%B4%E8%A3%82-%E5%AE%A3%E5%B8%83%E6%8E%A8%E5%8B%95%E7%BD%B7%E5%B7%A5%E6%8A%95%E7%A5%A8-113508979.html",
+      "published_date": "2026-09-21",
+      "published_at": null,
+      "display_at": "2026-09-21T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.taisounds.com/news/content/76/289906",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-3057",
+      "media": "Yahoo News TW display page (mirror of China Times 中國時報 master)",
+      "title": "美光勞資調解觸礁！工會宣布推動罷工投票",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%8B%9E%E8%B3%87%E8%AA%BF%E8%A7%A3%E8%A7%B8%E7%A4%81-%E5%B7%A5%E6%9C%83%E5%AE%A3%E5%B8%83%E6%8E%A8%E5%8B%95%E7%BD%B7%E5%B7%A5%E6%8A%95%E7%A5%A8-110759256.html",
+      "published_date": "2026-09-21",
+      "published_at": null,
+      "display_at": "2026-09-21T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "罷工",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.chinatimes.com/realtimenews/20260921003906-260405",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
       "id": "news-0344",
       "media": "LINE TODAY／太報",
       "title": "勞資談判破裂！美光桃園工會宣布推動罷工投票 公司回應：盼持續對話",
@@ -33843,6 +33925,44 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://www.reuters.com/world/asia-pacific/microns-taiwan-workers-get-rewards-worth-up-68-months-pay-2026-09-11"
+    },
+    {
+      "id": "news-3061",
+      "media": "Peoples Gazette (GazetteNGR, Nigeria)",
+      "title": "Micron's Taiwan workers to receive bonuses equalling 35 to 68 months' salaries",
+      "url": "https://gazettengr.com/microns-taiwan-workers-to-receive-bonuses-equalling-35-to-68-months-salaries/",
+      "published_date": "2026-09-11",
+      "published_at": null,
+      "display_at": "2026-09-11T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-3060",
+      "media": "Business Today Malaysia (explicit Reuters wire copy, credit \"_Reuters_\" on page)",
+      "title": "Micron Taiwan To Pay Employees Up To 68 Months Bonus",
+      "url": "https://www.businesstoday.com.my/2026-09-11/micron-taiwan-to-pay-employees-up-to-68-months-bonus/",
+      "published_date": "2026-09-11",
+      "published_at": null,
+      "display_at": "2026-09-11T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "EN",
+      "topics": [
+        "獎金／分紅"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://www.reuters.com/world/asia-pacific/microns-taiwan-workers-get-rewards-worth-up-68-months-pay-2026-09-11",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
       "id": "news-2591",
@@ -37741,6 +37861,26 @@
       "status": "syndicated",
       "source_type": "media",
       "duplicate_of": "https://cna.com.tw/news/aloc/201712180111.aspx",
+      "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-3062",
+      "media": "中國時報 (China Times, print archive)",
+      "title": "美光解雇工會理事長 調解破局",
+      "url": "https://www.chinatimes.com/newspapers/20171201000494-260503",
+      "published_date": "2017-12-01",
+      "published_at": null,
+      "display_at": "2017-12-01T12:00:00+08:00",
+      "listed_at": "2026-12-26T23:30:00+08:00",
+      "last_checked_at": "2026-12-26T23:30:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "reported",
+      "source_type": "media",
+      "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
     },
     {
