@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-27T13:16:08.888074+08:00",
-    "record_count": 2207,
+    "generated_at": "2026-12-27T17:16:53.391098+08:00",
+    "record_count": 2208,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -7401,6 +7401,24 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-3079",
+      "media": "Liberty Times Finance (Liberty Times) print view",
+      "title": "美光桃園工會：協商卡在勞動三權 未堅持15％分潤、只要求公開獎酬公式",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5658143/print",
+      "published_date": "2026-11-30",
+      "published_at": "2026-11-30T11:59:48+08:00",
+      "display_at": "2026-11-30T11:59:48+08:00",
+      "listed_at": "2026-12-27T17:12:00+08:00",
+      "last_checked_at": "2026-12-27T17:12:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5658143"
     },
     {
       "id": "news-1980",
