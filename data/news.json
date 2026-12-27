@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-27T11:22:25.589394+08:00",
-    "record_count": 2204,
+    "generated_at": "2026-12-27T13:16:08.888074+08:00",
+    "record_count": 2207,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -4045,6 +4045,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-3078",
+      "media": "自由時報（LTN）print view",
+      "title": "美光桃園工會絕食期間 爆2公司突改董事長、董事資料",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5667031/print",
+      "published_date": "2026-12-08",
+      "published_at": "2026-12-08T21:09:00+08:00",
+      "display_at": "2026-12-08T21:09:00+08:00",
+      "listed_at": "2026-12-27T13:25:00+08:00",
+      "last_checked_at": "2026-12-27T13:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5667031"
     },
     {
       "id": "news-2447",
@@ -8156,6 +8174,24 @@
       "status": "reported",
       "source_type": "media",
       "duplicate_of": null
+    },
+    {
+      "id": "news-3077",
+      "media": "自由時報（LTN）print view",
+      "title": "台灣美光關係企業工會申請登記 桃市府勞動局已啟動審查",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5655361/print",
+      "published_date": "2026-11-27",
+      "published_at": "2026-11-27T14:51:00+08:00",
+      "display_at": "2026-11-27T14:51:00+08:00",
+      "listed_at": "2026-12-27T13:25:00+08:00",
+      "last_checked_at": "2026-12-27T13:25:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://ec.ltn.com.tw/article/breakingnews/5655361"
     },
     {
       "id": "news-1869",
@@ -18771,6 +18807,24 @@
       "language": "TW",
       "topics": [
         "工會／勞資"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://news.cnyes.com/news/id/6639817"
+    },
+    {
+      "id": "news-3076",
+      "media": "Cnyes (Cnaea) print view",
+      "title": "美光劳资协议爆无效？劳部：一般契约不受3年限制 若不服可循司法途径",
+      "url": "https://m.cnyes.com/news/print/6639817",
+      "published_date": "2026-10-28",
+      "published_at": "2026-10-28T20:28:00+08:00",
+      "display_at": "2026-10-28T20:28:00+08:00",
+      "listed_at": "2026-12-27T13:25:00+08:00",
+      "last_checked_at": "2026-12-27T13:25:00+08:00",
+      "language": "SC",
+      "topics": [
+        "美光產業"
       ],
       "status": "syndicated",
       "source_type": "media",
