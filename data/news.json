@@ -1,7 +1,7 @@
 {
   "summary": {
-    "generated_at": "2026-12-27T09:42:13.091386+08:00",
-    "record_count": 2203,
+    "generated_at": "2026-12-27T11:22:25.589394+08:00",
+    "record_count": 2204,
     "note": "Public metadata export only; published_at is the source publication timestamp when explicitly timezone-aware; display_at is the source timestamp or a clearly marked fallback for sorting/display; published_date remains the source publication date when known; listed_at is the first database-list time; last_checked_at is the latest verification time. No email, credentials, internal notes, or operational timestamps."
   },
   "articles": [
@@ -41,6 +41,26 @@
       "source_type": "media",
       "duplicate_of": null,
       "display_time_note": "來源只提供發布日期；12:00（台北時間）為排序用估值，不代表原文發布時刻。"
+    },
+    {
+      "id": "news-3075",
+      "media": "MSN zh-tw（同稿轉載，原文於 Newtalk）",
+      "title": "調解破局! 美光桃園工會停扣12月會費 退會門檻全降（MSN 同稿，原文 Newtalk）",
+      "url": "https://www.msn.com/zh-tw/money/topstories/ar-AA2kbyoT",
+      "published_date": null,
+      "published_at": null,
+      "display_at": "2026-12-23T17:03:00+08:00",
+      "listed_at": "2026-12-27T09:35:00+08:00",
+      "last_checked_at": "2026-12-27T11:40:00+08:00",
+      "language": "TW",
+      "topics": [
+        "工會／勞資",
+        "勞資調解"
+      ],
+      "status": "syndicated",
+      "source_type": "media",
+      "duplicate_of": "https://newtalk.tw/news/view/2026-12-23/1078463",
+      "display_time_note": "轉載頁未標示發布時間；沿用原始稿時間作排序參考，這不是轉載頁明示的發布時間。"
     },
     {
       "id": "news-2999",
